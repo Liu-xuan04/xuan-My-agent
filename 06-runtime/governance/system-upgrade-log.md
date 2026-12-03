@@ -18,3 +18,20 @@
 - 当前环境没有可用 Python 解释器，未能实际运行 pytest；测试需在可用环境复跑。
 - Step 1 类型骨架已收尾，收尾报告见 `docs/step-01-closeout.md`。
 
+## 2026-12-03 — Step 2 共用字段契约
+
+- 机械必填字段由 12 项精简为 7 项：`title`、`name_en`、`type`、`evidence_status`、`sources`、`created`、`updated`。
+- `confidence`、`consensus`、`verification_level`、`last_verified`、`review_due`、`source_count`、`version` 改为条件字段；没有真实判断或事件时留空。
+- `sources` 增加可选 `sentence_summary`、`original_quotes`、`evidence_ref.source_span`。
+- 正文改为 PNP 两段式：`## 内容` + `## 关系与证据`，后接验证状态与参考文献。
+- 同步 `audit_repo.py` 的 `REQUIRED_FIELDS` 与 `verification_schema_check`，以及 `audit_content_quality.py` 的描述区块检查。
+- 未创建任何知识元实例；未运行 pytest（当前环境没有可用 Python）。
+
+### person 字段定稿
+
+- 类型专有字段只进正文条目组，frontmatter 不新增类型字段。
+- `sub_type` 受控值：`designer | scholar | artist | engineer | architect | philosopher | explorer | other`。
+- 亲缘、家族归属、教育与师承、任职机构、代表作品、著作、影响/受影响、称号授予者只在关系区。
+- 新增值形式：`中文（英文）`、ISO/明确精度日期、`[S1，L338]`、`未核/未载/不适用`。
+- `scripts/audit_repo.py` 新增 person `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
+

@@ -133,7 +133,10 @@ def check_missing_sections(files: list[Path]) -> list[dict]:
     for path in files:
         text = read_text(path)
         body = extract_body(text)
-        has_description = "## 描述" in body or "## Description" in body
+        has_description = any(
+            marker in body
+            for marker in ("## 描述", "### 描述", "## 定义", "### 定义", "## Description", "### Description", "## 内容")
+        )
         has_verify = any(block in body for block in CHECKLIST_BLOCKS)
         if not has_description and len(body.strip()) > 50:
             findings.append({

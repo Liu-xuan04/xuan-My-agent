@@ -11,10 +11,10 @@
 
 ## 当前状态
 
-- 阶段：Step 1 已收尾（13 类；收尾报告见 `docs/step-01-closeout.md`）
+- 阶段：Step 2 进行中（共用字段已定；13 类类型骨架已收尾）
 - 已复制：COPYS 的 Agent 层、18 个 Skill、脚本、测试、适配层
 - 领域：通用个人知识库；客户端：Claude Code + Codex
-- 下一步：Step 2 知识元内容与字段
+- 字段计划：`docs/step-02-field-plan.md`；person 字段已定稿，下一步 work
 
 ## 目录约定
 

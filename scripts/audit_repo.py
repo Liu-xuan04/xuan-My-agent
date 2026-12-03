@@ -78,21 +78,20 @@ REQUIRED_FIELDS = [
     "title",
     "name_en",
     "type",
+    "evidence_status",
     "sources",
     "created",
     "updated",
-    "confidence",
-    "consensus",
-    "source_count",
-    "last_verified",
-    "review_due",
-    "version",
 ]
 
-RECOMMENDED_FIELDS = ["sub_type", "tags", "evidence_status"]
+RECOMMENDED_FIELDS = ["sub_type", "tags"]
 
 VALID_CONSENSUS = ["confirmed", "disputed", "tentative"]
 VALID_CONFIDENCE = ["low", "medium", "high"]
+
+VALID_SUB_TYPES = {
+    "person": {"designer", "scholar", "artist", "engineer", "architect", "philosopher", "explorer", "other"},
+}
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
 
@@ -389,15 +388,25 @@ def type_mismatch_issues(files: list[Path], base: Path) -> list[dict]:
 def invalid_enum_issues(files: list[Path], base: Path) -> dict[str, list[str]]:
     bad_confidence: list[str] = []
     bad_consensus: list[str] = []
+    bad_sub_type: list[str] = []
     for path in files:
         text = read_text(path)
         conf = scalar_frontmatter_field(text, "confidence")
         cons = scalar_frontmatter_field(text, "consensus")
+        sub_type = scalar_frontmatter_field(text, "sub_type")
+        type_name = TYPE_DIR_MAP.get(path.parent.name, "")
+        allowed_sub_types = VALID_SUB_TYPES.get(type_name)
         if conf and conf not in VALID_CONFIDENCE:
             bad_confidence.append(path.relative_to(base).as_posix())
         if cons and cons not in VALID_CONSENSUS:
             bad_consensus.append(path.relative_to(base).as_posix())
-    return {"invalid_confidence": bad_confidence, "invalid_consensus": bad_consensus}
+        if sub_type and allowed_sub_types is not None and sub_type not in allowed_sub_types:
+            bad_sub_type.append(path.relative_to(base).as_posix())
+    return {
+        "invalid_confidence": bad_confidence,
+        "invalid_consensus": bad_consensus,
+        "invalid_sub_type": bad_sub_type,
+    }
 
 
 def verification_semantic_issues(files: list[Path], base: Path) -> dict:
@@ -481,7 +490,7 @@ def verification_schema_check(files: list[Path], base: Path) -> dict:
 
         if not evidence_status:
             missing_es.append(path.relative_to(base).as_posix())
-        if not verification_level and consensus != "tentative":
+        if not verification_level and consensus in {"confirmed", "disputed"}:
             missing_vl.append(path.relative_to(base).as_posix())
 
     return {
@@ -1205,7 +1214,11 @@ def build_knowledge_structure_quality_score(results: dict) -> dict:
         + len(results.get("hierarchy_structure_issues", []))
     )
     type_score = max(0, 10 - type_m * 2)
-    invalid_conf = len(results.get("invalid_enums", {}).get("invalid_confidence", [])) + len(results.get("invalid_enums", {}).get("invalid_consensus", []))
+    invalid_conf = (
+        len(results.get("invalid_enums", {}).get("invalid_confidence", []))
+        + len(results.get("invalid_enums", {}).get("invalid_consensus", []))
+        + len(results.get("invalid_enums", {}).get("invalid_sub_type", []))
+    )
     enum_score = max(0, 10 - invalid_conf * 5)
     unverified = sum(len(v) for v in results.get("unverified_by_type", {}).values())
     ver_score_kq = max(0, 10 - unverified // 10)

@@ -4,25 +4,26 @@
 
 ## 一、机械必需字段
 
-以下字段与 `scripts/audit_repo.py` 的 `REQUIRED_FIELDS` 一致，缺失属于结构错误：
+以下 7 项与 `scripts/audit_repo.py` 的 `REQUIRED_FIELDS` 一致，缺失属于结构错误：
 
 ```yaml
 title: 中文名（English Name）
 name_en: English Name
 type: person | family | institution | place | building | polity | civilization | work | publication | archive | term | procedure | event
+evidence_status: unverified | source_backed | partially_verified | externally_verified | model_supported
 sources:
   - <source-record>
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
-confidence: low | medium | high
-consensus: confirmed | disputed | tentative
-source_count: 1
-last_verified: YYYY-MM-DD
-review_due: YYYY-MM-DD
-version: 1
 ```
 
-推荐字段为 `sub_type`、`tags` 和 `evidence_status`。`verification_level` 在 `consensus != tentative` 时必须存在。`primary_domain`、`primary_dimension`、`primary_theme` 与 `topic_memberships` 是五级层级的目标字段，但历史未回填属于研究债务，不冒充 P0 schema error。
+`confidence`、`consensus`、`verification_level`、`last_verified`、`review_due`、`source_count`、`version` 是条件字段：
+
+- 只有真实判断或真实事件发生后才写，不用默认值填充。
+- `verification_level` 仅在 `consensus` 为 `confirmed` 或 `disputed` 时要求存在；`tentative` 或未写 `consensus` 时不强制。
+- `source_count` 由 `sources` 去重派生，不人工猜测。
+
+`primary_domain`、`primary_dimension`、`primary_theme` 与 `topic_memberships` 是五级层级的目标字段，但历史未回填属于研究债务，不冒充 P0 schema error。
 
 ## 二、可选字段组
 
@@ -45,9 +46,14 @@ authority_sources: []
 translation_status:
 translation_note:
 
-evidence_status: unverified | source_backed | partially_verified | externally_verified | model_supported
+confidence: low | medium | high
+consensus: tentative | disputed | confirmed
 verification_level: L1 | L2 | L3 | L4 | L5 | L6 | L7
 verification_methods: []
+last_verified: YYYY-MM-DD
+review_due: YYYY-MM-DD
+source_count: <由 sources 去重派生>
+version: <可选>
 
 primary_domain:
 secondary_domains: []
@@ -69,17 +75,23 @@ conflicts: []            # 只作历史兼容；现行冲突记录在 work packa
 
 ## 三、来源结构
 
-`sources` 是来源绑定列表，`source_count` 必须等于实际去重后绑定的条目数，不使用增量猜测：
+`sources` 是来源绑定列表。若写 `source_count`，必须等于实际去重后绑定的条目数，不使用增量猜测：
 
 ```yaml
 sources:
   - citation: "Chicago 17th 可引用条目"
     location: "chapter / page / figure / source span"
+    sentence_summary: "该来源支持本卡事实的句意摘要（可选）"
+    original_quotes:            # 仅有原书直接出处时启用
+      - source_span: "这条摘录的实际行段"
+        text: |-
+          <原语言摘录；保持真实句界与断行>
     evidence_ref:
-      doc_id: "2017-lima-book-of-circles"
-      source_file: "02-sources/2017-lima-book-of-circles/05_Taxonomy_ZH.md"
-      chapter_id: "05-taxonomy"
+      doc_id: "<doc-id>"
+      source_file: "02-sources/<doc-id>/<source-file>"
+      chapter_id: "<chapter-id>"
       chunk_id: null
+      source_span: "行段 / 印刷页 / PDF 页（可选）"
 ```
 
 - `evidence_ref.doc_id` 必须对应真实来源目录。
@@ -94,39 +106,52 @@ sources:
 - `type` 是对象类别，不是唯一性依据；同一现实对象不得因类型标签差异重复建档。
 - 文件命名、同名消歧和类型判断见 `taxonomy.md`。
 
-## 五、类型专有内容
+## 五、类型专有内容与 sub_type
 
-下列字段是语义建构提示，不是全库统一必需字段。只有来源支持时才写入；缺失默认是内容债务，不是机械结构故障。
+类型专有字段只写在正文条目组，不进入 frontmatter；frontmatter 只使用公共字段与 `sub_type`。正文条目组、必填/条件/可选口径见 `body-template.md`。
 
-| 类型 | 优先字段 |
-|---|---|
-| person | `birth_death`、`nationality`、`occupation`、`contribution_scope`、`representative_works`、`associated_institutions` |
-| family | `family_type`、`origin_place`、`active_period`、`branches`、`members`、`marriages`、`titles_inheritance`、`patronage`、`property_collections` |
-| institution | `official_name`、`institution_type`、`location`、`active_period`、`parent_institution`、`collections` |
-| place | `modern_name`、`historical_names`、`coordinates`、`spatial_scope`、`administrative_context`、`related_events` |
-| building | `building_type`、`location`、`architect`、`completed_year`、`style`、`materials`、`current_status`、`associated_institutions`、`associated_events` |
-| polity | `official_name`、`polity_type`、`period_active`、`capital`、`territory`、`ruling_persons`、`predecessor_polities`、`successor_polities` |
-| civilization | `core_region`、`period_active`、`associated_polities`、`key_features`、`predecessor_civilizations`、`successor_civilizations` |
-| work | `title_original`、`creator`、`year`、`medium`、`format`、`collection`、`image_assets`、`visual_features` |
-| publication | `title_original`、`author`、`publication_year`、`publisher`、`doi`、`isbn`、`worldcat`、`archive_url`、`edition` |
-| archive | `document_type`、`title_original`、`language`、`carrier`、`creator`、`recipients`、`date_created`、`place_created`、`version`、`custodian`、`collection`、`call_number`、`transcription_status`、`published_in` |
-| term | `term_original`、`term_zh`、`definition`、`scope_note`、`broader_terms`、`narrower_terms`、`related_terms` |
-| procedure | `action_name`、`steps`、`inputs`、`outputs`、`constraints`、`example_works`、`historical_context` |
-| event | `date`、`location`、`participants`、`cause`、`result`、`associated_works`、`source_basis` |
+### 5.1 sub_type 受控清单
 
-## 六、文件与正文边界
+未列出的值非法；每类只列已能确定界定的值。尚未定稿的类型标“待定”，不表示可自由填写。
+
+| type | sub_type 受控值 | 状态 |
+|---|---|---|
+| person | designer / scholar / artist / engineer / architect / philosopher / explorer / other | 已定 |
+| family | 待定 | Step 2 待定 |
+| institution | 待定 | Step 2 待定 |
+| place | 待定 | Step 2 待定 |
+| building | 待定 | Step 2 待定 |
+| polity | 待定 | Step 2 待定 |
+| civilization | 待定 | Step 2 待定 |
+| work | 待定 | Step 2 待定 |
+| publication | 待定 | Step 2 待定 |
+| archive | 待定 | Step 2 待定 |
+| term | 待定 | Step 2 待定 |
+| procedure | 待定 | Step 2 待定 |
+| event | 待定 | Step 2 待定 |
+
+## 六、值形式与证据格式
+
+- 日期：ISO `YYYY-MM-DD`；精度不明用 `约<年份>`、`<年份>?`、`<年代>`；只有年份不得补成 1 月 1 日。
+- 人名：`中文（英文）`；原文名另列。
+- 尺寸：`<数值> <单位>（<测量对象>）`；多个测量对象分条。
+- 证据：`[S1，L338]`；`S1`、`S2` 是本卡 `sources` 的顺序号。
+- 未知：只写 `未核` / `未载` / `不适用`；不写 `待补` / `None`。
+- 多值：逐条，不合并成一个字段值。
+
+## 七、文件与正文边界
 
 1. 每个 KU 只有一组起止 `---` frontmatter，文件编码为 UTF-8。
 2. 字段推荐顺序为身份 -> 分类 -> 来源 -> 层级 -> relation -> 生命周期 -> 验证；不得为了重排而制造无语义 diff。
-3. 正文从 `## 描述`、`## 定义` 或 `body-template.md` 允许的类型章节开始，不残留第二段 YAML。
+3. 正文采用 `body-template.md` 的两段式：`## 内容`（描述、名称、基本信息、类型条目、本章相关内容）与 `## 关系与证据`（身份与外部链接、关系记录），后接 `## 验证状态` 与 `## 参考文献`；不残留第二段 YAML。
 4. 正文与 frontmatter 的验证状态不得冲突；`## 相关知识元` 不能覆盖 relation index 的权威口径。
 5. 字段、来源路径和 relation 涉及不同语义，不使用通用 normalize writer 猜测；正式修订先形成 exact change-set，再跑最近邻门禁。
 
-## 七、状态诚实
+## 八、状态诚实
 
-无人工工作流下，新建 KU 不得直接写为 `confirmed` 或 `externally_verified`。推荐初始状态为 `confidence: medium`、`consensus: tentative`、`evidence_status: source_backed`；证据不足时保留 `needs_evidence`、`external_not_found`、`unresolved` 或 `deferred`。单一来源、QID 或脚本分数不得自动晋级。
+无人工工作流下，新建 KU 不得直接写为 `confirmed` 或 `externally_verified`。`confidence`、`consensus`、`last_verified`、`review_due` 未发生真实判断或事件时留空，不用默认值填充。`evidence_status` 按实际证据写：有来源支持为 `source_backed`，没有则为 `unverified`；证据不足时保留 `needs_evidence`、`external_not_found`、`unresolved` 或 `deferred`。单一来源、QID 或脚本分数不得自动晋级。
 
-## 八、验收
+## 九、验收
 
 - 必需字段、枚举、type/目录与 source path 通过 `python scripts/audit_repo.py --summary`。
 - `source_count` 与真实绑定来源一致。

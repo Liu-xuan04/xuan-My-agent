@@ -1,6 +1,7 @@
 # 知识元类型分类体系（Knowledge Unit Taxonomy）
 
 > 完整定义以 `AGENTS.md` 与 `01-domain/` 为准。类型生命周期、新类型候选和晋升条件详见 `01-domain/taxonomy-registry.md`。
+> 字段契约以 `knowledge-unit-field-contract.md` 为准，正文结构以 `body-template.md` 为准；本文只保留类型定义、命名与边界，不承担字段权威。
 
 ## 文件命名规范
 
@@ -14,7 +15,7 @@
 ```
 # person（人物）：英文姓名转写（小写、短横线）
 <firstname-lastname>.md
-例：adam-dant.md、charles-joseph-minard.md、jacques-bertin.md
+规则：文件名为 slug，不放中文名、拼音或类型后缀；中文名与英文名写在 title/name 字段。
 
 # family（家族）：英文家族名
 <english-family-name>.md
@@ -22,12 +23,12 @@
 
 # work（作品）：作品英文名 + 年份后缀（YYYY 或 YYYY-YYYY）
 <work-title-dashed>-<year>.md
-例：alluvial-valley-mississippi-maps-1944.md、durer-human-proportion-1528.md
+例：`<work-title>-<year>.md`
 规则：所有有日期的作品必须带年份后缀；无日期的抽象作品可省略
 
 # publication（著作）：书名/文章名（无冗余后缀）
 <title-dashed>.md
-例：durer-four-books-human-proportion.md、semiology-of-graphics.md
+例：`<title>.md`
 规则：目录已标识类型，文件名不得再带 -publication、-book、-article 等冗余后缀。只收已出版、有书目身份的文本。
 
 # archive（文献与档案）：英文题名
@@ -36,25 +37,25 @@
 
 # term（术语）：概念/术语定义
 <english-term-dashed>.md
-例：choropleth-map.md、information-visualization.md、data-ink-ratio.md
+例：`<english-term-dashed>.md`
 规则：抽象概念、通用类别名、理论标签。回答"这个术语是什么意思"。
 与 procedure 的区别：term 描述"是什么"，procedure 描述"怎么做"。
 
 # procedure（规程）：具体操作方法
 <english-gerund-dashed>.md
-例：choropleth-mapping.md、wood-engraving.md、transparent-paper-superimposition.md
+例：`<action-slug>.md`
 规则：文件名优先使用动词/动作形式（mapping 非 map, engraving 非 engrave）。
 包含明确操作步骤的技术方法。抽象类别名归入 term。
 
 # event（事件）：单一历史发生项
 <event-description-dashed>.md
-例：1854-broad-street-cholera-outbreak.md、hull-house-mapping-project-1895.md
+例：`<event-description>-<year>.md`
 规则：含日期的前置；可定位到特定时间、地点、参与者。
 大型历史过程/运动谱系/案例组 → topic/theme/cluster。
 
 # institution（机构）：组织实体
 <english-name-dashed>.md
-例：british-library.md、metropolitan-museum-of-art.md
+例：`<english-name-dashed>.md`
 规则：博物馆、图书馆、档案馆、学校、报社、出版社等。区别于 place（自然地理/空间位置）与 polity（政治实体）。
 
 # polity（政治实体）：英文政体名
@@ -71,9 +72,9 @@ claim 存储在 quality/claim-registry.yml 索引中。
 
 # place（地点）：英文地名
 <english-place-name-dashed>.md
-例：london.md
+例：`<place-slug>.md`
 规则：只收自然地理与空间位置；国家、政权、文明归 polity / civilization；建筑归 building。
-不得与上级地点重复（如已有 london.md，不得新建 london-city.md）
+不得与上级地点重复（如已有 `<place-slug>.md`，不得新建 `<place-slug>-city.md`）
 
 # building（建筑）：英文建筑名
 <english-building-name>.md
@@ -84,22 +85,22 @@ claim 存储在 quality/claim-registry.yml 索引中。
 
 ```
 1. 禁止使用 doc-id 前缀
-   ❌ 2019-rendgen-charles-joseph-minard.md
-   ✅ charles-joseph-minard.md
+   ❌ <doc-id>-<name>.md
+   ✅ <name>.md
 
 2. 禁止在 publications 目录使用 -publication 后缀
-   ❌ hooke-micrographia-publication.md
-   ✅ hooke-micrographia.md
+   ❌ <title>-publication.md
+   ✅ <title>.md
 
 3. 禁止使用中文拼音
-   ❌ zhongguo.md、RendgenSandra.md
+   ❌ <pinyin>.md、<CamelCase>.md
 
 4. 禁止使用空格（用短横线 - 代替）
-   ❌ Charles Joseph Minard.md
-   ✅ charles-joseph-minard.md
+   ❌ <First Last>.md
+   ✅ <first-last>.md
 
 5. 禁止使用特殊字符（只允许 a-z、0-9、连字符 -）
-   ❌ 亚伯拉罕·林肯.md、data-vis.md
+   ❌ <中文名>.md、<special_char>.md
 
 6. 禁止 type 值使用复数形式
    ❌ type: persons / works / techniques
@@ -109,11 +110,13 @@ claim 存储在 quality/claim-registry.yml 索引中。
    （目录已表明类型）
 
 8. 禁止在 procedures 目录的文件名中包含 -procedure/-method 后缀
-   （目录已表明类型；动作型名称应优先使用 gerund，如 `choropleth-mapping.md`）
+   （目录已表明类型；动作型名称应优先使用 gerund）
 
 9. 禁止在 places 目录的文件名中包含 -place/-location 后缀
    （目录已表明类型）
 ```
+
+> `type` 的复数形式只用于目录名（`persons/` 等），不用于 frontmatter 的 `type` 值。
 
 ### 同名区分规则
 
@@ -121,26 +124,25 @@ claim 存储在 quality/claim-registry.yml 索引中。
 
 | 类型组合 | 规则 | 示例 |
 |---------|------|------|
-| term + procedure 同名 | 从对象本体区分：术语名保留 noun，操作过程用 action/gerund | `choropleth-map.md` (term) + `choropleth-mapping.md` (procedure) |
-| term + place 同名 | place 用全地名或历史名消歧 | `paris.md` (place) |
-| 同一 type 内同名 | 必须为不同实体 | `copper-engraving.md` (19c报纸) vs `copperplate-engraving.md` (早期科学) |
+| term + procedure 同名 | 从对象本体区分：术语名保留 noun，操作过程用 action/gerund | `<term-slug>.md` (term) + `<action-slug>.md` (procedure) |
+| term + place 同名 | place 用全地名或历史名消歧 | `<place-slug>.md` (place) |
+| 同一 type 内同名 | 必须为不同实体 | `<slug-a>.md` vs `<slug-b>.md` |
 
 ### 年份后缀规则（works/events）
 
 ```
 强制添加年份后缀：
-  ✅ minard-napoleon-march-1869.md
-  ✅ nightingale-rose-diagram-1858.md
-  ✅ cholera-epidemics-coverage-1849-1854.md
+  ✅ <work-title>-<year>.md
+  ✅ <event-description>-<year>.md
+  ✅ <event-description>-<start>-<end>.md
 
 可省略年份（仅限无具体日期的抽象作品）：
-  ✅ graphic-method.md（无具体年代）
-  ✅ forma-urbis-romae.md（古代作品无确切日期）
+  ✅ <work-title>.md（无具体年代）
 
 年份格式：
-  - 精确年份：-1858
-  - 年代范围：-1849-1854（不超过4位数字则用连字符分隔）
-  - 世纪描述：19th-century-national-statistics-movement.md（用序数词非数字）
+  - 精确年份：-<year>
+  - 年代范围：-<start>-<end>（不超过4位数字则用连字符分隔）
+  - 世纪描述：<ordinal>-century-<slug>.md（用序数词非数字）
 ```
 
 ## 类型总览
@@ -189,21 +191,10 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 ## Person（人物）
 
-```yaml
-sub_type: designer | scholar | artist | engineer | architect | philosopher | explorer | other
-name_en: <标准英文名>
-birth_death: <生卒年>
-nationality: <国籍/文化背景>
-period: <所属历史时期>
-domain: [<专业领域>]
-major_contributions:
-  - <主要贡献1>
-  - <主要贡献2>
-key_works: [<代表作品链接>]
-key_publications: [<代表著作链接>]
-influences: [<影响了谁>]
-influenced_by: [<受谁影响>]
-```
+- `sub_type` 受控值：`designer | scholar | artist | engineer | architect | philosopher | explorer | other`；未列出的值非法。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 person 段。
+- 亲缘、家族归属、教育与师承、任职机构、代表作品、著作、影响/受影响只在关系区，不写入内容条目组。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 
@@ -481,9 +472,8 @@ successor_civilizations: []
 
 ## 通用规则
 
-1. **`## 核心内容` 中的 yaml block 不包含 sources 字段**（sources 在 frontmatter 的 `sources:` 字段中声明）
-2. **yaml block 中的链接路径**使用相对路径，如 `../units/persons/adam-dant.md`
-3. **`evidence_ref.source_file` 字段**（推荐）：记录 `02-sources/<doc-id>/...` 下真实存在的来源文件；不得假定固定 `original.md` 路径
-4. **多行文本**在 yaml 中使用 `>` 或 `|` 折叠标量
-5. **列表项**在 yaml 中使用 `-` 前缀
-6. **validation 状态**：对于无 Wikipedia 页面的主题，使用 `[UNVERIFIED (no wiki page)]`
+1. 正文结构以 `body-template.md` 为准；本文各类型下的 YAML 块只作字段提示，不是正文模板。
+2. 链接路径使用相对路径，如 `../units/persons/<slug>.md`。
+3. `evidence_ref.source_file` 必须写真实存在的来源路径，不得假定固定 `original.md`。
+4. 时间、名单、多值等按来源精度保留，不补造。
+5. 无 Wikipedia 页面不等于对象不存在；无结果只说明当前未命中。
