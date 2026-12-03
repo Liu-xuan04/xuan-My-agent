@@ -1,0 +1,36 @@
+# 类型候选观察队列
+
+本文件只记录“现有知识元类型无法清晰表达”的类型候选，不表示类型已晋升。
+
+## 已晋升为正式类型（非候选）
+
+- `building`（建筑）：2026-12-03 从 `place` 分离，正式类型。
+- `polity`（政治实体）：2026-12-03 从 `place` 分离，正式类型。
+- `civilization`（文明）：2026-12-03 从 `place` 分离，正式类型。
+- `family`（家族）：2026-12-03 依据 PNP-KU 分析新增，正式类型。
+- `archive`（文献与档案）：2026-12-03 依据 PNP-KU 分析新增；只收未出版/档案性文献，已出版文本仍归 `publication`。
+
+## 当前候选
+
+尚未登记候选。真实实例由 Step 3 提供，Step 4 再做边界审查；本步不预设、不编造候选。
+
+## 登记格式（有候选时使用）
+
+```yaml
+- candidate: <候选类型名>
+  status: candidate | needs_evidence | ready_for_review | approved | rejected
+  observed_in: [<来源或实例位置>]
+  existing_type_gap: <为什么现有类型无法表达>
+  boundary: <与现有类型的边界>
+  counterexamples: [<反例或不适用的对象>]
+  migration_impact: <若晋升，需改动的目录、字段、脚本、测试>
+```
+
+## 晋升条件
+
+- 现有类型无法清晰表达其语义角色。
+- 在多个独立来源或实例中反复出现，不是一次性分类困难。
+- 有明确边界、反例和迁移影响说明。
+- 通过 `evolve-hierarchy`、边界测试与状态诚实门槛。
+
+权威规则见 `01-domain/taxonomy-registry.md` 与 `01-domain/workflow-overrides.md`。
