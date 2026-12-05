@@ -139,7 +139,7 @@ sources:
 - **publication**：`book` 专著/单行本；`edited_volume` 编者卷/论文集；`book_chapter` 书中章节；`journal_article` 期刊论文；`report` 报告；`textbook` 教材；`manifesto` 宣言/小册子；`other` 无法归入以上类别的有据出版物。
 - **archive**：`manuscript` 手稿；`correspondence` 通信/信函；`archival_series` 档案系列/卷宗；`collection_record` 馆藏/编目记录；`other` 无法归入以上类别的有据档案性文献。
 - **place**：`geographical_region` 地理区域/地区；`city` 城市/城镇；`archaeological_site` 考古遗址/遗址区；`natural_feature` 自然地貌（山脉、河流、湖泊等）；`other` 无法归入以上类别的有据位置/空间。
-- **procedure**：`manufacturing` 制造/生产工艺；`design_method` 设计方法；`workflow` 工作流程/程序；`analytical_method` 分析/研究方法；`other` 无法归入以上类别的有据操作知识。具体技法名称归 `term`，操作步骤归 `procedure`；不得把具体技法名写成 procedure 的 sub_type。
+- **procedure**：`manufacturing` 制造/生产类操作；`design_method` 设计方法；`workflow` 工作流程/程序；`analytical_method` 分析/研究方法；`other` 无法归入以上类别的有据操作知识。具体技法名称归 `term`，操作步骤归 `procedure`；不得把具体技法名写成 procedure 的 sub_type。
 - **term**：`technique_name` 技法/工艺名称（名称本身，不是操作步骤）；`design_principle` 设计原则；`theoretical_framework` 理论框架；`methodology` 方法论/方法体系名称；`classification` 分类/类型名称；`other` 无法归入以上类别的有据术语。一般概念、多词主张、思想整体不归 `term`，按待定对象处理。
 
 ### 5.3 sub_type 通用划分规则
@@ -148,8 +148,10 @@ sources:
 2. **单一类内**：`sub_type` 只属于一个 KU 类型；不得用 `sub_type` 把 A 类对象塞进 B 类；同名值不得跨类借用，除非字段契约明确登记为共享值。
 3. **不预设**：未列出的值非法；未定稿类型不得自由填写 `sub_type`。
 4. **other**：只用于确有该类身份但无法归入已列值的对象；不承载其他类型、待定对象或多词主张；使用 `other` 时正文须写明归类理由；`other` 不构成新类型。
-5. **枚举风格**：`procedure` 按操作种类划分（`manufacturing / design_method / workflow / analytical_method / other`）；`term` 按命名术语种类划分（`technique_name / design_principle / theoretical_framework / methodology / classification / other`）。两者不共享值；具体技法名归 `term`，操作步骤归 `procedure`。
-6. **后续类型**：其余 7 组按同一规则定稿；新增值先改字段契约并同步代码/测试。
+5. **枚举风格**：`procedure` 按操作种类划分（`manufacturing / design_method / workflow / analytical_method / other`）；`term` 按命名术语种类划分（`technique_name / design_principle / theoretical_framework / methodology / classification / other`）；`place` 按空间对象种类划分（`geographical_region / city / archaeological_site / natural_feature / other`）。三者不共享值；具体技法名归 `term`，操作步骤归 `procedure`。
+6. **轴可不同，不强行同名**：不同 KU 类型的 `sub_type` 轴可以不同，不要求三套同名或同风格；只要求每类内部单轴、可界定。`procedure` 是操作种类轴，`term` 是命名术语种类轴，`place` 是空间对象种类轴。
+7. **现有三套的对齐结论**：`procedure` 的 `manufacturing` 定义为“制造/生产类操作”，是操作种类而非行业主题；`term` 已无 `concept`；`place` 按空间对象种类。三套均单轴、无跨类借名，保留现有值，不需要改名。
+8. **后续类型**：其余 7 组按同一规则定稿；新增值先改字段契约并同步代码/测试。
 
 ## 六、值形式与证据格式
 

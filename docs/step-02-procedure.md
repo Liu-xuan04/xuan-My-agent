@@ -58,7 +58,7 @@ manufacturing | design_method | workflow | analytical_method | other
 
 | 值 | 界定 |
 |---|---|
-| `manufacturing` | 制造/生产工艺 |
+| `manufacturing` | 制造/生产类操作 |
 | `design_method` | 设计方法 |
 | `workflow` | 工作流程/程序 |
 | `analytical_method` | 分析/研究方法 |

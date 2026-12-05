@@ -253,3 +253,5 @@ weak_associations: []
 - `body-template.md` 与 `taxonomy.md` 只描述正文条目组/类型边界，不重复 sub_type 清单。
 - 具体技法名称归 `term`；`procedure` 的 sub_type 只分类操作种类，不编码具体技法名。
 - `term` 不再包含 `concept`；一般概念/多词主张/思想整体登记为待定对象，不新增类型。
+- 三套现有风格：`procedure` 是操作种类轴，`term` 是命名术语种类轴，`place` 是空间对象种类轴。它们不需要强行统一成同名/同风格；只要求每类内部单轴、可界定、无跨类借名。
+- `procedure` 的 `manufacturing` 定义为“制造/生产类操作”，不是行业主题；`term` 已无 `concept`；`place` 按空间对象种类。三套现有值保留，不需要改名。
