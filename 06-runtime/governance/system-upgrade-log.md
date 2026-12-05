@@ -100,3 +100,12 @@
 - 关系区统一用类型名：成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）。
 - event 关系区同步改用类型名；institution 的 family 待对齐标记已移除；`scripts/audit_repo.py` 新增 family `sub_type` 校验。
 
+### building 字段定稿
+
+- place/building 完整一问闭合：作为位置/空间被谈论 → place；作为有形的建造物被谈论 → building。
+- 遗址归侧：`archaeological_site` 留在 place，不归 building；一个对象只建一份 KU，不改 place 已定稿的 sub_type。
+- 与 work/institution/event/place 边界：可移动造物、集体、一次性发生、所在位置均不落成 building。
+- `sub_type`：`enclosed_structure | bridge | tower | monument | fortification | other`；不借用其他类型名。
+- 关系区统一用类型名：设计者/建造者/委托者/赞助者、所有者/管理者/使用者、所在地、相关 work/event/institution/polity/civilization。
+- `scripts/audit_repo.py` 新增 building `sub_type` 校验；place 的 building 待对齐标记已移除，institution 已定稿状态同步。
+

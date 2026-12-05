@@ -120,7 +120,7 @@ sources:
 | family | lineage / branch / other | 已定 |
 | institution | cultural_institution / educational_institution / research_institution / publishing_institution / government_agency / religious_institution / business_enterprise / association / other | 已定 |
 | place | geographical_region / city / archaeological_site / natural_feature / other | 已定 |
-| building | 待定 | Step 2 待定 |
+| building | enclosed_structure / bridge / tower / monument / fortification / other | 已定 |
 | polity | 待定 | Step 2 待定 |
 | civilization | 待定 | Step 2 待定 |
 | work | painting / print / poster / calendar_poster / map / diagram / book_illustration / design_object / sculpture / photograph / other | 已定 |
@@ -137,6 +137,7 @@ sources:
 - **person**：`designer` 设计师；`scholar` 学者；`artist` 艺术家；`engineer` 工程师；`architect` 建筑师；`philosopher` 哲学家；`explorer` 探险家；`other` 无法归入前七类的有据身份。
 - **institution**：`cultural_institution` 文化/收藏/展陈类机构；`educational_institution` 教育机构；`research_institution` 研究机构；`publishing_institution` 出版/报刊机构；`government_agency` 政府/行政机构；`religious_institution` 宗教机构；`business_enterprise` 企业/商业组织；`association` 社团/协会/非营利组织；`other` 无法归入以上类别的有据组织。
 - **family**：`lineage` 有据世系/家族整体；`branch` 家族支系；`other` 无法归入以上类别的有据亲缘/联姻集体。同姓或受雇不自动证明成员身份；家族财产、收藏与个人财产分开。
+- **building**：`enclosed_structure` 有内部空间、可进入的建造物；`bridge` 桥梁；`tower` 塔/塔状构筑物；`monument` 纪念碑/纪念性构筑物；`fortification` 防御工事/城墙/堡垒；`other` 无法归入以上类别的有据建造物。遗址/遗址区归 `place` 的 `archaeological_site`，不作为 building 的 sub_type。
 - **work**：`painting` 绘画；`print` 版画/印刷图像；`poster` 海报/广告招贴；`calendar_poster` 月份牌广告画；`map` 地图；`diagram` 图表/图解/信息图；`book_illustration` 书籍插图；`design_object` 设计对象/实物；`sculpture` 雕塑；`photograph` 摄影作品；`other` 无法归入以上类别的有据作品。
 - **publication**：`book` 专著/单行本；`edited_volume` 编者卷/论文集；`book_chapter` 书中章节；`journal_article` 期刊论文；`report` 报告；`textbook` 教材；`manifesto` 宣言/小册子；`other` 无法归入以上类别的有据出版物。
 - **archive**：`manuscript` 手稿；`correspondence` 通信/信函；`archival_series` 档案系列/卷宗；`collection_record` 馆藏/编目记录；`other` 无法归入以上类别的有据档案性文献。

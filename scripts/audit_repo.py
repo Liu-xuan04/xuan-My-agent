@@ -122,6 +122,9 @@ VALID_SUB_TYPES = {
         "incident", "experiment", "discovery", "other",
     },
     "family": {"lineage", "branch", "other"},
+    "building": {
+        "enclosed_structure", "bridge", "tower", "monument", "fortification", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)

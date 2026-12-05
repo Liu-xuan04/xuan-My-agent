@@ -240,7 +240,7 @@
 **判定（place 侧）**：该对象是否作为“一处位置/空间”被谈论？
 
 - 是 → `place`。
-- 作为一栋有形的建造物被谈论 → `building`。**building 侧待第 10 项对齐**。
+- 作为一栋有形的建造物被谈论 → `building`。building 侧已定稿，完整一问见 building 段。
 - 作为有组织职能的集体被谈论 → `institution`。**institution 侧待第 7 项对齐**。
 - 作为有管辖范围的政治主体被谈论 → `polity`。**polity 侧待第 11 项对齐**。
 
@@ -286,9 +286,56 @@
 
 ### building
 
-- 名称：`name_zh`、`name_en`、`name_original`、`aliases`、`historical_names`。
-- 基本信息：`building_type`、`use`、`construction_start`、`construction_end`、`current_status`、`location`。
-- 条目组：营建参与者；营建沿革；所有权；管理与使用；内部空间与作品；评价与研究。
+**判定（place / building 完整一问）**：该对象是作为一处位置/空间被谈论，还是作为一栋有形的建造物被谈论？
+
+- 作为一处位置/空间被谈论 → `place`。
+- 作为一栋有形的建造物被谈论 → `building`。
+
+**遗址的归侧**：`archaeological_site` 留在 `place`，不归 `building`。遗址/遗址区作为地点/空间被谈论 → `place`；`building` 只收作为有形的建造物被谈论的对象。一个对象只建一份 KU，不在两边重复；此条不改动 `place` 已定稿的 sub_type。
+
+**与已定稿类型的边界**：
+
+- 与 work：不可移动、可进入的建造物 vs 可移动、可观看触摸的造物。
+- 与 institution：建造物本身 vs 设在其中的集体。
+- 与 event：建造物 vs 建造/落成/损毁这类一次性发生。
+- 与 place：建造物 vs 它所在的位置/空间；具体地点只在关系区引用。
+
+**正文条目组（R=必填，C=条件，O=可选）**
+
+- `### 名称`（R）
+  - `name_zh`（R）：中文名；与 `title` 一致。
+  - `name_en`（R）：英文名；与 `title` 中的英文名指向同一对象。
+  - `name_original`（C）：原语名及语言。
+  - `aliases`（O）：有据别名，逐条附证据。
+  - `historical_names`（O）：历史名称，逐条写名称、适用时间、范围、语言、证据。
+- `### 基本信息`（R）
+  - `structure_type`（C）：建造物性质；不与 `sub_type` 重复时使用。
+  - `use`（C）：用途。
+  - `construction_start`（C）：建造开始时间或明确精度。
+  - `construction_end`（C）：建造完成时间或明确精度。
+  - `current_status`（C）：现存/毁坏/遗址等状态及观察/来源日期。
+  - `location_note`（C）：来源中的地点描述；可解析到 `place` 的引用只在关系区。
+- `### 营建参与者与沿革`（C）
+  - 营建角色：只写一般角色定义（角色名称、职责、参与时间、范围、证据）；具体 `person` / `institution` 只在关系区。
+  - 沿革：时间；新建/扩建/改建/修复/毁损；具体部位；证据；具体 `event` 引用只在关系区。
+- `### 所有权与管理`（C）
+  - 所有权：时间；所有者角色；权利范围；取得/转移方式；证据。
+  - 管理与使用：时间；管理者/使用者角色；用途；范围；证据。
+  - 具体 `person` / `institution` / `place` 引用只在关系区。
+- `### 内部空间与作品`（C）
+  - 空间/部位：名称、位置、形制、证据。
+  - 具体 `work` 引用只在关系区；空间归 building，独立作品归 work。
+- `### 评价与研究`（O）
+  - 评价：评价者、时间、所评方面、内容、出处。
+  - 研究文献：题名/作者/年份/相关性/已读状态/证据。
+
+**关系区派生（不手填）**：设计者/建造者/委托者/赞助者（person/institution）、所有者/管理者/使用者（person/institution）、所在地（place）、相关 work、相关 event、相关 institution、相关 polity/civilization。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+
+**值形式**：
+- 名称：`中文（英文）`；原语名另列。
+- 日期：ISO `YYYY-MM-DD`，或 `约<年份>`、`<年份>?`、`<年代>`；只有年份不得补成 1 月 1 日。
+- 证据：`[S1，L338]`。
+- 未知：`未核` / `未载` / `不适用`；不写 `待补` / `None`。
 
 ### polity
 

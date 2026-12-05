@@ -293,7 +293,7 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 ## 地点（Place）
 
-- 判定（place 侧）：作为一处位置/空间被谈论 → `place`；作为一栋有形的建造物被谈论 → `building`（building 侧待第 10 项对齐）；作为有组织职能的集体被谈论 → `institution`（institution 侧待第 7 项对齐）；作为有管辖范围的政治主体被谈论 → `polity`（polity 侧待第 11 项对齐）。
+- 判定（place 侧）：作为一处位置/空间被谈论 → `place`；作为一栋有形的建造物被谈论 → `building`（building 侧已定稿；完整一问见 building 段）；作为有组织职能的集体被谈论 → `institution`（institution 侧已定稿；完整一问见 institution 段）；作为有管辖范围的政治主体被谈论 → `polity`（polity 侧待第 11 项对齐）。
 - 以上三向只写在 place 侧；不替 building / institution / polity 定字段，也不单方面把边界定死。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 place 段。
@@ -304,27 +304,16 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 ## 建筑（Building）
 
-> 字段为 Step 1 占位，Step 2 再定稿；只写来源支持的字段，不留空占位。
-
-```yaml
-sub_type: architectural_work | bridge | tower | monument | other
-name_en: <标准英文名>
-name_original: <原语言名>
-language_original: <ISO 639-1>
-location:
-  - <地点/坐标>
-architect: []
-completed_year: <建成/存续时期>
-style: <风格/类型>
-materials: []
-dimensions: <尺度/规模>
-current_status: <现存/毁坏/遗址>
-associated_institutions: []
-associated_events: []
-image_assets: []
-```
-
-> 建筑是人工建造的实体结构与空间形态；自然地点归 `place`，组织归 `institution`，其他作品/实物归 `work`。建筑落成、毁坏等发生项归 `event`。
+- 判定（place / building 完整一问）：作为一处位置/空间被谈论 → `place`；作为一栋有形的建造物被谈论 → `building`。
+- 遗址的归侧：`archaeological_site` 留在 `place`，不归 `building`；一个对象只建一份 KU，不在两边重复。
+- 与 work：不可移动、可进入的建造物 vs 可移动、可观看触摸的造物。
+- 与 institution：建造物本身 vs 设在其中的集体。
+- 与 event：建造物 vs 建造/落成/损毁这类一次性发生。
+- 与 place：建造物 vs 它所在的位置/空间；具体地点只在关系区引用。
+- `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体建筑名作为 sub_type。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 building 段。
+- 设计者/建造者/委托者/赞助者、所有者/管理者/使用者、所在地、相关 work/event/institution/polity/civilization 只在关系区。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 

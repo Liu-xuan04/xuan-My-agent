@@ -13,7 +13,7 @@
 > **该对象是否作为“一处位置/空间”被谈论？**
 
 - **是** → `place`。
-- 作为一栋有形的建造物被谈论 → `building`。**building 侧待第 10 项对齐。**
+- 作为一栋有形的建造物被谈论 → `building`。building 侧已定稿；完整一问见 `step-02-building.md`。
 - 作为有组织职能的集体被谈论 → `institution`。**institution 侧待第 7 项对齐。**
 - 作为有管辖范围的政治主体被谈论 → `polity`。**polity 侧待第 11 项对齐。**
 
@@ -146,5 +146,5 @@ R=必填，C=条件，O=可选。
 ## 八、未完成
 
 - `pytest` 已跑：245 passed, 5 skipped（缺原项目结构节点）。
-- building 侧待第 10 项对齐；institution 侧待第 7 项；polity 侧待第 11 项。
+- building 侧已定稿；institution 侧已定稿；polity 侧待第 11 项。
 - 其余 6 类的 sub_type 与条目组口径仍待逐类定稿。
