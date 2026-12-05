@@ -59,3 +59,12 @@
 - 参与角色只写一般角色定义；提出者/发展者、实践者、示例作品、前身/后续 procedure、实施案例中的具体人物/机构/作品只在关系区。
 - `scripts/audit_repo.py` 新增 procedure `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
 
+### term 字段定稿
+
+- 判定/先后：可下定义 → term；可重复操作 → procedure；凝固成文本/实物 → work。
+- 具体技法名称归 term（`technique_name`）；procedure 的 sub_type 不含具体技法名，已移除 `painting_technique`。
+- `sub_type`：`concept | technique_name | design_principle | theoretical_framework | methodology | classification | other`。
+- 提出者/机构、上位/下位/相关术语、来源实例中的具体对象只在关系区。
+- 多词主张/思想整体登记为“待定对象（非类型候选）”，暂不建卡，留到 Step 4。
+- `scripts/audit_repo.py` 新增 term `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
+

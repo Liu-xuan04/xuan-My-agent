@@ -126,7 +126,7 @@ sources:
 | work | painting / print / poster / calendar_poster / map / diagram / book_illustration / design_object / sculpture / photograph / other | 已定 |
 | publication | book / edited_volume / book_chapter / journal_article / report / textbook / manifesto / other | 已定 |
 | archive | manuscript / correspondence / archival_series / collection_record / other | 已定 |
-| term | 待定 | Step 2 待定 |
+| term | concept / technique_name / design_principle / theoretical_framework / methodology / classification / other | 已定 |
 | procedure | manufacturing / design_method / workflow / analytical_method / other | 已定 |
 | event | 待定 | Step 2 待定 |
 
@@ -139,6 +139,7 @@ sources:
 - **publication**：`book` 专著/单行本；`edited_volume` 编者卷/论文集；`book_chapter` 书中章节；`journal_article` 期刊论文；`report` 报告；`textbook` 教材；`manifesto` 宣言/小册子；`other` 无法归入以上类别的有据出版物。
 - **archive**：`manuscript` 手稿；`correspondence` 通信/信函；`archival_series` 档案系列/卷宗；`collection_record` 馆藏/编目记录；`other` 无法归入以上类别的有据档案性文献。
 - **procedure**：`manufacturing` 制造/生产工艺；`design_method` 设计方法；`workflow` 工作流程/程序；`analytical_method` 分析/研究方法；`other` 无法归入以上类别的有据操作知识。具体技法名称归 `term`，操作步骤归 `procedure`；不得把具体技法名写成 procedure 的 sub_type。
+- **term**：`concept` 一般概念/范畴；`technique_name` 技法/工艺名称（名称本身，不是操作步骤）；`design_principle` 设计原则；`theoretical_framework` 理论框架；`methodology` 方法论/方法体系名称；`classification` 分类/类型名称；`other` 无法归入以上类别的有据术语。
 
 ## 六、值形式与证据格式
 

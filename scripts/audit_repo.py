@@ -105,6 +105,10 @@ VALID_SUB_TYPES = {
     "procedure": {
         "manufacturing", "design_method", "workflow", "analytical_method", "other",
     },
+    "term": {
+        "concept", "technique_name", "design_principle", "theoretical_framework",
+        "methodology", "classification", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)

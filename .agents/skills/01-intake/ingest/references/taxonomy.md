@@ -242,20 +242,13 @@ associated_publications: []
 
 ## Term（术语）
 
-```yaml
-sub_type: concept_name | design_principle | theoretical_framework | methodology | classification | other
-name_en: <标准英文名>
-term_original: <原文术语>
-term_original_language: <ISO 639-1>
-term_zh: <中文学术译名>
-academic_translation_status: confirmed | provisional | disputed | machine_suggested
-proposed_by:
-  - ../units/persons/<person-id>.md
-definition: >
-  <核心定义（可多行）>
-domain: [<适用领域>]
-related_terms: [<相关术语>]
-```
+- 判定（term / procedure / work）：一个词或名称可下定义 → `term`；可重复的操作 → `procedure`；凝固成文本或实物 → `work`。
+- 先后：先判断是否可下定义；若不是，再判断是否可重复操作；若既不是概念也不是操作，而是凝固成文本/实物的成果，归 `work`。
+- 同一技术可拆成 `term`（名称/定义）+ `procedure`（操作步骤）+ `work`（文本/实物），用关系连接，不复制。
+- `sub_type` 受控值见字段契约 §5.1–5.2；未列出的值非法。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 term 段。
+- 提出者/机构、上位/下位/相关术语、来源实例中的具体对象只在关系区，不写入内容条目组。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 

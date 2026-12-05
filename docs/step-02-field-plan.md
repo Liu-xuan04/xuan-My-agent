@@ -238,7 +238,7 @@ weak_associations: []
 | 3a | publication | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
 | 3b | archive | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
 | 4 | procedure | 已定稿 | [step-02-procedure.md](step-02-procedure.md) |
-| 5 | term | 待开始 | — |
+| 5 | term | 已定稿 | [step-02-term.md](step-02-term.md) |
 | 6 | place | 待开始 | — |
 | 7 | institution | 待开始 | — |
 | 8 | event | 待开始 | — |
