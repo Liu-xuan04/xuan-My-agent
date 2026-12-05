@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "processing_profile": "compact-v4",
+  "doc_id": "2026-unknown-prehistory",
+  "title": "第1章 史前时代",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-unknown-prehistory/source.md",
+      "sha256": "sha256:540422c4409376dd1fbfe63d593340a79435ca557ea9fc756eae9bd715739591",
+      "bytes": 25077,
+      "role": "main_text"
+    }
+  ],
+  "processing_scope": {
+    "profile": "compact-v4",
+    "assets": [
+      "02-sources/2026-unknown-prehistory/source.md"
+    ],
+    "mode": "full_asset"
+  },
+  "input_fingerprint": "sha256:8d1ece9ca02604225f04fdbbe828617e2917cb91eb283192235aa04d839f2863",
+  "coverage": {
+    "source_blocks_total": 62,
+    "source_blocks_reviewed": 62,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 145,
+    "scope_lines_reviewed": 145,
+    "coverage": "100%",
+    "source_blocks_with_candidate_refs": 42
+  },
+  "semantic_units": {
+    "total": 24,
+    "with_source_refs": 24,
+    "source_blocks_with_refs": 42,
+    "source_blocks_without_refs": 20
+  },
+  "candidate_counts": {
+    "unit": {
+      "approved": 19,
+      "deferred": 10,
+      "no_delta": 1,
+      "rejected": 1
+    },
+    "claim": {
+      "approved": 13
+    },
+    "relation": {
+      "approved": 3,
+      "deferred": 1
+    }
+  },
+  "apply_summary": {
+    "total_applied": 35,
+    "unit": 19,
+    "claim": 13,
+    "relation_explicit": 3,
+    "relation_index_total": 5,
+    "not_applied": {
+      "deferred": 11,
+      "rejected": 1,
+      "no_delta": 1
+    }
+  },
+  "stage": "typed_write_back",
+  "status": "write_back_complete",
+  "semantic_acceptance_declared": false,
+  "created_at": "2026-12-05",
+  "updated_at": "2026-12-05",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:0e2815b413326141869b6ffcfcfb03fdcc41769b4e9b7c01a2f4375b0b6e862d",
+    "semantic-units.jsonl": "sha256:25c79aaf27ddeb2b23f3a0eabc49565d52f4e5e4c57f03280916b1ee33d95a59",
+    "candidate-ledger.jsonl": "sha256:7582e2c26730f26e2c55c6a516428e43434b757c8b009b6dcf8a932741bfd9f6",
+    "summary.md": "sha256:dcf76acb19a63d8e10288f2ca83ce120b8be72a97a8d00d4ffd1788515f1a05b"
+  }
+}

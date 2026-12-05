@@ -1,2 +1,582 @@
-# 新项目断言表；尚无断言。
-[]
+- claim_id: claim-prehistory-design-origins
+  statement_zh: 工具制造可视为设计的最早载体形式，因为工具制造与后世批量生产货物的设计有相似目的性。
+  statement_en: Tool making can be regarded as the earliest carrier form of design, because tool making shares a similar purposiveness
+    with the design of mass-produced goods in later ages.
+  claim_type: interpretive_claim
+  attribution: 文本作者
+  certainty: author_argument
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L8-L13
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-visual-representation
+  statement_zh: 视觉再现以自我意识的形式出现，使后代能依靠前人记录经验并帮助更后来的人。
+  statement_en: Visual representation emerged as a form of self-awareness, enabling later generations to rely on predecessors'
+    recorded experience and to help those who came still later.
+  claim_type: interpretive_claim
+  attribution: 文本作者
+  certainty: author_claim
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L18-L19
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-language-origins
+  statement_zh: 口语起源不明确；有肢体动作先于声音与交谈为基础两类观点；声音与视觉符号逐步对等。
+  statement_en: The origin of spoken language is unclear; some scholars hold that language originated in gesture before sound,
+    while others hold that conversation is the basis of language; sound and visual signs gradually became equivalent.
+  claim_type: contested_claim
+  attribution: 文本转述的学者观点
+  certainty: disputed
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L22-L23
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-writing-systems
+  statement_zh: 书写系统在石器时代后独立出现于美索不达米亚（约公元前3200年）、中国（约公元前1800年）和中美洲（约公元前600年）。
+  statement_en: Writing systems appeared independently after the Stone Age in Mesopotamia (c. 3200 BCE), China (c. 1800 BCE),
+    and Mesoamerica (c. 600 BCE).
+  claim_type: factual_claim
+  attribution: 文本作者/来源
+  certainty: source_date_estimates
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L24-L27
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-out-of-africa
+  statement_zh: 文本称近期 DNA 比较支持‘走出非洲’，并称智人从非洲迁出、未与当地早期物种发生基因混合。
+  statement_en: The text states that recent DNA comparisons support “Out of Africa” and that Homo sapiens migrated out of
+    Africa without genetic mixing with local early species.
+  claim_type: contested_claim
+  attribution: 文本引用的近期 DNA 研究
+  certainty: text_reports_recent_dna_support
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L30-L33
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-tools-body-extension
+  statement_zh: 工具是身体的延伸或弥补；最早工具可能源于打猎/准备食物的需要。
+  statement_en: Tools are extensions or compensations of the human body; the earliest tools may have arisen from the need
+    to hunt or prepare food.
+  claim_type: interpretive_claim
+  attribution: 文本作者的推测
+  certainty: speculative
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L36-L37
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-acheulean-symbolic
+  statement_zh: Kohn 与 Mithen 认为许多手斧可能有象征目的，部分斧头实际使用尺寸过大或过小，文本还转述了手斧可能作为男性展示品的推测。
+  statement_en: Kohn and Mithen argue that many handaxes may have had symbolic purposes; some axes were too large or too small
+    for practical use, and the text also relays the speculation that handaxes may have served as male display objects.
+  claim_type: interpretive_claim
+  attribution: Kohn / Mithen；文本转述
+  certainty: speculative_attributed
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L46-L46
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-neolithic-transition
+  statement_zh: 新石器时代是从狩猎采集游牧群体向耕作、驯养和定居社群转换的时期；第一个定居社会并非出现在新石器时代。
+  statement_en: The Neolithic is the period of transition from nomadic hunter-gatherer groups to sedentary communities based
+    on cultivation, animal domestication, and fixed dwellings; the first sedentary societies did not appear in the Neolithic.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: historical_claim
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L96-L97
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-cave-art-interpretation
+  statement_zh: 欧洲旧石器洞穴壁画约公元前40000至公元前10000年；学者否定早期狩猎魔力/宗教意义设想，更倾向解释为对狩猎者实际观察的描述。
+  statement_en: European Paleolithic cave paintings date to roughly 40000–10000 BCE; scholars have rejected earlier ideas
+    of hunting magic or religious meaning and increasingly interpret them as descriptions of hunters' actual observations.
+  claim_type: contested_claim
+  attribution: 文本转述的学者观点
+  certainty: disputed
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L116-L119
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-rock-art-writing
+  statement_zh: 没有理论能确定地把洞穴壁画/岩石艺术与第一个文字系统联系起来；早期岩石雕刻与类文字标记有明显联系，但过渡并非必然。
+  statement_en: No theory can deterministically link cave paintings or rock art to the first writing systems; early rock engravings
+    show a clear connection with early proto-writing marks, but the transition was not inevitable.
+  claim_type: contested_claim
+  attribution: 文本作者/学者
+  certainty: uncertain
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L126-L129
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-pottery-craft
+  statement_zh: 绳文陶罐代表早期工艺而非工具制造，因为器皿设计生成物的恒定形态，是对黏土材料的成功运用。
+  statement_en: Jomon pottery represents early craft rather than tool making, because the vessel design produced a constant
+    form of object, a successful use of clay.
+  claim_type: interpretive_claim
+  attribution: 文本作者
+  certainty: author_interpretation
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L110-L111
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-sickles
+  statement_zh: 镰刀可追溯至1.8万年至8000年前，表明农业成为定居社会主要活动前原始耕作工具已存在很久。
+  statement_en: Sickles can be traced to 18000–8000 years ago, indicating that primitive cultivation tools existed long before
+    agriculture became the main activity of sedentary societies.
+  claim_type: factual_claim
+  attribution: 文本作者/考古发现
+  certainty: archaeological_inference
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L100-L101
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-prehistory-oldest-rock-art
+  statement_zh: 许多学者称最古老岩石文化是中央邦礼堂洞穴石刻，至少29万年，随碳年代测定精确化可能达70万年。
+  statement_en: Many scholars call the rock engravings in the Auditorium Cave in Madhya Pradesh the oldest rock art, at least
+    290,000 years old, and suggest that with more precise radiocarbon dating it may reach 700,000 years.
+  claim_type: contested_claim
+  attribution: 文本转述的学者观点
+  certainty: disputed_dates
+  source:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    chapter_id: 第1章 史前时代
+    source_span: L114-L115
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-uneven-development
+  statement_zh: 尽管世界各地都出现定居文明，这一时期文明的发展并不均衡；主要成就包括制陶、青铜和铁器技艺、船只设计制造、城市居住区、农田水利工程以及建筑与纪念物。
+  statement_en: Although sedentary civilizations appeared across the world, their development in this period was uneven; major
+    achievements included pottery, bronze and iron craft, ship design and construction, large urban settlements, irrigation
+    works, and buildings and monuments.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: author_argument
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L7
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-civilization-definition
+  statement_zh: “文明”大体指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工；它不同于此前的小型定居社会和早期游牧部落。
+  statement_en: “Civilization” broadly refers to a highly internally organized urban society with social classes, law, trade,
+    and division of labor; it differs from earlier small sedentary societies and from the early nomadic tribes that emerged
+    from them.
+  claim_type: interpretive_claim
+  attribution: 文本作者/来源
+  certainty: source_definition
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L11
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-sumer-first-writing
+  statement_zh: 美索不达米亚南部苏美尔是首个出现文字的早期文明地；其前有奥贝德文明，约公元前5300年至公元前4000年。
+  statement_en: Sumer in southern Mesopotamia is the earliest early-civilization site with writing; it was preceded by the
+    Ubaid civilization, dated to about 5300–4000 BCE.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: source_date_estimates
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L13
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-ubaid-division
+  statement_zh: 奥贝德彩陶需要制陶和上釉两道工序，精于不同工序的工匠合作完成；美索不达米亚陶器生产可能是劳动分工的先例。
+  statement_en: Ubaid painted pottery required two processes, potting and glazing, with artisans specializing in different
+    processes cooperating; Mesopotamian pottery production may have been a precedent for this division of labor.
+  claim_type: interpretive_claim
+  attribution: 文本作者
+  certainty: interpretive
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L15-L25
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-potter-wheel
+  statement_zh: 奥贝德人可能是最早使用陶轮的人；一些学者把陶轮看作第一个机械装置，因为部件可在人力驱动下转动。
+  statement_en: The Ubaid people may have been the earliest users of the potter's wheel; some scholars regard it as the first
+    mechanical device because its parts could be turned under human power.
+  claim_type: contested_claim
+  attribution: 文本转述的学者观点
+  certainty: speculative_attributed
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L27
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-plow
+  statement_zh: 犁可能是奥贝德人或更早居民发明的第一个由动物而非人类驱动的复合工具，最早可追溯约6000年前。
+  statement_en: The plow may have been invented by the Ubaid people or earlier inhabitants and was possibly the first composite
+    tool driven by animals rather than humans, dating back about 6000 years.
+  claim_type: interpretive_claim
+  attribution: 文本作者的推测
+  certainty: speculative
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L29
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-sumer-city-states
+  statement_zh: 苏美尔文明由大约12个城邦组成；每个城邦有供奉保护神、祭司和国王的神庙。
+  statement_en: Sumerian civilization consisted of about twelve city-states; each city-state had a temple dedicated to its
+    patron deity, with priests and a king.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: factual_claim
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L31
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-cuneiform
+  statement_zh: 楔形文字是最早有记载的文字，可追溯至公元前3000年前，发源于象形文字系统。
+  statement_en: Cuneiform is the earliest recorded writing, dating to before 3000 BCE and originating from a pictographic
+    system.
+  claim_type: factual_claim
+  attribution: 文本作者/学者
+  certainty: source_date_estimate
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L39
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-seals-authority
+  statement_zh: 苏美尔印章通过全体平民都能辨识的图案证明物件官方性，是特定图像具备公众权威性的早期例子。
+  statement_en: Sumerian seals used patterns recognizable to the whole populace to prove an object's official character and
+    were an early example of images possessing public authority.
+  claim_type: interpretive_claim
+  attribution: 文本作者
+  certainty: interpretive
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L57
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-coin
+  statement_zh: 苏美尔印章导致公元前7世纪吕底亚人制造标准重量硬币；硬币是价值象征，秉承苏美尔印章的外形。
+  statement_en: Sumerian seals led the Lydians of western Anatolia to produce standard-weight coins in the seventh century
+    BCE; coins are symbols of value and inherited the external form of Sumerian seals.
+  claim_type: interpretive_claim
+  attribution: 文本作者
+  certainty: interpretive
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L61-L63
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-iron-hittites
+  statement_zh: 赫梯人可能是第一个用铁制作武器的种族；亚述人是最有效地将铁用于军事用途的种族。
+  statement_en: The Hittites may have been the first people to make weapons from iron; the Assyrians were the most effective
+    at using iron for military purposes.
+  claim_type: contested_claim
+  attribution: 文本作者
+  certainty: contested
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L89
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-phoenician-alphabet
+  statement_zh: 腓尼基人在叙利亚北闪米特字母基础上发明了被认为是首个字母文字系统的音标字母系统；现存最早字母刻于比布鲁斯国王阿希雷姆石棺，约公元前11世纪。
+  statement_en: The Phoenicians invented what is considered the first alphabetic writing system on the basis of the North
+    Semitic alphabet; the earliest surviving Phoenician letters are carved on the sarcophagus of King Ahiram of Byblos and
+    date to about the eleventh century BCE.
+  claim_type: contested_claim
+  attribution: 文本作者/学者
+  certainty: contested
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L124
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-phoenician-alphabet-spread
+  statement_zh: 腓尼基商人把腓尼基字母传播至整个地中海地区，使其成为该时期应用最广泛的文字系统；它直接促进希腊和罗马字母的形成，并经形式变化影响阿拉伯、希伯来以及可能的印度婆罗米字母。
+  statement_en: Phoenician merchants spread the alphabet throughout the Mediterranean, making it the most widely used writing
+    system of the period; it directly contributed to the formation of the Greek and Roman alphabets and, through formal changes,
+    influenced the Arabic and Hebrew alphabets and possibly the Indian Brahmi script.
+  claim_type: contested_claim
+  attribution: 文本作者
+  certainty: contested
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L124
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-yangshao-symbols
+  statement_zh: 仰韶文化陶器上的抽象符号曾被认为可能是早期汉字例证，但这一说法受到强烈质疑；近来部分学者认为这些符号是部落图腾或陶工身份标志，也可能纯粹是装饰性的。
+  statement_en: Abstract symbols on Yangshao pottery were once considered possible evidence of early Chinese characters, but
+    this claim has been strongly questioned; some recent scholars regard the symbols as tribal totems or potters' identity
+    marks, or possibly as purely decorative.
+  claim_type: contested_claim
+  attribution: 文本转述的学者观点
+  certainty: contested
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L216
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-egypt-hieroglyphs
+  statement_zh: 埃及象形文字最早可追溯至公元前3100年左右的第一王朝早期，已知最晚刻于公元前394年。
+  statement_en: Egyptian hieroglyphs date at the earliest to around 3100 BCE in the Early First Dynasty, and the latest known
+    carving is from 394 BCE.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: factual_claim
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L134
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-linear-script
+  statement_zh: 克里特线形文字最早为象形文字，公元前2100至公元前1700年用于克里特岛；线形文字A约公元前1700至公元前1550年使用，线形文字B约公元前1450年出现。
+  statement_en: The earliest Cretan script was pictographic and was used on Crete between 2100 and 1700 BCE; Linear A was
+    used around 1700–1550 BCE, and Linear B appeared around 1450 BCE.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: factual_claim
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L177
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-indus-script
+  statement_zh: 印度河流域印章上的标记似乎是尚未破译的文字，迄今为止仅确定400到600个字符。
+  statement_en: The marks on Indus Valley seals appear to be an undeciphered script; only 400 to 600 characters have been
+    identified so far.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: factual_claim
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L198
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-indus-decline
+  statement_zh: 印度河流域文明延续约1200年；关于其衰落原因尚无一致意见，但人们普遍认为环境变化是一个因素。
+  statement_en: The Indus Valley civilization lasted about 1200 years; there is no consensus on the cause of its decline,
+    but environmental change is widely considered a factor.
+  claim_type: contested_claim
+  attribution: 文本作者/学界
+  certainty: contested
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L210
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-xia-disputed
+  statement_zh: 中国传统年代学称夏朝为第一个朝代（公元前2070至公元前1600年），但 Sarah Allan 等学者对夏朝的存在有很大争议，认为商朝是考古发现能证实存在的第一个朝代。
+  statement_en: Traditional Chinese chronology calls the Xia the first dynasty (2070–1600 BCE), but scholars such as Sarah
+    Allan strongly dispute the existence of the Xia and regard the Shang as the first dynasty confirmed by archaeology.
+  claim_type: contested_claim
+  attribution: 文本转述的学者观点
+  certainty: contested
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L220
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-oracle-bone
+  statement_zh: 中国首个文字记载出现在商朝，是刻在兽骨和龟甲上用于占卜的文辞，起源于大约公元前1200年。
+  statement_en: China's earliest recorded writing appeared in the Shang dynasty as divination texts carved on animal bones
+    and turtle shells, originating around 1200 BCE.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: factual_claim
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L252
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-chinese-writing
+  statement_zh: 中文到公元前1400年约有2500到3000个文字；秦始皇在公元前2世纪统一文字为小篆。
+  statement_en: By 1400 BCE the Chinese writing system contained about 2500 to 3000 characters; Qin Shi Huang unified the
+    script as Small Seal Script in the second century BCE.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: factual_claim
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L266
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-african-iron
+  statement_zh: 非洲冶铁起源尚无一致意见；一些考古学家认为非洲冶铁独立发展，另一些认为技术从外部传入，可能经腓尼基人传到迦太基后再传沿海。
+  statement_en: There is no consensus on the origins of ironworking in Africa; some archaeologists argue that it developed
+    independently, while others hold that the technology was introduced from outside, possibly by the Phoenicians to Carthage
+    and then by sea to coastal areas.
+  claim_type: contested_claim
+  attribution: 文本转述的学者观点
+  certainty: contested
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L278
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。
+- claim_id: claim-early-civ-european-bronze
+  statement_zh: 欧洲青铜时代以工具发展为代表，地区时期不同；英国青铜时代普遍被认为自公元前2100至公元前700年。
+  statement_en: The European Bronze Age is represented by tool development, with different regional chronologies; the British
+    Bronze Age is generally dated to 2100–700 BCE.
+  claim_type: factual_claim
+  attribution: 文本作者
+  certainty: factual_claim
+  source:
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    chapter_id: 第2章 早期文明
+    source_span: L282
+  status: source_backed
+  created: '2026-12-05'
+  updated: '2026-12-05'
+  notes: statement_en 为忠实工作翻译；原文为中文。

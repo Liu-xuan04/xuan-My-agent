@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "processing_profile": "compact-v4",
+  "doc_id": "2026-unknown-early-civilization",
+  "title": "第2章 早期文明",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-unknown-early-civilization/source.md",
+      "sha256": "sha256:3edb8c2442bcd622e15fa76db15b0a1903c7ce2095acea0206f833a93d102c02",
+      "bytes": 55634,
+      "role": "main_text"
+    }
+  ],
+  "processing_scope": {
+    "profile": "compact-v4",
+    "assets": [
+      "02-sources/2026-unknown-early-civilization/source.md"
+    ],
+    "mode": "full_asset"
+  },
+  "input_fingerprint": "sha256:1989f00826bdfe5811a60c77552b1c4b9004a2306147319c5a0bd6988d9bab61",
+  "coverage": {
+    "source_blocks_total": 143,
+    "source_blocks_reviewed": 143,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 368,
+    "scope_lines_reviewed": 368,
+    "coverage": "100%",
+    "source_blocks_with_candidate_refs": 102
+  },
+  "semantic_units": {
+    "total": 24,
+    "with_source_refs": 24,
+    "source_blocks_with_refs": 102,
+    "source_blocks_without_refs": 41
+  },
+  "candidate_counts": {
+    "unit": {
+      "approved": 19,
+      "deferred": 10,
+      "no_delta": 3
+    },
+    "claim": {
+      "approved": 23
+    },
+    "relation": {
+      "approved": 2
+    }
+  },
+  "apply_summary": {
+    "total_applied": 44,
+    "unit": 19,
+    "claim": 23,
+    "relation_explicit": 2,
+    "relation_index_total": 9,
+    "existing_target_no_delta": 3,
+    "deferred": 10
+  },
+  "stage": "typed_write_back",
+  "status": "write_back_complete",
+  "semantic_acceptance_declared": false,
+  "created_at": "2026-12-05",
+  "updated_at": "2026-12-05",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:60c78b5565c7f9753e74d0fde86969ff1b84c30f50dcf6f9318fc3c7ee32388f",
+    "semantic-units.jsonl": "sha256:27b6362c12a5c308d65b897a0e38ac153578ccee9dd70723c2358b5b55b202fd",
+    "candidate-ledger.jsonl": "sha256:dbd2441034c308e9638172901e5ca7509509ef8dd8680b1a03afc899ab66614a",
+    "summary.md": "sha256:475d3e6a7168d79c5744e81fd543d732696169ab786d9d0ce2231a5dc7230471"
+  }
+}

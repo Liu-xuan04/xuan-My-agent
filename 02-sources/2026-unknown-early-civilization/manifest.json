@@ -5,7 +5,7 @@
   "citation": "第2章 早期文明（来源未载作者、书名、出版信息；MinerU 转换稿，2026-12-05 接收）",
   "source_type": "book_chapter",
   "language": "zh",
-  "status": "registered",
+  "status": "processed",
   "fingerprint_mode": "text_crlf_to_lf_v1",
   "source_assets": [
     {
@@ -19,7 +19,8 @@
     "profile": "compact-v4",
     "assets": [
       "02-sources/2026-unknown-early-civilization/source.md"
-    ]
+    ],
+    "mode": "full_asset"
   },
   "input_fingerprint": "sha256:1989f00826bdfe5811a60c77552b1c4b9004a2306147319c5a0bd6988d9bab61",
   "received_at": "2026-12-05",
@@ -29,5 +30,32 @@
     "publication_year": null,
     "note": "Provided as MinerU markdown; publication metadata not present in the supplied file."
   },
-  "original_filename": "MinerU_markdown_6第2章早期文明_2129110728077299712.md"
+  "original_filename": "MinerU_markdown_6第2章早期文明_2129110728077299712.md",
+  "processing_profile": "compact-v4",
+  "stage": "typed_write_back",
+  "coverage": {
+    "source_blocks_total": 143,
+    "source_blocks_reviewed": 143,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 368,
+    "scope_lines_reviewed": 368,
+    "coverage": "100%",
+    "source_blocks_with_candidate_refs": 102
+  },
+  "candidate_counts": {
+    "unit": {
+      "approved": 19,
+      "deferred": 10,
+      "no_delta": 3
+    },
+    "claim": {
+      "approved": 23
+    },
+    "relation": {
+      "approved": 2
+    }
+  }
 }

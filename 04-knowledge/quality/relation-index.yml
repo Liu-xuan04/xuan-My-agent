@@ -1,2 +1,146 @@
-# 新项目空关系投影；使用 build_relation_index.py 重建。
-[]
+# Relation Index v2.1
+# generated: 2026-12-05
+# total: 9
+# sources: {'explicit': 5, 'inferred_by_rule': 4}
+
+- source: places/sumer.md
+  source_type: place
+  target: places/mesopotamia.md
+  target_type: place
+  relation_type: located_at
+  inverse_relation_type: null
+  note: 文本称苏美尔位于美索不达米亚南部。
+  evidence: 第2章 早期文明，L13
+  evidence_ref: &id001
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    source_span: L13
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: buildings/great-pyramid.md
+  source_type: building
+  target: places/egypt.md
+  target_type: place
+  relation_type: located_at
+  inverse_relation_type: null
+  note: 文本称吉萨大金字塔位于埃及。
+  evidence: 第2章 早期文明，L132-L146
+  evidence_ref: &id002
+    doc_id: 2026-unknown-early-civilization
+    source_file: 02-sources/2026-unknown-early-civilization/source.md
+    source_span: L132-L146
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: terms/handaxe.md
+  source_type: term
+  target: terms/acheulean.md
+  target_type: term
+  relation_type: part_of
+  inverse_relation_type: null
+  note: 文本称手斧是阿舍利工具中以形状划分的几种类型。
+  evidence: 第1章 史前时代，L42-L44
+  evidence_ref:
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    source_span: L42-L44
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: evidence_backed_relation
+- source: terms/mousterian.md
+  source_type: term
+  target: procedures/levallois-technique.md
+  target_type: procedure
+  relation_type: uses_procedure
+  inverse_relation_type: null
+  note: 文本称莫斯特类型由勒瓦卢瓦技术这种复杂工序制作。
+  evidence: 第1章 史前时代，L75-L76
+  evidence_ref: &id003
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    source_span: L75-L76
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: terms/oldowan.md
+  source_type: term
+  target: terms/acheulean.md
+  target_type: term
+  relation_type: predecessor_of
+  inverse_relation_type: null
+  note: 文本称阿舍利工具在奥杜韦工具制造逐渐衰落的时期传播；据此记录奥杜韦先于阿舍利。
+  evidence: 第1章 史前时代，L40-L42
+  evidence_ref: &id004
+    doc_id: 2026-unknown-prehistory
+    source_file: 02-sources/2026-unknown-prehistory/source.md
+    source_span: L40-L42
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: places/mesopotamia.md
+  source_type: place
+  target: places/sumer.md
+  target_type: place
+  relation_type: location_of
+  inverse_relation_type: located_at
+  note: auto-inverse of located_at
+  evidence: 第2章 早期文明，L13
+  evidence_ref: *id001
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: places/egypt.md
+  source_type: place
+  target: buildings/great-pyramid.md
+  target_type: building
+  relation_type: location_of
+  inverse_relation_type: located_at
+  note: auto-inverse of located_at
+  evidence: 第2章 早期文明，L132-L146
+  evidence_ref: *id002
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: procedures/levallois-technique.md
+  source_type: procedure
+  target: terms/mousterian.md
+  target_type: term
+  relation_type: procedure_used_by
+  inverse_relation_type: uses_procedure
+  note: auto-inverse of uses_procedure
+  evidence: 第1章 史前时代，L75-L76
+  evidence_ref: *id003
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/acheulean.md
+  source_type: term
+  target: terms/oldowan.md
+  target_type: term
+  relation_type: successor_of
+  inverse_relation_type: predecessor_of
+  note: auto-inverse of predecessor_of
+  evidence: 第1章 史前时代，L40-L42
+  evidence_ref: *id004
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated

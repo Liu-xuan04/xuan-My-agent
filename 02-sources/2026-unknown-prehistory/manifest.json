@@ -5,7 +5,7 @@
   "citation": "第1章 史前时代（来源未载作者、书名、出版信息；MinerU 转换稿，2026-12-05 接收）",
   "source_type": "book_chapter",
   "language": "zh",
-  "status": "processing",
+  "status": "processed",
   "fingerprint_mode": "text_crlf_to_lf_v1",
   "source_assets": [
     {
@@ -32,7 +32,7 @@
   },
   "original_filename": "MinerU_markdown_5第1章史前时代_2129110640160493568.md",
   "processing_profile": "compact-v4",
-  "stage": "candidates",
+  "stage": "typed_write_back",
   "coverage": {
     "source_blocks_total": 62,
     "source_blocks_reviewed": 62,
