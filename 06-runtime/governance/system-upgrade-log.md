@@ -117,3 +117,13 @@
 - 关系区用具体关系名：统治者（person）、统治家族（family）、政府机关（institution）、首都/疆域（place）、前身/继承（polity）、建立/覆灭事件（event）、关联文明（civilization，待第 12 项对齐）。
 - place/institution/family/building 的 polity 待对齐标记已移除；family 关系区 polity 标注改为已对齐；`scripts/audit_repo.py` 新增 polity `sub_type` 校验。
 
+### civilization 字段定稿
+
+- institution/family/polity 三处 civilization 接口同时闭合：有组织职能的集体 → institution；亲缘集体 → family；有管辖范围的政治主体 → polity；长时段/跨政权文明整体 → civilization。
+- 边界：地域归 place；一次性发生归 event；关于文明的著述归 work/publication；“文化”不是 civilization 的 sub_type 或别名。
+- `sub_type`：`civilizational_complex | civilizational_tradition | civilizational_network | other`；不借用其他类型名，不以具体文明/文化/朝代/考古学文化名作 sub_type。
+- 关系区用具体关系名：政体归属关系（polity）、核心地域（place）、文明互动关系（civilization）、前身/继承文明（civilization）、物质文化/作品（work）、记载文献（publication）、形成/延续事件（event）、统治/影响家族（family）、制度机构（institution）。
+- building 关系区末条“相关 work/event/institution/polity/civilization”万能兜底改为具体关系名。
+- 全部待对齐口闭合；`docs/step-02-interface-closeout.md` 记录清单。
+- Step 2 12 类字段全部定稿；未开始 Step 3/4。
+

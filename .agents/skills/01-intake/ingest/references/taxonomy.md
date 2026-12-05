@@ -205,17 +205,17 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 - 与 event：家族本身 vs 家族成员参与的一次性发生；一次性发生不因涉及成员就落成 `family`。
 - 与 place：亲缘集体 vs 祖籍地/所在地；地点归 `place`，只在关系区引用。
 - 与 work / publication：族谱、家训等凝固文本归 `work` / `publication`，不落成 `family`。
-- 与 polity：统治/归属关系（已定稿）；与 civilization：文明归属关系（待第 12 项对齐）；不替 civilization 定字段。
+- 与 polity：统治/归属关系（已定稿）；与 civilization：文明归属关系（已定稿）；完整一问见 civilization 段。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体家族名或姓氏作为 sub_type。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 family 段。
-- 成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）、相关 polity/civilization 只在关系区。
+- 成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、家族参与事件（event）、统治/归属关系（polity）、文明归属关系（civilization）只在关系区。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 
 ## Institution（机构）
 
-- 判定（institution 侧）：作为有组织职能的集体被谈论 → `institution`；作为靠亲缘维系的集体 → `family`（family 侧已定稿；完整一问见 family 段）；作为有管辖范围的政治主体 → `polity`（polity 侧已定稿；完整一问见 polity 段）；作为长时段的文明整体 → `civilization`（civilization 侧待第 12 项）。
+- 判定（institution 侧）：作为有组织职能的集体被谈论 → `institution`；作为靠亲缘维系的集体 → `family`（family 侧已定稿；完整一问见 family 段）；作为有管辖范围的政治主体 → `polity`（polity 侧已定稿；完整一问见 polity 段）；作为长时段的文明整体 → `civilization`（civilization 侧已定稿；完整一问见 civilization 段）。
 - 与 place 已定稿的边界：集体本身归 `institution`，位置/空间归 `place`；具体地点只在关系区引用。
 - 以上三向只写在 institution 侧；不替 family / polity / civilization 定字段，也不单方面把边界定死。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不得借用其他类型名。
@@ -312,7 +312,7 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 - 与 place：建造物 vs 它所在的位置/空间；具体地点只在关系区引用。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体建筑名作为 sub_type。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 building 段。
-- 设计者/建造者/委托者/赞助者、所有者/管理者/使用者、所在地、相关 work/event/institution/polity/civilization 只在关系区。
+- 设计者/建造者/委托者/赞助者（person/institution）、所有者/管理者/使用者（person/institution）、所在地（place）、内部作品（work）、建造/落成/损毁事件（event）、所属机构（institution）、所属政体（polity）、所属文明（civilization）只在关系区。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
@@ -326,33 +326,27 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 - 与 family：王朝/王室是亲缘集体，政权不是；统治家族关系只在关系区。
 - 与 person：君主是单个自然人，政权不是。
 - 与 event：政权的建立/覆灭是一次性发生；政权本身不是 event。
-- 与 civilization：同属集体族；civilization 侧待第 12 项对齐；不替它定字段。
+- 与 civilization：同属集体族；civilization 侧已定稿；完整一问见 civilization 段。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体政体名或朝代名作为 sub_type。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 polity 段。
-- 统治者（person）、统治家族（family）、政府机关（institution）、首都/疆域（place）、前身/继承（polity）、建立/覆灭事件（event）、关联文明（civilization，待第 12 项对齐）只在关系区。
+- 统治者（person）、统治家族（family）、政府机关（institution）、首都/疆域（place）、前身/继承（polity）、建立/覆灭事件（event）、文明归属关系（civilization，已定稿）只在关系区。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 
 ## 文明（Civilization）
 
-> 字段为 Step 1 占位，Step 2 再定稿；只写来源支持的字段，不留空占位。
-
-```yaml
-name_en: <标准英文名>
-name_original: <原语言名>
-language_original: <ISO 639-1>
-period_active: <存续时期>
-core_region: <核心区域>
-associated_polities: []
-associated_places: []
-key_features: []
-predecessor_civilizations: []
-successor_civilizations: []
-```
-
-> 文明与政治实体分开建档：文明是文化/文明共同体，polity 是具体政权。一个对象以主要身份归类，另一面用 relation 表达，不复制 KU。
-> “文明”作为一般概念归 `term`；具体文明共同体归 `civilization`。
+- 判定（institution / civilization 完整一问）：有组织职能的集体 → `institution`；长时段的文明整体 → `civilization`。
+- 判定（family / civilization 完整一问）：靠亲缘维系的集体 → `family`；长时段的文明整体 → `civilization`。
+- 判定（polity / civilization 完整一问）：有管辖范围的政治主体 → `polity`；跨政权的长时段文明整体 → `civilization`。
+- 与 place：文明涉及的地域范围是位置，不是文明本身；具体地域只在关系区引用。
+- 与 event：一次性发生不是文明整体。
+- 与 work / publication：关于文明的著述是凝固文本，不是文明本身。
+- “文化”不是 civilization 的 sub_type 或别名；一般概念/多词主张/思想整体按待定对象处理，不建卡。
+- `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体文明名、文化名、朝代名或考古学文化名作为 sub_type。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 civilization 段。
+- 政体归属关系（polity）、核心地域（place）、文明互动关系（civilization）、前身/继承文明（civilization）、物质文化/作品（work）、记载文献（publication）、形成/延续事件（event）、统治/影响家族（family）、制度机构（institution）只在关系区。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 

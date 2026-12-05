@@ -146,7 +146,7 @@
 - 与 event：家族本身 vs 家族成员参与的一次性发生；一次性发生不因涉及家族成员就落成 `family`。
 - 与 place：亲缘集体 vs 祖籍地/所在地；地点归 `place`，family 只在关系区引用。
 - 与 work / publication：族谱、家训等凝固文本归 `work` / `publication`，不落成 `family`。
-- 与 polity / civilization：均为集体族；polity 侧已定稿，civilization 侧待第 12 项对齐；本节不替 civilization 定字段。
+- 与 polity / civilization：均为集体族；polity 侧已定稿，civilization 侧已定稿；完整一问见 civilization 段。
 
 **正文条目组（R=必填，C=条件，O=可选）**
 
@@ -179,7 +179,7 @@
   - 评价：评价者、时间、所评方面、内容、出处。
   - 研究文献：题名/作者/年份/相关性/已读状态/证据。
 
-**关系区派生（不手填）**：成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）、统治/归属关系（polity，已定稿）、文明归属关系（civilization，待第 12 项对齐）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+**关系区派生（不手填）**：成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）、统治/归属关系（polity，已定稿）、文明归属关系（civilization，已定稿）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
 
 **值形式**：
 - 名称：`中文（英文）`；原语名另列。
@@ -194,7 +194,7 @@
 - 是 → `institution`。
 - 作为靠亲缘维系的集体被谈论 → `family`；family 侧已定稿，完整一问见 family 段。
 - 作为有管辖范围的政治主体被谈论 → `polity`。polity 侧已定稿，完整一问见 polity 段。
-- 作为长时段的文明整体被谈论 → `civilization`。**civilization 侧待第 12 项对齐**。
+- 作为长时段的文明整体被谈论 → `civilization`。civilization 侧已定稿，完整一问见 civilization 段。
 - 与 place 已定稿的边界：集体本身归 `institution`，它所在的位置/空间归 `place`；具体地点只在关系区引用。
 
 以上三向只写在 institution 侧；不替 family / polity / civilization 定字段，也不单方面把边界定死。
@@ -241,7 +241,7 @@
 
 - 是 → `place`。
 - 作为一栋有形的建造物被谈论 → `building`。building 侧已定稿，完整一问见 building 段。
-- 作为有组织职能的集体被谈论 → `institution`。**institution 侧待第 7 项对齐**。
+- 作为有组织职能的集体被谈论 → `institution`。institution 侧已定稿，完整一问见 institution 段。
 - 作为有管辖范围的政治主体被谈论 → `polity`。polity 侧已定稿，完整一问见 polity 段。
 
 以上三向只写在 place 侧；不替 building / institution / polity 定字段，也不单方面把边界定死。
@@ -329,7 +329,7 @@
   - 评价：评价者、时间、所评方面、内容、出处。
   - 研究文献：题名/作者/年份/相关性/已读状态/证据。
 
-**关系区派生（不手填）**：设计者/建造者/委托者/赞助者（person/institution）、所有者/管理者/使用者（person/institution）、所在地（place）、相关 work、相关 event、相关 institution、相关 polity/civilization。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+**关系区派生（不手填）**：设计者/建造者/委托者/赞助者（person/institution）、所有者/管理者/使用者（person/institution）、所在地（place）、内部作品（work）、建造/落成/损毁事件（event）、所属机构（institution）、所属政体（polity）、所属文明（civilization）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
 
 **值形式**：
 - 名称：`中文（英文）`；原语名另列。
@@ -356,7 +356,7 @@
 - 与 family：王朝/王室是亲缘集体，政权不是；统治家族关系只在关系区。
 - 与 person：君主是单个自然人，政权不是。
 - 与 event：政权的建立/覆灭是一次性发生；政权本身不是 event。
-- 与 civilization：同属集体族；**civilization 侧待第 12 项对齐**；本节不替它定字段。
+- 与 civilization：同属集体族；civilization 侧已定稿；完整一问见 civilization 段。
 
 **正文条目组（R=必填，C=条件，O=可选）**
 
@@ -383,7 +383,7 @@
   - 评价：评价者、时间、所评方面、内容、出处。
   - 研究文献：题名/作者/年份/相关性/已读状态/证据。
 
-**关系区派生（不手填）**：统治者（person）、统治家族（family）、政府机关（institution）、首都（place）、疆域（place）、前身/继承（polity）、建立/覆灭事件（event）、关联文明（civilization，待第 12 项对齐）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+**关系区派生（不手填）**：统治者（person）、统治家族（family）、政府机关（institution）、首都（place）、疆域（place）、前身/继承（polity）、建立/覆灭事件（event）、文明归属关系（civilization，已定稿）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
 
 **值形式**：
 - 名称：`中文（英文）`；原语名另列。
@@ -393,9 +393,65 @@
 
 ### civilization
 
-- 名称：`name_zh`、`name_en`、`name_original`、`aliases`。
-- 基本信息：`core_region`、`active_period`、`key_features`。
-- 条目组：关联政体/地点；前身/继承文明；物质文化与作品；评价与研究。
+**判定（institution / civilization 完整一问）**：该对象是有组织职能的集体，还是长时段的文明整体？
+
+- 有组织职能的集体 → `institution`。
+- 长时段的文明整体 → `civilization`。
+
+**判定（family / civilization 完整一问）**：该对象是靠亲缘维系的集体，还是长时段的文明整体？
+
+- 靠亲缘维系的集体 → `family`。
+- 长时段的文明整体 → `civilization`。
+
+**判定（polity / civilization 完整一问）**：该对象是有管辖范围的政治主体，还是跨政权的长时段文明整体？
+
+- 有管辖范围的政治主体 → `polity`。
+- 跨政权的长时段文明整体 → `civilization`。
+
+**与已定稿类型的边界**：
+
+- 与 institution：有组织职能的集体 vs 长时段的文明整体。
+- 与 polity：有管辖范围的政治主体 vs 跨政权的长时段整体。
+- 与 family：亲缘集体 vs 文明整体。
+- 与 place：文明涉及的地域范围是位置，不是文明本身；具体地域只在关系区引用。
+- 与 event：一次性发生不是文明整体。
+- 与 work / publication：关于文明的著述是凝固文本，不是文明本身。
+- “文化”不是 civilization 的 sub_type 或别名；一般概念/多词主张/思想整体按待定对象处理，不建卡。
+
+**正文条目组（R=必填，C=条件，O=可选）**
+
+- `### 名称`（R）
+  - `name_zh`（R）：中文名；与 `title` 一致。
+  - `name_en`（R）：英文名；与 `title` 中的英文名指向同一对象。
+  - `name_original`（C）：原语名及语言。
+  - `aliases`（O）：有据别名，逐条附证据。
+  - `historical_names`（O）：历史名称，逐条写名称、适用时间、范围、语言、证据。
+- `### 基本信息`（R）
+  - `civilization_type`（C）：文明整体性质；不与 `sub_type` 重复时使用。
+  - `active_period`（C）：存续时期；说明日期含义。
+  - `core_region_note`（C）：来源中的核心区域描述；可解析到 `place` 的引用只在关系区。
+  - `key_features`（C）：制度、物质与互动方式等可核查特征。
+  - `description`（C）：文明整体的可核查描述。
+- `### 形成与延续`（C）
+  - 逐条：时间/阶段；形成、延续、转型的过程；证据。
+  - 具体 `event` / `polity` / `place` 引用只在关系区。
+- `### 文明互动`（C）
+  - 逐条：时间；互动类型；对侧角色；证据。
+  - 具体 `polity` / `place` / `civilization` 引用只在关系区。
+- `### 物质文化与作品`（C）
+  - 物质文化/作品类型与特征；证据。
+  - 具体 `work` 引用只在关系区。
+- `### 评价与研究`（O）
+  - 评价：评价者、时间、所评方面、内容、出处。
+  - 研究文献：题名/作者/年份/相关性/已读状态/证据。
+
+**关系区派生（不手填，用具体关系名）**：政体归属关系（polity）、核心地域（place）、文明互动关系（civilization）、前身/继承文明（civilization）、物质文化/作品（work）、记载文献（publication）、形成/延续事件（event）、统治/影响家族（family）、制度机构（institution）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+
+**值形式**：
+- 名称：`中文（英文）`；原语名另列。
+- 日期：ISO `YYYY-MM-DD`，或 `约<年份>`、`<年份>?`、`<年代>`；只有年份不得补成 1 月 1 日。
+- 证据：`[S1，L338]`。
+- 未知：`未核` / `未载` / `不适用`；不写 `待补` / `None`。
 
 ### work
 

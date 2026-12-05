@@ -33,7 +33,7 @@
 - **与 family**：王朝/王室是亲缘集体，政权不是；统治家族关系只在关系区。
 - **与 person**：君主是单个自然人，政权不是。
 - **与 event**：政权的建立/覆灭是一次性发生；政权本身不是 `event`。
-- **与 civilization**：同属集体族；**civilization 侧待第 12 项对齐**；本节不替它定字段。
+- **与 civilization**：同属集体族；civilization 侧已定稿；完整一问见 civilization 段。
 
 ---
 
@@ -130,7 +130,7 @@ R=必填，C=条件，O=可选。
 - 疆域（place）
 - 前身/继承（polity）
 - 建立/覆灭事件（event）
-- 关联文明（civilization，待第 12 项对齐）
+- 文明归属关系（civilization，已定稿）
 
 不使用“相关 …”这类没有具体关系名的万能兜底。
 
@@ -167,5 +167,5 @@ R=必填，C=条件，O=可选。
 ## 九、未完成
 
 - `pytest` 已跑：245 passed, 5 skipped（缺原项目结构节点；具体测试名与原因随本轮回报）。
-- civilization 侧待第 12 项对齐。
+- civilization 侧已定稿。
 - 剩余 1 类的 sub_type 与条目组口径仍待定稿。

@@ -122,7 +122,7 @@ sources:
 | place | geographical_region / city / archaeological_site / natural_feature / other | 已定 |
 | building | enclosed_structure / bridge / tower / monument / fortification / other | 已定 |
 | polity | state / empire / kingdom / city_state / republic / federation / confederation / other | 已定 |
-| civilization | 待定 | Step 2 待定 |
+| civilization | civilizational_complex / civilizational_tradition / civilizational_network / other | 已定 |
 | work | painting / print / poster / calendar_poster / map / diagram / book_illustration / design_object / sculpture / photograph / other | 已定 |
 | publication | book / edited_volume / book_chapter / journal_article / report / textbook / manifesto / other | 已定 |
 | archive | manuscript / correspondence / archival_series / collection_record / other | 已定 |
@@ -139,6 +139,7 @@ sources:
 - **family**：`lineage` 有据世系/家族整体；`branch` 家族支系；`other` 无法归入以上类别的有据亲缘/联姻集体。同姓或受雇不自动证明成员身份；家族财产、收藏与个人财产分开。
 - **building**：`enclosed_structure` 有内部空间、可进入的建造物；`bridge` 桥梁；`tower` 塔/塔状构筑物；`monument` 纪念碑/纪念性构筑物；`fortification` 防御工事/城墙/堡垒；`other` 无法归入以上类别的有据建造物。遗址/遗址区归 `place` 的 `archaeological_site`，不作为 building 的 sub_type。
 - **polity**：`state` 一般国家形态；`empire` 帝国；`kingdom` 王国；`city_state` 城邦；`republic` 共和国；`federation` 联邦；`confederation` 邦联；`other` 无法归入以上类别的有据政治主体。王朝/王室作为亲缘集体归 `family`，不作为 polity 的 sub_type；疆域/领土作为位置范围归 `place`。
+- **civilization**：`civilizational_complex` 以共同制度、物质特征与互动方式构成的长时段整体；`civilizational_tradition` 以延续的传统/谱系为主的长时段整体；`civilizational_network` 以互动/交流网络为主的长时段整体；`other` 无法归入以上类别的有据文明整体。“文化”不作为 civilization 的 sub_type 或别名；一般概念/多词主张/思想整体按待定对象处理。
 - **work**：`painting` 绘画；`print` 版画/印刷图像；`poster` 海报/广告招贴；`calendar_poster` 月份牌广告画；`map` 地图；`diagram` 图表/图解/信息图；`book_illustration` 书籍插图；`design_object` 设计对象/实物；`sculpture` 雕塑；`photograph` 摄影作品；`other` 无法归入以上类别的有据作品。
 - **publication**：`book` 专著/单行本；`edited_volume` 编者卷/论文集；`book_chapter` 书中章节；`journal_article` 期刊论文；`report` 报告；`textbook` 教材；`manifesto` 宣言/小册子；`other` 无法归入以上类别的有据出版物。
 - **archive**：`manuscript` 手稿；`correspondence` 通信/信函；`archival_series` 档案系列/卷宗；`collection_record` 馆藏/编目记录；`other` 无法归入以上类别的有据档案性文献。

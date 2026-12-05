@@ -130,10 +130,11 @@ R=必填，C=条件，O=可选。
 - 设计者/建造者/委托者/赞助者（person/institution）
 - 所有者/管理者/使用者（person/institution）
 - 所在地（place）
-- 相关 work
-- 相关 event
-- 相关 institution
-- 相关 polity/civilization
+- 内部作品（work）
+- 建造/落成/损毁事件（event）
+- 所属机构（institution）
+- 所属政体（polity）
+- 所属文明（civilization）
 
 ---
 
@@ -172,4 +173,4 @@ R=必填，C=条件，O=可选。
 ## 十一、未完成类型
 
 - polity 侧已定稿。
-- civilization 侧待第 12 项对齐。
+- civilization 侧已定稿。

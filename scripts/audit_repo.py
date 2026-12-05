@@ -129,6 +129,9 @@ VALID_SUB_TYPES = {
         "state", "empire", "kingdom", "city_state", "republic",
         "federation", "confederation", "other",
     },
+    "civilization": {
+        "civilizational_complex", "civilizational_tradition", "civilizational_network", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
