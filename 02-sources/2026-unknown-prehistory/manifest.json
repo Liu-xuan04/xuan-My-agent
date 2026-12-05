@@ -32,7 +32,7 @@
   },
   "original_filename": "MinerU_markdown_5第1章史前时代_2129110640160493568.md",
   "processing_profile": "compact-v4",
-  "stage": "read_and_map",
+  "stage": "semantic_units",
   "coverage": {
     "source_blocks_total": 62,
     "source_blocks_reviewed": 62,
@@ -43,5 +43,11 @@
     "lines_total": 145,
     "lines_reviewed": 145,
     "coverage": "100%"
+  },
+  "semantic_units": {
+    "total": 24,
+    "with_source_refs": 24,
+    "source_blocks_with_refs": 42,
+    "source_blocks_without_refs": 20
   }
 }
