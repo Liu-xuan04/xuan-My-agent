@@ -28,6 +28,7 @@ relations:
 - `relation_type` 必须属于受控 schema；历史 generic 类型只能按 baseline 读取，禁止新增。
 - source/target 必须存在并满足方向语义。
 - 要求 inverse 的类型使用 schema 中的映射；自动补全只生成派生 backlink，不构成第二次语义裁决。
+- `bidirectional_required` 默认 `true`；只有受控 inverse 映射本身不对称、按默认补全会产生语义错误的二次逆向时，才允许在显式关系上设 `false`，并在 `note` 或 decision 中写明理由。该开关只关闭派生逆向，不改变 `relation_source`、`review_status` 或证据要求。
 - `evidence_ref`、`claim_id` 或明确的 `needs_evidence` 状态至少存在一个。
 - 不得仅凭共享标签、年代、同章或正文链接提升为正式关系。
 

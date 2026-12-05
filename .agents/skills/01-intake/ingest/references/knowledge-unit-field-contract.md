@@ -99,6 +99,14 @@ sources:
 - 无法精确定位时不写伪路径，使用 `source_file_status: needs_precise_source_file` 并记录原因。
 - citation 格式见 `citation.md`；文件路径不是来源主标识。
 
+**已有对象追加来源（existing_target / no_delta）**：
+
+- 同一对象在新来源中再次出现时，不新建 KU；候选记 `knowledge_match.status: existing_target`，目标写入 `target_refs`。
+- 来源身份以 `(doc_id, source_file)` 去重；同一来源的不同行段不重复增加 `source_count`。
+- 若新来源身份不在现有 `sources` 中，向已有 KU 追加一条 source record（citation、location、sentence_summary、evidence_ref），并重新计算 `source_count`；不覆盖、不删除原来源。
+- 若新来源身份已存在，不追加、`source_count` 不变；`no_delta` 只表示知识增量无变化，不表示来源未重复。
+- 该口径只定义 future write-back；不授权回填、补造或改写已有来源记录。
+
 ## 四、名称与身份
 
 - `name_en` 优先取自原始来源或可审查权威来源；不得只根据 slug 静默推断。

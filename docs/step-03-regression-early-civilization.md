@@ -127,7 +127,7 @@
 
 - 考古文化、族群/文化集体、王朝没有 12 类落点；全部 deferred，不新增类型。
 - 吕底亚金币图像未读，deferred；《死亡之书》多版本身份未决。
-- 现有 publication 匹配只做了 `no_delta`，没有把第二篇来源追加到第一篇 KU 的 `sources`；规则未定义 existing_target 的 source merge。
+- 现有 publication 匹配只做了 `no_delta`，没有把第二篇来源追加到第一篇 KU 的 `sources`；当时未定义 existing_target 的 source merge。后续已在 `docs/step-03-workflow-closure.md` 定规则；本轮未回填。
 - 部分“首个/最早”表述在原文中带争议，claim_type 在 `factual_claim` 与 `contested_claim` 之间需要逐条裁决。
 
 ---
@@ -163,7 +163,7 @@
 - 3 个 existing publication 只记 `no_delta`；第二篇来源未加入第一篇 KU 的 `sources`，`source_count` 仍为 1。缺少“已有对象追加来源”的写回规则。
 - 10 个 deferred 没有 KU/证据；其中考古文化、族群、王朝、材料/文字系统等是类型缺口。
 - 未做外部核验；未建层级；未声明全库语义验收或发布门禁通过。
-- `part_of` 逆向 schema 不对称的问题在本篇未触发；第一篇已用 `bidirectional_required: false` 规避，仍待统一裁决。
+- `part_of` 逆向 schema 不对称的问题在本篇未触发；第一篇已用 `bidirectional_required: false` 规避。后续已在 `docs/step-03-workflow-closure.md` 统一口径：默认 true，仅在 schema 不对称时定向 false；第二篇无需例外。
 
 ---
 
@@ -180,6 +180,8 @@
 | 7 | `part_of` 逆向 schema 不对称 | handaxe→Acheulean 触发风险 | 未触发 | 自动逆向可能生成 missing inverse |
 | 8 | existing_target 的 source merge 未定义 | 无 | 3 部书与第一篇重复 | 无法把第二篇证据追加到已有 KU |
 | 9 | city / archaeological_site 粒度未定 | St. Acheul 用 geographical_region | 摩亨佐达罗用 archaeological_site；乌鲁克兼城市/文化 | 同类聚落可能落不同 place 子类 |
+
+后续收口（2026-12-05）：#7 #8 已在 `docs/step-03-workflow-closure.md` 定为工作流口径；#1–#6、#9 仍待裁决。本表保留回归当时的判断。
 
 ## 一致之处
 

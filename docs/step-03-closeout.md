@@ -3,7 +3,7 @@
 - 日期：2026-12-05
 - 状态：**已完成（工作流调试）**
 - 范围：两篇真实文献的五环节摄入、候选裁决、typed write-back 与规则缺口登记
-- 停止点：未进入第四步；未做边界审查或知识发现；9 条缺口等待口径
+- 停止点：未进入第四步；未做边界审查或知识发现；#1–#6、#9 仍等待口径
 
 ---
 
@@ -19,9 +19,9 @@
 6. 写回对象均有来源行段、candidate decision 与 apply result；claim 保留归属与不确定性。
 7. 两包 `validate_processing_package.py` 均 `valid: true`；`summary.md` 如实写明完成/未完成，未声明整包完整校验通过。
 8. pytest 失败为 0；5 项跳过按已登记例外处理。
-9. 两篇对不上的 9 条规则缺口已登记为“待裁决”，本步不做结论。
+9. 两篇对不上的 9 条规则缺口已登记；#7 #8 已定工作流口径，#1–#6、#9 仍待裁决。
 
-“完成”不等于 9 条缺口已解决，也不等于全库 `semantic_acceptance` 或发布门禁通过。
+“完成”不等于 #1–#6、#9 已解决，也不等于全库 `semantic_acceptance` 或发布门禁通过。
 
 ---
 
@@ -57,23 +57,26 @@
 
 ## 三、9 条规则缺口
 
-正式清单：`docs/step-03-rule-gaps.md`。
+正式清单：`docs/step-03-rule-gaps.md`；#7 #8 工作流收口：`docs/step-03-workflow-closure.md`。
 
-- 全部 9 条状态为 **待裁决**。
+- #7 #8 状态为 **已定（工作流口径）**。
+- #1–#6、#9 状态为 **待裁决**。
 - #1 考古文化、#3 族群/文化集体：已归入 `04-knowledge/structure/taxonomy/type-candidates.md` 的待定对象；只登记，不补、不新增类型。
 - #2 #4 #5 #6 #9：只描述现象与涉及规则位置；未改任何已定稿边界、子类枚举或判定。
-- #7 #8：只登记两篇处理差异；未改 relation schema、审计或写回流程。
-- 本步不对 9 条做结论；不启动边界审查或知识发现。
+- #7：保留 `bidirectional_required` 定向开关；默认 true，只有 schema 逆映射不对称时允许 false；两篇按同一判定执行。
+- #8：按 `(doc_id, source_file)` 去重追加来源；新来源才增加 `source_count`；只定规则，未回填。
+- 本步不启动边界审查或知识发现；#1–#6、#9 等待用户口径。
 
 ---
 
-## 四、`bidirectional_required: false` 与机械校验
+## 四、`bidirectional_required` 与机械校验
 
-- 第一篇：`terms/handaxe.md` 的 `part_of` 关系显式设置 `bidirectional_required: false`；因此 `part_of` 没有生成自动 `contains` 逆向。
-- 第二篇：未使用 `bidirectional_required: false`；2 条 `located_at` 均按默认规则双向补全。
-- 两篇并不完全一致：第一篇有 1 条定向关闭逆向，第二篇完全走默认。
-- `audit_relation_consistency.py` 的 `missing inverse: 0` 是在第一篇这 1 条定向设置下成立，**不能理解为 schema 已无缺口，也不能说是完全没有放松规则**。第二篇的 0 是默认规则下的 0。
-- 该差异已登记为 #7，本步不改 schema。若后续要求“全 0 必须完全由默认规则产生”，需要先裁决 #7。
+- 统一口径：默认 `true`；只有受控 inverse 映射本身不对称、按默认补全会产生语义错误的二次逆向时，才允许在显式关系上设 `false`。
+- 第一篇：`terms/handaxe.md` 的 `part_of` 使用 `bidirectional_required: false`，不生成自动 `contains` 逆向。
+- 第二篇：没有 `part_of`；2 条 `located_at` 未使用 `false`，按默认规则双向补全。
+- 两篇按同一判定执行；第二篇没有适用对象，所以没有 `false`，不是处理不一致。
+- `missing inverse: 0` 的依据：`build_relation_index.py` 的 `_should_build_inverse()` 与 `audit_relation_consistency.py` 的 `requires_inverse()` 都在 `bidirectional_required is False` 时跳过该条；其余关系默认 true 且 reverse 已存在。
+- 这不是“schema 已无缺口”，也不是“完全没有放松规则”；#7 的 schema 不对称仍保留，未改 `relation-types.yml` 或 `_relation_schema.py`。
 
 ---
 
@@ -92,7 +95,8 @@
 ### 3. 规则真源
 
 - 字段、类型、sub_type、来源结构与正文边界以 `.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md` 为唯一真源。
-- 本轮未修改该文件；未修改 `relation-types.yml`、`body-template.md`、`taxonomy.md`、`AGENTS.md` 或任何已定稿枚举。
+- 本轮只在 §3 增加 `existing_target` 来源追加口径；未改 12 类、sub_type、必填字段或任何已定稿枚举。
+- `relation-types.md` 只增加 `bidirectional_required` 的工作流说明；未改 `relation-types.yml`、`_relation_schema.py`、`body-template.md`、`taxonomy.md` 或 `AGENTS.md`。
 
 ---
 
@@ -100,7 +104,7 @@
 
 - 处理包：`03-processing/2026-unknown-prehistory/`、`03-processing/2026-unknown-early-civilization/`。
 - 知识对象：`04-knowledge/units/**`（38 个 KU）；`04-knowledge/quality/claim-registry.yml`（36 个 claim）；`04-knowledge/quality/relation-index.yml`（9 条 relation）。
-- 收尾与缺口：`docs/step-03-closeout.md`、`docs/step-03-rule-gaps.md`。
+- 收尾与缺口：`docs/step-03-closeout.md`、`docs/step-03-rule-gaps.md`、`docs/step-03-workflow-closure.md`。
 - 逐站记录：第一篇 5 份、第二篇 5 份。
 - 待定对象：`04-knowledge/structure/taxonomy/type-candidates.md`（新增 #1 #3 登记）。
 
@@ -108,7 +112,7 @@
 
 ## 七、本步遗留项
 
-1. 9 条规则缺口全部待裁决；本步不处置。
+1. #7 #8 已定工作流口径；#1–#6、#9 仍待裁决。
 2. 第一篇 11 deferred、1 rejected、1 no_delta；第二篇 10 deferred、3 no_delta，均保留在 ledger。
 3. 17 个外链图片（第一篇 6、第二篇 11）未读取；未据图注补写视觉特征。
 4. 未做外部事实核验；38 个 KU 全部为单一来源。
@@ -122,5 +126,5 @@
 ## 八、停止点
 
 - 第三步到此为止。
-- 未自行开始第四步；未补类型；未修订已定稿规则；未做边界审查或知识发现。
-- 9 条缺口如何处置，等待用户口径。
+- 未自行开始第四步；未补类型；未修订 12 类定稿规则；未做边界审查或知识发现。
+- #7 #8 已按工作流口径收口；#1–#6、#9 如何处置，等待用户口径。

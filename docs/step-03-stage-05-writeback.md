@@ -68,7 +68,7 @@
 
 ## 卡在哪
 
-1. **`part_of` 逆向 schema 不对称**：`part_of → contains`，但 `contains → member_of`。若自动补全，会生成 `contains` 后反过来要求 `member_of`，形成缺 inverse。本次对 `part_of` 关闭自动逆向；这是需要单独裁决的 schema 缺口，不在本轮改受控词表。
+1. **`part_of` 逆向 schema 不对称**：`part_of → contains`，但 `contains → member_of`。若自动补全，会生成 `contains` 后反过来要求 `member_of`，形成缺 inverse。本次对 `part_of` 关闭自动逆向；schema 本身仍不对称。后续已在 `docs/step-03-workflow-closure.md` 定为工作流口径：默认 true，仅此类不对称时定向 false；未改受控词表。
 2. **11 个 deferred 未写回**：Leakey 身份证据不足；5 个图注器物图像未读；Homo habilis/Neanderthals 无生物分类类型；史前/历史/文明无一般概念类型；Oldowan→Homo habilis 关系无目标类型与谓词。
 3. **1 个 rejected**：图注对象视觉特征，图像未读，不补造。
 4. **1 个 no_delta**：文献综述自述，不新建 KU；具体书目已另建 4 个 publication。
