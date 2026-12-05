@@ -5,7 +5,7 @@
   "citation": "第1章 史前时代（来源未载作者、书名、出版信息；MinerU 转换稿，2026-12-05 接收）",
   "source_type": "book_chapter",
   "language": "zh",
-  "status": "registered",
+  "status": "processing",
   "fingerprint_mode": "text_crlf_to_lf_v1",
   "source_assets": [
     {
@@ -19,7 +19,8 @@
     "profile": "compact-v4",
     "assets": [
       "02-sources/2026-unknown-prehistory/source.md"
-    ]
+    ],
+    "mode": "full_asset"
   },
   "input_fingerprint": "sha256:8d1ece9ca02604225f04fdbbe828617e2917cb91eb283192235aa04d839f2863",
   "received_at": "2026-12-05",
@@ -29,5 +30,18 @@
     "publication_year": null,
     "note": "Provided as MinerU markdown; publication metadata not present in the supplied file."
   },
-  "original_filename": "MinerU_markdown_5第1章史前时代_2129110640160493568.md"
+  "original_filename": "MinerU_markdown_5第1章史前时代_2129110640160493568.md",
+  "processing_profile": "compact-v4",
+  "stage": "read_and_map",
+  "coverage": {
+    "source_blocks_total": 62,
+    "source_blocks_reviewed": 62,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 62,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "lines_total": 145,
+    "lines_reviewed": 145,
+    "coverage": "100%"
+  }
 }
