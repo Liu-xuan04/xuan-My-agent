@@ -32,22 +32,38 @@
   },
   "original_filename": "MinerU_markdown_5第1章史前时代_2129110640160493568.md",
   "processing_profile": "compact-v4",
-  "stage": "semantic_units",
+  "stage": "candidates",
   "coverage": {
     "source_blocks_total": 62,
     "source_blocks_reviewed": 62,
     "unread_blocks": 0,
-    "blocks_without_candidate_review": 62,
+    "blocks_without_candidate_review": 0,
     "scope_assets_total": 1,
     "scope_assets_reviewed": 1,
     "lines_total": 145,
     "lines_reviewed": 145,
-    "coverage": "100%"
+    "coverage": "100%",
+    "source_blocks_with_candidate_refs": 42
   },
   "semantic_units": {
     "total": 24,
     "with_source_refs": 24,
     "source_blocks_with_refs": 42,
     "source_blocks_without_refs": 20
+  },
+  "candidate_counts": {
+    "unit": {
+      "approved": 19,
+      "deferred": 10,
+      "no_delta": 1,
+      "rejected": 1
+    },
+    "claim": {
+      "approved": 13
+    },
+    "relation": {
+      "approved": 3,
+      "deferred": 1
+    }
   }
 }

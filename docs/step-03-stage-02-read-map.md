@@ -42,7 +42,7 @@
 
 - read 块：56；excluded_with_reason 块：6；unread：0。
 - 6 个 image link 的排除理由：仅有外部 CDN URL，本环节未下载/未读取图像内容；图注已单独读取。
-- 每个 block 已记录 `semantic_unit_refs: []`、`candidate_refs: []`、`no_candidate_reason: "candidate review deferred to stage 4"`。
+- 每个 block 已记录 `semantic_unit_refs: []`、`candidate_refs: []`；`no_candidate_reason` 统一写“本环节不产出候选”。候选裁决已在环节 4 完成并回填。
 - `manifest.json` 已补 `processing_profile = compact-v4`、`processing_scope.mode = full_asset`、本环节 coverage 计数；未改 source_assets 或 input_fingerprint。
 
 ---
@@ -50,6 +50,6 @@
 ## 卡在哪 / 缺口
 
 1. **图片内容未读**：6 个图片是外链，未下载；图注已读，但图像本身未做视觉读取。若后续语义单元需要图像内容，必须下载并另行记录，不可根据图注补推画面。
-2. **尚未做候选审查**：所有 block 的 `candidate_refs` 为空，`no_candidate_reason` 暂写“deferred to stage 4”；这不是最终候选结论。
+2. **候选审查边界**：本环节只登记结构，不做候选裁决；候选状态与结论以 `source-map.jsonl` 和 `candidate-ledger.jsonl` 为准。
 3. **尚未通过完整 processing 包校验**：`semantic-units.jsonl`、`candidate-ledger.jsonl`、`summary.md` 还不存在；本环节只验证 source-map 覆盖率，不能声称 compact-v4 包已完成。
 4. **参考文献区**已纳入 span 并逐段读取；未从参考文献反推正文未写的内容。
