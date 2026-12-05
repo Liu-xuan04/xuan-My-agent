@@ -92,3 +92,11 @@
 - 参与者（人物/机构/家族）、发生地点、相关作品/出版物/规程、相关事件、受影响对象只在关系区。
 - 移除 procedure 的 event 待对齐标记；`scripts/audit_repo.py` 新增 event `sub_type` 校验。
 
+### family 字段定稿
+
+- institution/family 完整一问闭合：靠亲缘/联姻维系 → family；有组织职能 → institution。
+- 与 person/event/place/work/publication 边界：family 是亲缘集体；一次性发生、地点、族谱/家训等凝固文本不落成 family。
+- `sub_type`：`lineage | branch | other`；不借用其他类型名，不以具体家族名或姓氏作 sub_type。
+- 关系区统一用类型名：成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）。
+- event 关系区同步改用类型名；institution 的 family 待对齐标记已移除；`scripts/audit_repo.py` 新增 family `sub_type` 校验。
+

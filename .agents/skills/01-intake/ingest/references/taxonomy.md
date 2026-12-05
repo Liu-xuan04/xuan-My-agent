@@ -200,32 +200,22 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 ## 家族（Family）
 
-> 字段为 Step 1 占位，Step 2 再定稿；只写来源支持的字段，不留空占位。
-
-```yaml
-sub_type: lineage | branch | other
-name_en: <标准英文名>
-name_original: <原语言名>
-language_original: <ISO 639-1>
-origin_place: <起源地点>
-active_period: <最早有据活动—终止时间>
-main_regions: []
-branches: []
-members: []
-marriages: []
-titles_inheritance: []
-patronage: []
-property_collections: []
-history: []
-```
-
-> 家族是亲缘/联姻群体，不是 institution。成员通过 relation 指向 person；家族财产、收藏与个人财产分开；同姓或受雇不自动证明成员身份。
+- 判定（institution / family 完整一问）：该集体是靠亲缘/联姻维系，还是有组织职能？靠亲缘/联姻 → `family`；有组织职能 → `institution`。
+- 与 person：单个自然人 vs 亲缘集体；成员是 `person`。
+- 与 event：家族本身 vs 家族成员参与的一次性发生；一次性发生不因涉及成员就落成 `family`。
+- 与 place：亲缘集体 vs 祖籍地/所在地；地点归 `place`，只在关系区引用。
+- 与 work / publication：族谱、家训等凝固文本归 `work` / `publication`，不落成 `family`。
+- 与 polity / civilization：集体族；polity 侧待第 11 项对齐，civilization 侧待第 12 项对齐；不替它们定字段。
+- `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体家族名或姓氏作为 sub_type。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 family 段。
+- 成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）、相关 polity/civilization 只在关系区。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 
 ## Institution（机构）
 
-- 判定（institution 侧）：作为有组织职能的集体被谈论 → `institution`；作为靠亲缘维系的集体 → `family`（family 侧待第 9 项）；作为有管辖范围的政治主体 → `polity`（polity 侧待第 11 项）；作为长时段的文明整体 → `civilization`（civilization 侧待第 12 项）。
+- 判定（institution 侧）：作为有组织职能的集体被谈论 → `institution`；作为靠亲缘维系的集体 → `family`（family 侧已定稿；完整一问见 family 段）；作为有管辖范围的政治主体 → `polity`（polity 侧待第 11 项）；作为长时段的文明整体 → `civilization`（civilization 侧待第 12 项）。
 - 与 place 已定稿的边界：集体本身归 `institution`，位置/空间归 `place`；具体地点只在关系区引用。
 - 以上三向只写在 institution 侧；不替 family / polity / civilization 定字段，也不单方面把边界定死。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不得借用其他类型名。
@@ -267,7 +257,7 @@ history: []
 - 与 institution：有组织职能的集体 vs 该集体参与的发生；一次性发生不因由某机构主办/参与就落成 `institution`。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 event 段。
-- 参与者（人物/机构/家族）、发生地点、相关作品/出版物/规程、相关事件、受影响对象只在关系区。
+- 参与者（person/institution/family）、发生地点（place）、相关 work/publication/procedure、相关 event、受影响对象只在关系区。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---

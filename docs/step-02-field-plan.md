@@ -242,7 +242,7 @@ weak_associations: []
 | 6 | place | 已定稿 | [step-02-place.md](step-02-place.md) |
 | 7 | institution | 已定稿 | [step-02-institution.md](step-02-institution.md) |
 | 8 | event | 已定稿 | [step-02-event.md](step-02-event.md) |
-| 9 | family | 待开始 | — |
+| 9 | family | 已定稿 | [step-02-family.md](step-02-family.md) |
 | 10 | building | 待开始 | — |
 | 11 | polity | 待开始 | — |
 | 12 | civilization | 待开始 | — |

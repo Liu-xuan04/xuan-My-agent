@@ -121,10 +121,10 @@ R=必填，C=条件，O=可选。
 
 ## 六、关系区派生（不手填）
 
-- 参与者（人物/机构/家族）
-- 发生地点
-- 相关作品/出版物/规程
-- 相关事件
+- 参与者（person/institution/family）
+- 发生地点（place）
+- 相关 work/publication/procedure
+- 相关 event
 - 受影响对象
 
 ---

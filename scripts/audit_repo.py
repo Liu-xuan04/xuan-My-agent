@@ -121,6 +121,7 @@ VALID_SUB_TYPES = {
         "assembly", "ceremony", "exhibition", "performance",
         "incident", "experiment", "discovery", "other",
     },
+    "family": {"lineage", "branch", "other"},
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
