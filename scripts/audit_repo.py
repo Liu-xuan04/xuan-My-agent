@@ -106,7 +106,7 @@ VALID_SUB_TYPES = {
         "manufacturing", "design_method", "workflow", "analytical_method", "other",
     },
     "term": {
-        "concept", "technique_name", "design_principle", "theoretical_framework",
+        "technique_name", "design_principle", "theoretical_framework",
         "methodology", "classification", "other",
     },
 }

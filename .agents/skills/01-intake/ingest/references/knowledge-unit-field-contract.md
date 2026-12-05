@@ -126,7 +126,7 @@ sources:
 | work | painting / print / poster / calendar_poster / map / diagram / book_illustration / design_object / sculpture / photograph / other | 已定 |
 | publication | book / edited_volume / book_chapter / journal_article / report / textbook / manifesto / other | 已定 |
 | archive | manuscript / correspondence / archival_series / collection_record / other | 已定 |
-| term | concept / technique_name / design_principle / theoretical_framework / methodology / classification / other | 已定 |
+| term | technique_name / design_principle / theoretical_framework / methodology / classification / other | 已定 |
 | procedure | manufacturing / design_method / workflow / analytical_method / other | 已定 |
 | event | 待定 | Step 2 待定 |
 
@@ -139,7 +139,16 @@ sources:
 - **publication**：`book` 专著/单行本；`edited_volume` 编者卷/论文集；`book_chapter` 书中章节；`journal_article` 期刊论文；`report` 报告；`textbook` 教材；`manifesto` 宣言/小册子；`other` 无法归入以上类别的有据出版物。
 - **archive**：`manuscript` 手稿；`correspondence` 通信/信函；`archival_series` 档案系列/卷宗；`collection_record` 馆藏/编目记录；`other` 无法归入以上类别的有据档案性文献。
 - **procedure**：`manufacturing` 制造/生产工艺；`design_method` 设计方法；`workflow` 工作流程/程序；`analytical_method` 分析/研究方法；`other` 无法归入以上类别的有据操作知识。具体技法名称归 `term`，操作步骤归 `procedure`；不得把具体技法名写成 procedure 的 sub_type。
-- **term**：`concept` 一般概念/范畴；`technique_name` 技法/工艺名称（名称本身，不是操作步骤）；`design_principle` 设计原则；`theoretical_framework` 理论框架；`methodology` 方法论/方法体系名称；`classification` 分类/类型名称；`other` 无法归入以上类别的有据术语。
+- **term**：`technique_name` 技法/工艺名称（名称本身，不是操作步骤）；`design_principle` 设计原则；`theoretical_framework` 理论框架；`methodology` 方法论/方法体系名称；`classification` 分类/类型名称；`other` 无法归入以上类别的有据术语。一般概念、多词主张、思想整体不归 `term`，按待定对象处理。
+
+### 5.3 sub_type 通用划分规则
+
+1. **划分维度**：按对象在所属 KU 类型内的语义角色/形态划分，不按主题、来源、年代、个案或研究项目划分。
+2. **单一类内**：`sub_type` 只属于一个 KU 类型；不得用 `sub_type` 把 A 类对象塞进 B 类；同名值不得跨类借用，除非字段契约明确登记为共享值。
+3. **不预设**：未列出的值非法；未定稿类型不得自由填写 `sub_type`。
+4. **other**：只用于确有该类身份但无法归入已列值的对象；不承载其他类型、待定对象或多词主张；使用 `other` 时正文须写明归类理由；`other` 不构成新类型。
+5. **枚举风格**：`procedure` 按操作种类划分（`manufacturing / design_method / workflow / analytical_method / other`）；`term` 按命名术语种类划分（`technique_name / design_principle / theoretical_framework / methodology / classification / other`）。两者不共享值；具体技法名归 `term`，操作步骤归 `procedure`。
+6. **后续类型**：其余 7 组按同一规则定稿；新增值先改字段契约并同步代码/测试。
 
 ## 六、值形式与证据格式
 

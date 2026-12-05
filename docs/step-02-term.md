@@ -10,7 +10,7 @@
 
 判定时按以下顺序问：
 
-1. **一个词或名称可下定义？** 是 → `term`。
+1. **一个词或名称可下定义，且可归入 term 的受控子类？** 是 → `term`。
 2. **若不是概念，是否可重复执行、有步骤与角色？** 是 → `procedure`。
 3. **既不是概念也不是操作，而是凝固成文本或实物的成果？** 是 → `work`。
 
@@ -60,12 +60,11 @@ sub_type: <受控值>
 ## 四、sub_type 受控清单
 
 ```text
-concept | technique_name | design_principle | theoretical_framework | methodology | classification | other
+technique_name | design_principle | theoretical_framework | methodology | classification | other
 ```
 
 | 值 | 界定 |
 |---|---|
-| `concept` | 一般概念/范畴 |
 | `technique_name` | 技法/工艺名称（名称本身，不是操作步骤） |
 | `design_principle` | 设计原则 |
 | `theoretical_framework` | 理论框架 |
@@ -134,9 +133,9 @@ R=必填，C=条件，O=可选。
 
 ## 七、待定对象（不建卡）
 
-有一类对象：**需要多个词才能说清的主张 / 思想整体**。
+有一类对象：**一般概念**，以及**需要多个词才能说清的主张 / 思想整体**。
 
-- 它既不是一个可下定义的单一名词，也不该硬塞进 `term`、`procedure`、`work`、`claim` 或其他现有类型。
+- 一般概念不是 `term` 的 sub_type；它既不是一个可归入 term 受控子类的专门名称，也不该硬塞进 `term`、`procedure`、`work`、`claim` 或其他现有类型。
 - **不新增类型。**
 - **暂不建卡**：Step 3 文献出现时，只在来源/工作包中记录来源定位、原词/原文与简短描述，不创建 KU、不拆成其他类型。
 - 留到 Step 4 边界审查时统一处理；若届时需要建卡，先走类型候选/边界流程，不在 Step 2 决定。
@@ -162,7 +161,7 @@ R=必填，C=条件，O=可选。
 | `knowledge-unit-field-contract.md` | 5.1 term sub_type 标为已定；5.2 term 定义 |
 | `taxonomy.md` | term 段改为判定/先后 + 技术拆分 + sub_type 指针 + 关系区规则；移除旧 YAML 字段块 |
 | `scripts/audit_repo.py` | 新增 `VALID_SUB_TYPES["term"]` |
-| `04-knowledge/structure/taxonomy/type-candidates.md` | 登记“多词主张/思想整体”为待定对象（非类型候选） |
+| `04-knowledge/structure/taxonomy/type-candidates.md` | 登记“一般概念/多词主张/思想整体”为待定对象（非类型候选） |
 | `docs/step-02-term.md` | 新建 term 字段定稿说明 |
 
 未改动：任何知识元实例、示例卡、frontmatter 类型字段、共用层、event 字段。

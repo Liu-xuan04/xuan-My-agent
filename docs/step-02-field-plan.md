@@ -249,6 +249,7 @@ weak_associations: []
 
 ## 九、sub_type 权威
 
-- `sub_type` 受控值与定义只在 `knowledge-unit-field-contract.md` §5.1–5.2 定义。
+- `sub_type` 受控值、定义与通用划分规则只在 `knowledge-unit-field-contract.md` §5.1–5.3 定义。
 - `body-template.md` 与 `taxonomy.md` 只描述正文条目组/类型边界，不重复 sub_type 清单。
 - 具体技法名称归 `term`；`procedure` 的 sub_type 只分类操作种类，不编码具体技法名。
+- `term` 不再包含 `concept`；一般概念/多词主张/思想整体登记为待定对象，不新增类型。
