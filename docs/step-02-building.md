@@ -32,7 +32,8 @@ place 的 sub_type 保留 `archaeological_site`，building 不收它。
 
 ## 三、与已定稿类型的边界
 
-- **与 work**：不可移动、可进入的建造物 vs 可移动、可观看触摸的造物。
+- **与 work**：不可移动、可指认的建造物 vs 可移动、可观看触摸的造物。
+- “可进入”只适用于 `enclosed_structure`；`bridge` / `tower` / `monument` / `fortification` 以“不可移动、可指认的建造物”判定，不要求可进入。
 - **与 institution**：建造物本身 vs 设在其中的集体。
 - **与 event**：建造物 vs 建造/落成/损毁这类一次性发生。
 - **与 place**：建造物 vs 它所在的位置/空间；具体地点只在关系区引用。
@@ -133,8 +134,8 @@ R=必填，C=条件，O=可选。
 - 内部作品（work）
 - 建造/落成/损毁事件（event）
 - 所属机构（institution）
-- 所属政体（polity）
-- 所属文明（civilization）
+- 政体归属关系（polity）
+- 文明归属关系（civilization）
 
 ---
 

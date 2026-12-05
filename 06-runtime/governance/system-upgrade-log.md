@@ -127,3 +127,12 @@
 - 全部待对齐口闭合；`docs/step-02-interface-closeout.md` 记录清单。
 - Step 2 12 类字段全部定稿；未开始 Step 3/4。
 
+### Step 2 收尾
+
+- 接口归零：全部 10 个类型接口闭合，place 的 building/institution/polity 三口分别由第 10/7/11 项闭合；活跃待对齐标记 0。
+- `01-domain/` 继承的信息可视化史配置已清为“未设定”，不预设领域，不改写成另一套预设。
+- `05-outputs/` 两份 HTML 的品牌、书名、作者与统计数字已清为中性的空状态；不填新的示例数字；2d manifest 缺失仅登记。
+- pytest 5 项跳过按例外登记为“第二步阶段性已知挂账，第三步有真实文献后回归”；不合成数据。
+- 累积小修：building 可进入说明、event experiment 边界、规程别称、event 受影响对象范围、关系谓词同义复核、building 关系兜底、place city 层级。
+- 收尾文档：`docs/step-02-closeout.md`、`docs/step-02-interface-closeout.md`、`docs/step-02-judgment-order.md`。
+

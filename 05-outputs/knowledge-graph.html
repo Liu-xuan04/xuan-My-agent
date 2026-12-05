@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Infographic Knowledge Distillation 项目总览：目标、架构、技术路径、知识图谱、当前进展与下一步。">
+<meta name="description" content="知识图谱与知识库状态。">
 <link rel="icon" href="assets/ikd-mark.png">
-<title>Infographic Knowledge Distillation — 项目总览与知识图谱</title>
+<title>知识图谱</title>
 <script src="vendor/d3.v7.9.0.min.js"></script>
 <script src="knowledge-graph-data.js"></script>
 <style>
@@ -1281,7 +1281,7 @@ h3 {
   <div class="header-inner">
     <a class="brand" href="#overview" aria-label="返回项目总览">
       <img class="brand-mark-image" src="assets/ikd-mark.png" alt="" width="36" height="36">
-      <span class="brand-copy"><strong>信息图表史知识基础设施</strong><span>Infographic Knowledge Distillation</span></span>
+      <span class="brand-copy"><strong>知识图谱</strong><span>Knowledge Graph</span></span>
     </a>
     <nav class="site-nav" aria-label="页面导航">
       <a href="#overview">总览</a><a href="#architecture">结构</a><a href="#books">书目</a><a href="#knowledge-graph">图谱</a><a href="#pipeline">技术路径</a><a href="#progress">进展</a><a href="#next">下一步</a>
@@ -1293,10 +1293,10 @@ h3 {
   <section id="overview" class="hero" aria-labelledby="overview-title">
     <div class="hero-inner">
       <div class="hero-copy">
-        <p class="hero-kicker">学术档案目录 · 信息图表史</p>
-        <h1 id="overview-title">信息图表史<br>知识基础设施</h1>
+        <p class="hero-kicker">Knowledge Graph</p>
+        <h1 id="overview-title">知识图谱</h1>
         <p class="hero-en">One domain. Five dimensions. Thirty-three themes.</p>
-        <p class="hero-lede">从三部核心著作进入一套可追溯的知识基础设施：对象、关系、层级与证据彼此连接，也保留尚未完成的研究边界。</p>
+        <p class="hero-lede">当前尚无知识元数据。等待真实来源与知识元摄入。</p>
         <div class="hero-actions"><a class="primary-action" href="#architecture">浏览研究框架</a><a class="secondary-action" href="#knowledge-graph">打开知识图谱</a></div>
       </div>
       <div class="hero-visual" aria-label="知识图谱预览">
@@ -1314,67 +1314,18 @@ h3 {
           </div>
           <div class="visual-key" aria-label="节点与连线说明"><span class="key-item"><i class="key-ring"></i>圈：当前选择</span><span class="key-item"><i class="key-line"></i>线：普通关系</span><span class="key-item"><i class="key-line strong"></i>线：选中路径</span></div>
         </div>
-        <div class="project-scale" aria-label="项目规模"><strong><span id="overviewNodeCount">1,642</span> 图节点 · <span id="overviewRelationCount">6,464</span> 关系记录</strong><br><span id="overviewHierarchyCount">1,642</span> 个 KU 已完成五级挂载 · <span id="overviewTopicCount">62</span> 个 Topic 定义 · 130/130 结构健康 · 更新 2026-08-30</div>
+        <div class="project-scale" aria-label="项目规模">当前尚无知识元、关系或层级数据。</div>
       </div>
     </div>
   </section>
 
   <div class="paper-shell">
     <section id="architecture" class="section content-width" aria-labelledby="architecture-title">
-      <div class="section-heading"><p class="eyebrow">Research structure</p><h2 id="architecture-title">一套可下钻的<br>研究结构</h2><p class="section-lede">主干采用 Domain → Dimension → Theme → Topic → KU。Cluster 只保留为跨层发现候选，不替代正式结构节点。</p></div>
-      <div class="structure-layout">
-        <aside class="structure-metrics" aria-label="层级结构规模"><div class="structure-metric"><strong>1</strong><span>Domain</span></div><div class="structure-metric"><strong>5</strong><span>Dimension</span></div><div class="structure-metric"><strong>33</strong><span>Theme</span></div><div class="structure-metric"><strong id="structureTopicCount">62</strong><span>Topic 定义</span></div></aside>
-        <div class="hierarchy-panel">
-          <div class="hierarchy-level"><div class="level-label">Level 1<span>Domain</span></div><div class="core-theme"><strong>信息可视化的历史与理论</strong><span>视觉传知工具如何在历史、理论、技术与制度条件中演化</span></div></div>
-          <div class="hierarchy-level">
-            <div class="level-label">Level 2<span>Dimension</span></div>
-            <div class="dimension-tabs" role="tablist" aria-label="五个研究维度">
-              <button class="dimension-tab" style="--dimension-color:#4F7FEA" type="button" role="tab" aria-selected="false" data-dimension="A"><strong>A · 认识论</strong><span>5 个 Theme</span></button>
-              <button class="dimension-tab active" style="--dimension-color:#2FA99B" type="button" role="tab" aria-selected="true" data-dimension="B"><strong>B · 视觉编码</strong><span>8 个 Theme</span></button>
-              <button class="dimension-tab" style="--dimension-color:#D99A2B" type="button" role="tab" aria-selected="false" data-dimension="C"><strong>C · 历史谱系</strong><span>8 个 Theme</span></button>
-              <button class="dimension-tab" style="--dimension-color:#9877D9" type="button" role="tab" aria-selected="false" data-dimension="D"><strong>D · 批判传统</strong><span>9 个 Theme</span></button>
-              <button class="dimension-tab" style="--dimension-color:#D95745" type="button" role="tab" aria-selected="false" data-dimension="E"><strong>E · 身体与人机</strong><span>3 个 Theme</span></button>
-            </div>
-          </div>
-          <div class="hierarchy-level">
-            <div class="level-label">Level 3<span>Theme</span></div>
-            <div class="issue-panel" id="dimensionPanel" role="tabpanel">
-              <div class="issue-summary"><strong id="dimensionTitle">B · 视觉编码技术体系</strong><span><b id="dimensionCount">8</b> 个 Theme · 选择上方维度查看</span></div>
-              <ul class="issue-list" id="dimensionIssues"><li>B.1 组织式与网格式编码</li><li>B.2 几何式量化编码</li><li>B.3 拟真式与复合编码</li><li>B.4 制图与等值线技术</li><li>B.5 统计与流量编码</li><li>B.6 现代信息图表技术</li><li>B.7 设计标准与质量控制</li><li>B.8 统计方法与决策支持</li></ul>
-            </div>
-          </div>
-          <div class="hierarchy-level">
-            <div class="level-label">Level 4<span>Topic</span></div>
-            <div><div class="theme-band"><strong><span id="level4TopicCount">62</span> 个正式 Topic 定义</strong>提出具体研究问题；<span id="level4TopicAssigned">1,642</span> 个 KU 已通过 <code>topic_memberships</code> 建立多对多归属，未决对象不根据画面位置推定。</div></div>
-          </div>
-          <div class="hierarchy-level">
-            <div class="level-label">Level 5<span>Knowledge Unit</span></div>
-            <div><div class="theme-band"><strong><span id="architectureNodeCount">1,642</span> 个知识元</strong>其中 <span id="hierarchyCompleteCount">1,642</span> 个已完成 Domain、Dimension、Theme 与 Topic 挂载；其余 <span id="hierarchyPendingCount">0</span> 个保留为待裁决对象。</div><p class="hierarchy-note">KU 可多对多进入 Topic；Cluster 只提供跨层发现信号，不自动晋升。</p></div>
-          </div>
-        </div>
-      </div>
+      <div class="section-heading"><p class="eyebrow">Research structure</p><h2 id="architecture-title">结构尚未设定</h2><p class="section-lede">领域、维度、主题与议题等第三步产出真实知识元后再确定。</p></div>
     </section>
 
     <section id="books" class="section content-width" aria-labelledby="books-title">
-      <div class="section-heading"><p class="eyebrow">Distilled monographs</p><h2 id="books-title">三部书，三条<br>知识路径</h2><p class="section-lede">每本书按书目身份、研究问题、材料方法、学术贡献和蒸馏结果介绍。数据可交叉重叠，不以三书相加替代全库总量。</p></div>
-      <div class="book-list">
-        <article class="book-card" aria-labelledby="brinton-book-title">
-          <img class="book-cover" src="assets/cover-brinton-1914.png" alt="Graphic Methods for Presenting Facts 项目书目封面缩略图" width="128" height="171" loading="lazy">
-          <div class="book-main"><div class="book-author">Willard C. Brinton · 1914</div><h3 class="book-title" id="brinton-book-title">《以图表呈现事实》</h3><p class="book-title-en">Graphic Methods for Presenting Facts</p><p class="book-citation">New York: The Engineering Magazine Company, 1914. 实用方法论专著，17 章、254 幅图版。</p><dl class="book-summary"><div><dt>研究问题</dt><dd>事实如何用曲线、条形、面积、地图与比较图准确表达。</dd></div><div><dt>材料与方法</dt><dd>以实例、反例和图版比较建立尺度、基线与标注规范。</dd></div><div><dt>学术贡献</dt><dd>记录统计图形转向组织管理与公共沟通的早期实践。</dd></div></dl></div>
-          <aside class="book-data" aria-label="Brinton 蒸馏数据"><h4 class="book-data-heading">蒸馏结果</h4><div class="book-stat-grid"><div class="book-stat"><strong>190</strong><span>关联知识元</span></div><div class="book-stat"><strong>127</strong><span>来源命中 claim</span></div><div class="book-stat"><strong>807</strong><span>证据命中关系</span></div></div><div class="book-progress">18/18 processing units · compact-v4 语义验收通过</div><div class="type-breakdown"><div>术语 <strong>106</strong></div><div>程序 <strong>42</strong></div><div>人物 <strong>11</strong></div><div>其他 <strong>31</strong></div></div></aside>
-        </article>
-        <article class="book-card" aria-labelledby="lima-book-title">
-          <img class="book-cover" src="assets/cover-lima-circles-2017.png" alt="Book of Circles 项目书目封面缩略图" width="128" height="171" loading="lazy">
-          <div class="book-main"><div class="book-author">Manuel Lima · 2017</div><h3 class="book-title" id="lima-book-title">《圆圈之书：视觉化的知识领域》</h3><p class="book-title-en">Book of Circles: Visualizing Spheres of Knowledge</p><p class="book-citation">New York: Princeton Architectural Press, 2017. 视觉文化史与类型学专著，7 个家族、21 种模式。</p><dl class="book-summary"><div><dt>研究问题</dt><dd>圆形为何跨文化反复成为知识组织与视觉表达的基本形式。</dd></div><div><dt>材料与方法</dt><dd>比较 300 余幅图像，以历史、符号学与认知研究建立类型谱系。</dd></div><div><dt>学术贡献</dt><dd>把圆形从形式母题推进为可比较、可检验的视觉语法。</dd></div></dl></div>
-          <aside class="book-data" aria-label="Lima 蒸馏数据"><h4 class="book-data-heading">蒸馏结果</h4><div class="book-stat-grid"><div class="book-stat"><strong>436</strong><span>关联知识元</span></div><div class="book-stat"><strong>51</strong><span>来源命中 claim</span></div><div class="book-stat"><strong>527</strong><span>证据命中关系</span></div></div><div class="book-progress">6/6 processing units · compact-v4 语义验收通过</div><div class="type-breakdown"><div>作品 <strong>259</strong></div><div>人物 <strong>73</strong></div><div>术语 <strong>45</strong></div><div>其他 <strong>59</strong></div></div></aside>
-        </article>
-        <article class="book-card" aria-labelledby="rendgen-book-title">
-          <img class="book-cover" src="assets/cover-rendgen-history-2019.png" alt="History of Information Graphics 项目书目封面缩略图" width="128" height="171" loading="lazy">
-          <div class="book-main"><div class="book-author">Sandra Rendgen, editor · 2019</div><h3 class="book-title" id="rendgen-book-title">《信息图表史》</h3><p class="book-title-en">History of Information Graphics</p><p class="book-citation">Cologne: TASCHEN, 2019. 编著式历史图集，9 章、462 页，约 400 件历史案例。</p><dl class="book-summary"><div><dt>研究问题</dt><dd>信息图形如何跨时期参与知识生产、传播和社会组织。</dd></div><div><dt>材料与方法</dt><dd>以年代叙事、作品图录与专题收藏并行组织历史视觉材料。</dd></div><div><dt>学术贡献</dt><dd>提供最广的对象与出处网络，同时保留欧美馆藏偏向的边界。</dd></div></dl></div>
-          <aside class="book-data" aria-label="Rendgen 蒸馏数据"><h4 class="book-data-heading">蒸馏结果</h4><div class="book-stat-grid"><div class="book-stat"><strong>1,024</strong><span>关联知识元</span></div><div class="book-stat"><strong>97</strong><span>来源命中 claim</span></div><div class="book-stat"><strong>1,429</strong><span>证据命中关系</span></div></div><div class="book-progress">10/10 processing units · compact-v4 语义验收通过</div><div class="type-breakdown"><div>人物 <strong>355</strong></div><div>作品 <strong>352</strong></div><div>术语 <strong>139</strong></div><div>其他 <strong>178</strong></div></div></aside>
-        </article>
-      </div>
-      <div class="book-method-note"><strong>统计边界：</strong>“关联知识元”按 KU 的 <code>doc_id</code> 或 <code>sources[].evidence_ref.doc_id</code> 去重回溯；同一对象可由多本书共同支撑。关系数是来源证据命中的索引行，不等于去重后的抽象命题。</div>
+      <div class="section-heading"><p class="eyebrow">Knowledge base</p><h2 id="books-title">知识库状态</h2><p class="section-lede">尚无知识元数据。等待真实来源与知识元摄入。</p></div>
     </section>
   </div>
 
@@ -1403,21 +1354,16 @@ h3 {
     </section>
 
     <section id="progress" class="section content-width" aria-labelledby="progress-title">
-      <div class="section-heading"><p class="eyebrow">Current progress</p><h2 id="progress-title">五级结构基本闭合，<br>证据深化继续</h2><p class="section-lede">完成事实、运行信号和延期语义工作分开呈现。130/130 结构健康与 37/37 语义工件完整说明系统可运行，不等同于逐条学术验收。</p></div>
-      <div class="progress-facts"><article class="progress-fact"><strong>1,642/1,642</strong><h3>五级层级已挂载</h3><p>层级缺口已归零；边界案例继续保留角色与范围说明。</p></article><article class="progress-fact"><strong>280/280</strong><h3>claim 来源完整</h3><p>断言均保留来源与 source span。</p></article><article class="progress-fact"><strong>2,789/2,789</strong><h3>显式关系有证据</h3><p>另有 3,675 条规则推断关系，保持分层。</p></article><article class="progress-fact"><strong>1,642/1,642</strong><h3>现存 KU 已审</h3><p>证据不足对象保持延期或 tentative，不伪装为人工确认完成。</p></article></div>
-      <ol class="batch-timeline" aria-label="最近关键执行批次"><li class="batch-item"><div class="batch-id">BATCH 326</div><div><h3>层级尾项与重复合并</h3><p>4 个层级尾项完成裁决；2 个 Topic membership 写回，2 对重复 KU 合并。</p></div><div class="batch-result">层级缺口归零</div></li><li class="batch-item"><div class="batch-id">BATCH 321–322</div><div><h3>候选生命周期收敛</h3><p>关系与 creator 候选逐项复核；不充分证据保留延期，不自动升级为正式知识。</p></div><div class="batch-result">24 个 active candidate</div></li><li class="batch-item"><div class="batch-id">BATCH 323–325</div><div><h3>全库语义 enrich 收口</h3><p>最终 381 个对象完成复核；34 个补写，347 个转为来源复核延期，全库待审窗口归零。</p></div><div class="batch-result">现存 KU 全部已审</div></li></ol>
-      <div class="scope-note"><strong>当前边界：</strong>1,412 个知识元仍为单来源，24 个 active candidate 尚待处理；证据链评分 54/55 的唯一扣分来自外部 URL 尚未纳入本地 <code>doc_id</code> 口径。结构闭合不等于外部验证完成。</div>
+      <div class="section-heading"><p class="eyebrow">Current progress</p><h2 id="progress-title">暂无运行状态</h2><p class="section-lede">尚无知识元、关系或验证数据。</p></div>
     </section>
 
     <section id="next" class="section content-width" aria-labelledby="next-title">
-      <div class="section-heading"><p class="eyebrow">Next work</p><h2 id="next-title">从结构闭合，<br>走向证据与输出闭环</h2><p class="section-lede">下一阶段不再继续大规模挂载，而是修正证据审计口径、选择性补证，并检验 Topic 能否稳定支撑研究问题。</p></div>
-      <div class="next-grid"><article class="next-card primary"><span class="next-state">Priority 1 · audit</span><h3>修正外部证据计分</h3><p>让权威 URL 与本地 <code>doc_id</code> 分轨计入可解析证据，消除 54/55 中的口径性扣分。</p></article><article class="next-card"><span class="next-state">Priority 2 · evidence</span><h3>定向深化研究证据</h3><p>从 1,412 个单来源、1,446 个 tentative 对象中优先补证高连接 KU，不无差别重开。</p></article><article class="next-card"><span class="next-state">Priority 3 · output</span><h3>用 62 个 Topic 形成论证</h3><p>复核 Topic 边界与反例，再形成专题综述、查询结果与可回写研究输出。</p></article></div>
-      <div class="sources-panel"><strong>口径说明：</strong>本页于 2026-08-30 依据层级 v7.4、Batch 326、当前关系索引与健康快照更新。机械检查、语义审查、外部验证和正式验收保持区分。</div>
+      <div class="section-heading"><p class="eyebrow">Next work</p><h2 id="next-title">等待第三步</h2><p class="section-lede">拿到真实文献后，再调试工作流与知识发现。</p></div>
     </section>
   </div>
 </main>
 
-<footer class="site-footer"><div class="footer-inner"><span>Infographic Knowledge Distillation · Academic archive &amp; graph</span><span>Project v5.3.0 · knowledge &amp; verification 2026-08-30</span></div></footer>
+<footer class="site-footer"><div class="footer-inner"><span>Knowledge Graph</span><span>No data loaded</span></div></footer>
 <div class="tooltip" id="tooltip" role="status"></div>
 
 <script>
@@ -1469,28 +1415,7 @@ const TYPE_POSITIONS = {
   event: [0.50, 0.18]
 };
 
-const DIMENSION_DATA = {
-  A: {
-    title: "A · 认识论与哲学基础",
-    issues: ["A.1 可视化的历史必然性", "A.2 物质与认识论条件", "A.3 图形学的学科独立性", "A.4 普遍可读性的理想与现实", "A.5 从知识插图到知识生产工具"]
-  },
-  B: {
-    title: "B · 视觉编码技术体系",
-    issues: ["B.1 组织式与网格式编码", "B.2 几何式量化编码", "B.3 拟真式与复合编码", "B.4 制图与等值线技术", "B.5 统计与流量编码", "B.6 现代信息图表技术", "B.7 设计标准与质量控制", "B.8 统计方法与决策支持"]
-  },
-  C: {
-    title: "C · 历史实践谱系",
-    issues: ["C.1 古代视觉知识工具", "C.2 中世纪图像传统", "C.3 文艺复兴与近代早期", "C.4 科学革命与统计起源", "C.5 十九世纪统计革命", "C.6 二十世纪实践", "C.7 早期新闻信息图表", "C.8 管理可视化传统"]
-  },
-  D: {
-    title: "D · 批判性传统与边界探索",
-    issues: ["D.1 讽刺可视化谱系", "D.2 编码失效与不可能性", "D.3 数据自传与主观量化", "D.4 批判性地图学", "D.5 教育可视化谱系", "D.6 改革、创新与惯例", "D.7 信息设计美学论争", "D.8 历史性与劳动政治", "D.9 新闻图形作为历史记录"]
-  },
-  E: {
-    title: "E · 身体图像与人机关系",
-    issues: ["E.1 解剖学可视化传统", "E.2 身体即机器隐喻", "E.3 人因学标准化的知识政治"]
-  }
-};
+const DIMENSION_DATA = {};
 
 let graphData = null;
 let simulation = null;

@@ -1,6 +1,6 @@
 # Domain Registry — 领域演化注册规则
 
-Domain 是五级主干的 Level 1，总结一套能够独立提出问题、组织分析维度并持续吸收来源的研究领域。当前只 materialize “信息可视化的历史与理论”，但数量不是永久上限。
+Domain 是五级主干的 Level 1，用于组织能够独立提出问题、分析维度并持续吸收来源的研究领域。
 
 ## 一、层级关系
 
@@ -16,11 +16,11 @@ Domain -> Dimension -> Theme -> Topic -> KU
 
 只有同时满足以下条件，才可提出新 Domain：
 
-1. 新知识无法在不稀释现有 Domain 边界的情况下自然归入；
+1. 新知识无法在不稀释现有领域边界的情况下自然归入；
 2. 已形成独立核心研究问题，而不只是一个新 Theme 或 Dimension；
 3. 能稳定组织至少 2 个 Dimension，每个 Dimension 已有 Theme、Topic 与 KU/claim/evidence 支撑；
 4. 得到多个独立来源持续支持，并通过反例与边界测试；
-5. 已说明与现有 Domain 的重叠、迁移、跨域关系和查询价值。
+5. 已说明与现有领域的重叠、迁移、跨域关系和查询价值。
 
 Cluster 密度、共享标签或来源数量只能召回 Domain Candidate，不能自动创建 Domain。
 
@@ -35,6 +35,4 @@ candidate -> needs_evidence -> ready_for_review -> approved
 
 ## 四、当前 Domain
 
-| slug | 名称 | 状态 |
-|---|---|---|
-| `information-visualization-history-and-theory` | 信息可视化的历史与理论 | active |
+尚未设定。第三步产出真实知识元后，再按材料确定；不预设领域名称或 slug。

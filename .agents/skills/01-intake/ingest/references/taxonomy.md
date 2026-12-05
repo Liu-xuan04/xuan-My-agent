@@ -255,9 +255,10 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 - 与 work：凝固成文本/实物 vs 一次性发生；事件不因被记录成文本/实物而归 `work`。
 - 与 place：位置/空间 vs 在某地发生的事；一次性发生不因发生在某地就落成 `place`。
 - 与 institution：有组织职能的集体 vs 该集体参与的发生；一次性发生不因由某机构主办/参与就落成 `institution`。
+- `sub_type` 的 `experiment` 只收一次具体实验/试验；可重复的实验方法/流程归 `procedure`。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 event 段。
-- 参与者（person/institution/family）、发生地点（place）、相关 work/publication/procedure、相关 event、受影响对象只在关系区。
+- 参与者（person/institution/family）、发生地点（place）、涉及的作品（work）、出版物（publication）、规程（procedure）、先行/并置/后续事件（event）、结果涉及的人物（person）、机构（institution）、地点（place）只在关系区。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
@@ -295,6 +296,7 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 - 判定（place 侧）：作为一处位置/空间被谈论 → `place`；作为一栋有形的建造物被谈论 → `building`（building 侧已定稿；完整一问见 building 段）；作为有组织职能的集体被谈论 → `institution`（institution 侧已定稿；完整一问见 institution 段）；作为有管辖范围的政治主体被谈论 → `polity`（polity 侧已定稿；完整一问见 polity 段）。
 - 以上三向只写在 place 侧；不替 building / institution / polity 定字段，也不单方面把边界定死。
+- `city` 作为聚落/空间归 `place`；城市国家/城邦作为政治主体归 `polity` 的 `city_state`。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 place 段。
 - 关联人物/机构/政体/事件/作品；上下级、相邻、路线等地-地关系只在关系区。
@@ -306,13 +308,14 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 - 判定（place / building 完整一问）：作为一处位置/空间被谈论 → `place`；作为一栋有形的建造物被谈论 → `building`。
 - 遗址的归侧：`archaeological_site` 留在 `place`，不归 `building`；一个对象只建一份 KU，不在两边重复。
-- 与 work：不可移动、可进入的建造物 vs 可移动、可观看触摸的造物。
+- 与 work：不可移动、可指认的建造物 vs 可移动、可观看触摸的造物。
+- “可进入”只适用于 `enclosed_structure`；`bridge` / `tower` / `monument` / `fortification` 以“不可移动、可指认的建造物”判定，不要求可进入。
 - 与 institution：建造物本身 vs 设在其中的集体。
 - 与 event：建造物 vs 建造/落成/损毁这类一次性发生。
 - 与 place：建造物 vs 它所在的位置/空间；具体地点只在关系区引用。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体建筑名作为 sub_type。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 building 段。
-- 设计者/建造者/委托者/赞助者（person/institution）、所有者/管理者/使用者（person/institution）、所在地（place）、内部作品（work）、建造/落成/损毁事件（event）、所属机构（institution）、所属政体（polity）、所属文明（civilization）只在关系区。
+- 设计者/建造者/委托者/赞助者（person/institution）、所有者/管理者/使用者（person/institution）、所在地（place）、内部作品（work）、建造/落成/损毁事件（event）、所属机构（institution）、政体归属关系（polity）、文明归属关系（civilization）只在关系区。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---

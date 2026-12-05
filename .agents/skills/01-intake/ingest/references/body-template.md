@@ -246,6 +246,8 @@
 
 以上三向只写在 place 侧；不替 building / institution / polity 定字段，也不单方面把边界定死。
 
+> `city` 作为聚落/空间归 `place`；城市国家/城邦作为政治主体归 `polity` 的 `city_state`。
+
 **正文条目组（R=必填，C=条件，O=可选）**
 
 - `### 名称`（R）
@@ -300,6 +302,8 @@
 - 与 event：建造物 vs 建造/落成/损毁这类一次性发生。
 - 与 place：建造物 vs 它所在的位置/空间；具体地点只在关系区引用。
 
+> “可进入”只适用于 `enclosed_structure`；`bridge` / `tower` / `monument` / `fortification` 以“不可移动、可指认的建造物”判定，不要求可进入。
+
 **正文条目组（R=必填，C=条件，O=可选）**
 
 - `### 名称`（R）
@@ -329,7 +333,7 @@
   - 评价：评价者、时间、所评方面、内容、出处。
   - 研究文献：题名/作者/年份/相关性/已读状态/证据。
 
-**关系区派生（不手填）**：设计者/建造者/委托者/赞助者（person/institution）、所有者/管理者/使用者（person/institution）、所在地（place）、内部作品（work）、建造/落成/损毁事件（event）、所属机构（institution）、所属政体（polity）、所属文明（civilization）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+**关系区派生（不手填）**：设计者/建造者/委托者/赞助者（person/institution）、所有者/管理者/使用者（person/institution）、所在地（place）、内部作品（work）、建造/落成/损毁事件（event）、所属机构（institution）、政体归属关系（polity）、文明归属关系（civilization）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
 
 **值形式**：
 - 名称：`中文（英文）`；原语名另列。
@@ -696,6 +700,8 @@
 - 与 institution：有组织职能的集体 vs 该集体参与的发生；一次性发生不因由某机构主办/参与就落成 `institution`。
 - 与 procedure：完整一问见上；可重复操作归 `procedure`，一次具体发生归 `event`。
 
+> `sub_type` 的 `experiment` 只收一次具体实验/试验；可重复的实验方法/流程归 `procedure`。
+
 **正文条目组（R=必填，C=条件，O=可选）**
 
 - `### 名称`（R）
@@ -728,7 +734,7 @@
   - 不同叙述：各来源叙述的主体和范围；异文值保留，裁决理由留工作包。
   - 研究文献：题名/作者/年份/相关性/已读状态/证据。
 
-**关系区派生（不手填）**：参与者（person/institution/family）、发生地点（place）、相关 work/publication/procedure、相关 event、受影响对象。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+**关系区派生（不手填）**：参与者（person/institution/family）、发生地点（place）、涉及的作品（work）、出版物（publication）、规程（procedure）、先行/并置/后续事件（event）、结果涉及的人物（person）、机构（institution）、地点（place）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
 
 **值形式**：
 - 名称：`中文（英文）`；原称另列。

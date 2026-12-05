@@ -260,4 +260,5 @@ weak_associations: []
 
 - 12 类全部定稿。
 - 全部接口闭合清单见 [step-02-interface-closeout.md](step-02-interface-closeout.md)。
+- 独立判定顺序见 [step-02-judgment-order.md](step-02-judgment-order.md)。
 - 遗留项与停止点见 [step-02-closeout.md](step-02-closeout.md)。

@@ -16,7 +16,7 @@
 - 目标：每类知识元具体写什么；frontmatter 必填/选填；正文模板。
 - 前提：Step 1 类型定稿后再动。
 - 已定：必填 7 项、来源增加句意摘要/原书摘录、正文采用 PNP 两段式；见 [docs/step-02-field-plan.md](docs/step-02-field-plan.md)。
-- 逐类进度：12 类全部定稿，见 `docs/step-02-*.md`；接口闭合见 `docs/step-02-interface-closeout.md`；遗留项见 `docs/step-02-closeout.md`。
+- 逐类进度：12 类全部定稿，见 `docs/step-02-*.md`；接口闭合见 `docs/step-02-interface-closeout.md`；判定顺序见 `docs/step-02-judgment-order.md`；遗留项见 `docs/step-02-closeout.md`。
 - 停止点：未开始 Step 3 工作流与 Step 4 边界审查。
 - 产出：字段契约、正文模板、校验规则；其余类型逐类定稿中。
 

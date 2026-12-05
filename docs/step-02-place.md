@@ -56,6 +56,8 @@ geographical_region | city | archaeological_site | natural_feature | other
 
 未列出的值非法。
 
+> `city` 作为聚落/空间归 `place`；城市国家/城邦作为政治主体归 `polity` 的 `city_state`。
+
 ---
 
 ## 四、正文条目组

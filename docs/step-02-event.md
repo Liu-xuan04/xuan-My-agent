@@ -23,6 +23,7 @@
 - **与 place**：位置/空间 vs 在某地发生的事；**一次性发生不因发生在某地就落成 `place`**。
 - **与 institution**：有组织职能的集体 vs 该集体参与的发生；**一次性发生不因由某机构主办/参与就落成 `institution`**。
 - **与 procedure**：完整一问见上；可重复操作归 `procedure`，一次具体发生归 `event`。
+- **`experiment` 边界**：只收一次具体实验/试验；可重复的实验方法/流程归 `procedure`。
 
 ---
 
@@ -123,9 +124,9 @@ R=必填，C=条件，O=可选。
 
 - 参与者（person/institution/family）
 - 发生地点（place）
-- 相关 work/publication/procedure
-- 相关 event
-- 受影响对象
+- 涉及的作品（work）、出版物（publication）、规程（procedure）
+- 先行/并置/后续事件（event）
+- 结果涉及的人物（person）、机构（institution）、地点（place）
 
 ---
 

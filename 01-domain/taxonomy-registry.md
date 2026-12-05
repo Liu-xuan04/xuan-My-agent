@@ -1,6 +1,6 @@
 # Taxonomy Registry — 类型体系成长注册表 v4.0
 
-本文件定义当前领域知识库的知识元类型注册规则。
+本文件定义当前系统的知识元类型注册规则；领域/维度当前未设定。
 
 ## 一、设计原则
 
@@ -32,9 +32,9 @@
 
 | 目录 | node_type | 角色 | 判断规则 |
 |------|-----------|------|---------|
-| `structure/domains/` | `domain` | Level 1 总问题域 | 当前项目信息可视化史与理论 |
-| `structure/dimensions/` | `dimension` | Level 2 分析维度 | 当前 A–E 五维度 |
-| `structure/themes/` | `theme` | 稳定问题群 | hierarchy Level 3；A.1/B.2 等代码 |
+| `structure/domains/` | `domain` | Level 1 总问题域 | 由领域配置确定；当前未设定 |
+| `structure/dimensions/` | `dimension` | Level 2 分析维度 | 由领域配置确定；当前未设定 |
+| `structure/themes/` | `theme` | Level 3 稳定问题群 | 代码由领域配置确定；当前未设定 |
 | `structure/topics/` | `topic` | 可研究问题 | hierarchy Level 4；组织多类 KU 材料 |
 
 > structure node 不是 knowledge unit。如果一个对象可包含多个 unit，应提升为 structure node。
