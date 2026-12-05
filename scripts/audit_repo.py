@@ -125,6 +125,10 @@ VALID_SUB_TYPES = {
     "building": {
         "enclosed_structure", "bridge", "tower", "monument", "fortification", "other",
     },
+    "polity": {
+        "state", "empire", "kingdom", "city_state", "republic",
+        "federation", "confederation", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)

@@ -15,7 +15,7 @@
 - **是** → `place`。
 - 作为一栋有形的建造物被谈论 → `building`。building 侧已定稿；完整一问见 `step-02-building.md`。
 - 作为有组织职能的集体被谈论 → `institution`。**institution 侧待第 7 项对齐。**
-- 作为有管辖范围的政治主体被谈论 → `polity`。**polity 侧待第 11 项对齐。**
+- 作为有管辖范围的政治主体被谈论 → `polity`。polity 侧已定稿；完整一问见 `step-02-polity.md`。
 
 以上三向只写在 place 侧；不替 building / institution / polity 定字段，也不单方面把边界定死。
 
@@ -146,5 +146,5 @@ R=必填，C=条件，O=可选。
 ## 八、未完成
 
 - `pytest` 已跑：245 passed, 5 skipped（缺原项目结构节点）。
-- building 侧已定稿；institution 侧已定稿；polity 侧待第 11 项。
+- building 侧已定稿；institution 侧已定稿；polity 侧已定稿。
 - 其余 6 类的 sub_type 与条目组口径仍待逐类定稿。

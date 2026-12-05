@@ -25,7 +25,7 @@
 - **与 event**：家族本身 vs 家族成员参与的一次性发生；一次性发生不因涉及家族成员就落成 `family`。
 - **与 place**：亲缘集体 vs 祖籍地/所在地；地点归 `place`，family 只在关系区引用。
 - **与 work / publication**：族谱、家训等凝固文本归 `work` / `publication`，不落成 `family`。
-- **与 polity / civilization**：均为集体族；**polity 侧待第 11 项对齐，civilization 侧待第 12 项对齐**；本节不替它们定字段。
+- **与 polity / civilization**：均为集体族；polity 侧已定稿，civilization 侧待第 12 项对齐；本节不替 civilization 定字段。
 
 ---
 
@@ -127,7 +127,8 @@ R=必填，C=条件，O=可选。
 - 财产/收藏（work/institution/place）
 - 赞助（person/institution/work）
 - 相关事件（event）
-- 相关 polity/civilization（待第 11/12 项对齐）
+- 统治/归属关系（polity，已定稿）
+- 文明归属关系（civilization，待第 12 项对齐）
 
 ---
 
@@ -160,5 +161,5 @@ R=必填，C=条件，O=可选。
 ## 九、未完成
 
 - `pytest` 已跑：245 passed, 5 skipped（缺原项目结构节点；具体测试名与原因随本轮回报）。
-- polity 侧待第 11 项；civilization 侧待第 12 项。
+- polity 侧已定稿；civilization 侧待第 12 项。
 - 其余 3 类的 sub_type 与条目组口径仍待逐类定稿。

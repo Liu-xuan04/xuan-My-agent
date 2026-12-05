@@ -109,3 +109,11 @@
 - 关系区统一用类型名：设计者/建造者/委托者/赞助者、所有者/管理者/使用者、所在地、相关 work/event/institution/polity/civilization。
 - `scripts/audit_repo.py` 新增 building `sub_type` 校验；place 的 building 待对齐标记已移除，institution 已定稿状态同步。
 
+### polity 字段定稿
+
+- place/polity 与 institution/polity 两个完整一问同时闭合。
+- 边界：疆域归 place；政府机关归 institution；王朝/王室归 family；君主归 person；建立/覆灭归 event。
+- `sub_type`：`state | empire | kingdom | city_state | republic | federation | confederation | other`；王朝/王室不作为 polity 的 sub_type。
+- 关系区用具体关系名：统治者（person）、统治家族（family）、政府机关（institution）、首都/疆域（place）、前身/继承（polity）、建立/覆灭事件（event）、关联文明（civilization，待第 12 项对齐）。
+- place/institution/family/building 的 polity 待对齐标记已移除；family 关系区 polity 标注改为已对齐；`scripts/audit_repo.py` 新增 polity `sub_type` 校验。
+

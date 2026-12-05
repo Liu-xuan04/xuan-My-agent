@@ -205,7 +205,7 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 - 与 event：家族本身 vs 家族成员参与的一次性发生；一次性发生不因涉及成员就落成 `family`。
 - 与 place：亲缘集体 vs 祖籍地/所在地；地点归 `place`，只在关系区引用。
 - 与 work / publication：族谱、家训等凝固文本归 `work` / `publication`，不落成 `family`。
-- 与 polity / civilization：集体族；polity 侧待第 11 项对齐，civilization 侧待第 12 项对齐；不替它们定字段。
+- 与 polity：统治/归属关系（已定稿）；与 civilization：文明归属关系（待第 12 项对齐）；不替 civilization 定字段。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体家族名或姓氏作为 sub_type。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 family 段。
 - 成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）、相关 polity/civilization 只在关系区。
@@ -215,7 +215,7 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 ## Institution（机构）
 
-- 判定（institution 侧）：作为有组织职能的集体被谈论 → `institution`；作为靠亲缘维系的集体 → `family`（family 侧已定稿；完整一问见 family 段）；作为有管辖范围的政治主体 → `polity`（polity 侧待第 11 项）；作为长时段的文明整体 → `civilization`（civilization 侧待第 12 项）。
+- 判定（institution 侧）：作为有组织职能的集体被谈论 → `institution`；作为靠亲缘维系的集体 → `family`（family 侧已定稿；完整一问见 family 段）；作为有管辖范围的政治主体 → `polity`（polity 侧已定稿；完整一问见 polity 段）；作为长时段的文明整体 → `civilization`（civilization 侧待第 12 项）。
 - 与 place 已定稿的边界：集体本身归 `institution`，位置/空间归 `place`；具体地点只在关系区引用。
 - 以上三向只写在 institution 侧；不替 family / polity / civilization 定字段，也不单方面把边界定死。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不得借用其他类型名。
@@ -293,7 +293,7 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 ## 地点（Place）
 
-- 判定（place 侧）：作为一处位置/空间被谈论 → `place`；作为一栋有形的建造物被谈论 → `building`（building 侧已定稿；完整一问见 building 段）；作为有组织职能的集体被谈论 → `institution`（institution 侧已定稿；完整一问见 institution 段）；作为有管辖范围的政治主体被谈论 → `polity`（polity 侧待第 11 项对齐）。
+- 判定（place 侧）：作为一处位置/空间被谈论 → `place`；作为一栋有形的建造物被谈论 → `building`（building 侧已定稿；完整一问见 building 段）；作为有组织职能的集体被谈论 → `institution`（institution 侧已定稿；完整一问见 institution 段）；作为有管辖范围的政治主体被谈论 → `polity`（polity 侧已定稿；完整一问见 polity 段）。
 - 以上三向只写在 place 侧；不替 building / institution / polity 定字段，也不单方面把边界定死。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 place 段。
@@ -319,24 +319,18 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 ## 政治实体（Polity）
 
-> 字段为 Step 1 占位，Step 2 再定稿；只写来源支持的字段，不留空占位。
-
-```yaml
-sub_type: state | empire | kingdom | dynasty | city_state | other
-name_en: <标准英文名>
-name_original: <原语言名>
-language_original: <ISO 639-1>
-period_active: <存续时期>
-capital: <首都/统治中心>
-territory: <疆域范围（文字描述）>
-ruling_persons: []
-associated_places: []
-associated_events: []
-predecessor_polities: []
-successor_polities: []
-```
-
-> `place` 只收自然地理与空间位置；国家、政权、文明不写入 `places/`。疆域与地理位置用字段或 relation 表达，不另建一份 place KU。
+- 判定（place / polity 完整一问）：作为一处位置/空间被谈论 → `place`；作为有管辖范围的政治主体被谈论 → `polity`。
+- 判定（institution / polity 完整一问）：有组织职能的集体 → `institution`；有管辖范围的政治主体 → `polity`。
+- 与 place：领土/疆域是位置范围，不是政体本身；具体领土/地点只在关系区引用。
+- 与 institution：政府机关是有组织职能的集体，政体是有管辖范围的主体。
+- 与 family：王朝/王室是亲缘集体，政权不是；统治家族关系只在关系区。
+- 与 person：君主是单个自然人，政权不是。
+- 与 event：政权的建立/覆灭是一次性发生；政权本身不是 event。
+- 与 civilization：同属集体族；civilization 侧待第 12 项对齐；不替它定字段。
+- `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名；不以具体政体名或朝代名作为 sub_type。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 polity 段。
+- 统治者（person）、统治家族（family）、政府机关（institution）、首都/疆域（place）、前身/继承（polity）、建立/覆灭事件（event）、关联文明（civilization，待第 12 项对齐）只在关系区。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 

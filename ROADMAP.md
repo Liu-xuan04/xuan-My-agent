@@ -16,7 +16,7 @@
 - 目标：每类知识元具体写什么；frontmatter 必填/选填；正文模板。
 - 前提：Step 1 类型定稿后再动。
 - 已定：必填 7 项、来源增加句意摘要/原书摘录、正文采用 PNP 两段式；见 [docs/step-02-field-plan.md](docs/step-02-field-plan.md)。
-- 逐类进度：person、work、publication、archive、procedure、term、place、institution、event、family、building 已定稿，见 `docs/step-02-*.md`；下一步 polity。
+- 逐类进度：person、work、publication、archive、procedure、term、place、institution、event、family、building、polity 已定稿，见 `docs/step-02-*.md`；下一步 civilization。
 - 产出：字段契约、正文模板、校验规则；其余类型逐类定稿中。
 
 ## Step 3 — 工作流

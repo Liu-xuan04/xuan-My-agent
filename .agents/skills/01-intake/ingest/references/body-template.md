@@ -146,7 +146,7 @@
 - 与 event：家族本身 vs 家族成员参与的一次性发生；一次性发生不因涉及家族成员就落成 `family`。
 - 与 place：亲缘集体 vs 祖籍地/所在地；地点归 `place`，family 只在关系区引用。
 - 与 work / publication：族谱、家训等凝固文本归 `work` / `publication`，不落成 `family`。
-- 与 polity / civilization：均为集体族；**polity 侧待第 11 项对齐，civilization 侧待第 12 项对齐**；本节不替它们定字段。
+- 与 polity / civilization：均为集体族；polity 侧已定稿，civilization 侧待第 12 项对齐；本节不替 civilization 定字段。
 
 **正文条目组（R=必填，C=条件，O=可选）**
 
@@ -179,7 +179,7 @@
   - 评价：评价者、时间、所评方面、内容、出处。
   - 研究文献：题名/作者/年份/相关性/已读状态/证据。
 
-**关系区派生（不手填）**：成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）、相关 polity/civilization（待第 11/12 项对齐）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+**关系区派生（不手填）**：成员（person）、联姻（person/family）、上级/支系（family）、祖籍/所在地（place）、财产/收藏（work/institution/place）、赞助（person/institution/work）、相关事件（event）、统治/归属关系（polity，已定稿）、文明归属关系（civilization，待第 12 项对齐）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
 
 **值形式**：
 - 名称：`中文（英文）`；原语名另列。
@@ -193,7 +193,7 @@
 
 - 是 → `institution`。
 - 作为靠亲缘维系的集体被谈论 → `family`；family 侧已定稿，完整一问见 family 段。
-- 作为有管辖范围的政治主体被谈论 → `polity`。**polity 侧待第 11 项对齐**。
+- 作为有管辖范围的政治主体被谈论 → `polity`。polity 侧已定稿，完整一问见 polity 段。
 - 作为长时段的文明整体被谈论 → `civilization`。**civilization 侧待第 12 项对齐**。
 - 与 place 已定稿的边界：集体本身归 `institution`，它所在的位置/空间归 `place`；具体地点只在关系区引用。
 
@@ -242,7 +242,7 @@
 - 是 → `place`。
 - 作为一栋有形的建造物被谈论 → `building`。building 侧已定稿，完整一问见 building 段。
 - 作为有组织职能的集体被谈论 → `institution`。**institution 侧待第 7 项对齐**。
-- 作为有管辖范围的政治主体被谈论 → `polity`。**polity 侧待第 11 项对齐**。
+- 作为有管辖范围的政治主体被谈论 → `polity`。polity 侧已定稿，完整一问见 polity 段。
 
 以上三向只写在 place 侧；不替 building / institution / polity 定字段，也不单方面把边界定死。
 
@@ -339,9 +339,57 @@
 
 ### polity
 
-- 名称：`official_name`、`name_zh`、`name_en`、`name_original`、`aliases`。
-- 基本信息：`polity_type`、`active_period`、`capital`、`territory`。
-- 条目组：统治者与统治结构；前身/继承；与地点、机构、人物、事件的关系；评价与研究。
+**判定（place / polity 完整一问）**：该对象是作为一处位置/空间被谈论，还是作为有管辖范围的政治主体被谈论？
+
+- 作为一处位置/空间被谈论 → `place`。
+- 作为有管辖范围的政治主体被谈论 → `polity`。
+
+**判定（institution / polity 完整一问）**：该对象是有组织职能的集体，还是有管辖范围的政治主体？
+
+- 有组织职能的集体 → `institution`。
+- 有管辖范围的政治主体 → `polity`。
+
+**与已定稿类型的边界**：
+
+- 与 place：领土/疆域是位置范围，不是政体本身；具体领土/地点只在关系区引用。
+- 与 institution：政府机关是有组织职能的集体，政体是有管辖范围的主体。
+- 与 family：王朝/王室是亲缘集体，政权不是；统治家族关系只在关系区。
+- 与 person：君主是单个自然人，政权不是。
+- 与 event：政权的建立/覆灭是一次性发生；政权本身不是 event。
+- 与 civilization：同属集体族；**civilization 侧待第 12 项对齐**；本节不替它定字段。
+
+**正文条目组（R=必填，C=条件，O=可选）**
+
+- `### 名称`（R）
+  - `official_name`（C）：正式名称及语言。
+  - `name_zh`（R）：中文名；与 `title` 一致。
+  - `name_en`（R）：英文名；与 `title` 中的英文名指向同一对象。
+  - `name_original`（C）：原语名及语言。
+  - `aliases`（O）：有据别名，逐条附证据。
+  - `historical_names`（O）：历史名称，逐条写名称、适用时间、范围、语言、证据。
+- `### 基本信息`（R）
+  - `polity_type`（C）：政体性质；不与 `sub_type` 重复时使用。
+  - `active_period`（C）：存续时期；说明日期含义。
+  - `capital_note`（C）：来源中的首都/统治中心描述；可解析到 `place` 的引用只在关系区。
+  - `territory_note`（C）：来源中的疆域/领土描述；可解析到 `place` 的引用只在关系区。
+  - `jurisdiction_note`（C）：有据管辖范围/职能边界；具体 `institution` / `polity` 引用只在关系区。
+- `### 统治与组织`（C）
+  - 统治角色：只写一般角色定义（角色名称、职责、时期、证据）；具体 `person` / `family` 只在关系区。
+  - 统治结构：制度/组织形式的可核查描述；具体 `institution` 引用只在关系区。
+- `### 前身与继承`（C）
+  - 过渡时间；过渡类型（建立/合并/拆分/继承等）；内容；证据。
+  - 具体 `polity` 前身/继承引用、建立/覆灭 `event` 引用只在关系区。
+- `### 评价与研究`（O）
+  - 评价：评价者、时间、所评方面、内容、出处。
+  - 研究文献：题名/作者/年份/相关性/已读状态/证据。
+
+**关系区派生（不手填）**：统治者（person）、统治家族（family）、政府机关（institution）、首都（place）、疆域（place）、前身/继承（polity）、建立/覆灭事件（event）、关联文明（civilization，待第 12 项对齐）。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+
+**值形式**：
+- 名称：`中文（英文）`；原语名另列。
+- 日期：ISO `YYYY-MM-DD`，或 `约<年份>`、`<年份>?`、`<年代>`；只有年份不得补成 1 月 1 日。
+- 证据：`[S1，L338]`。
+- 未知：`未核` / `未载` / `不适用`；不写 `待补` / `None`。
 
 ### civilization
 

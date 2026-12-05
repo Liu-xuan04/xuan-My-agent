@@ -244,7 +244,7 @@ weak_associations: []
 | 8 | event | 已定稿 | [step-02-event.md](step-02-event.md) |
 | 9 | family | 已定稿 | [step-02-family.md](step-02-family.md) |
 | 10 | building | 已定稿 | [step-02-building.md](step-02-building.md) |
-| 11 | polity | 待开始 | — |
+| 11 | polity | 已定稿 | [step-02-polity.md](step-02-polity.md) |
 | 12 | civilization | 待开始 | — |
 
 ## 九、sub_type 权威

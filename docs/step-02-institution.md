@@ -14,7 +14,7 @@
 
 - **是** → `institution`。
 - 作为靠亲缘维系的集体被谈论 → `family`。family 侧已定稿；完整一问见 `step-02-family.md`。
-- 作为有管辖范围的政治主体被谈论 → `polity`。**polity 侧待第 11 项对齐。**
+- 作为有管辖范围的政治主体被谈论 → `polity`。polity 侧已定稿；完整一问见 `step-02-polity.md`。
 - 作为长时段的文明整体被谈论 → `civilization`。**civilization 侧待第 12 项对齐。**
 - 与 place 已定稿的边界：集体本身归 `institution`，它所在的位置/空间归 `place`；具体地点只在关系区引用。
 
@@ -146,5 +146,5 @@ R=必填，C=条件，O=可选。
 ## 八、未完成
 
 - `pytest` 已跑：245 passed, 5 skipped（缺原项目结构节点）。
-- family 侧已定稿；polity 侧待第 11 项；civilization 侧待第 12 项。
+- family 侧已定稿；polity 侧已定稿；civilization 侧待第 12 项。
 - 其余 5 类的 sub_type 与条目组口径仍待逐类定稿。
