@@ -84,3 +84,11 @@
 - 关联人物/机构、上级/隶属/下属/前身/继承机构、所在地/活动地点、收藏、出版物、相关事件/作品只在关系区。
 - `scripts/audit_repo.py` 新增 institution `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
 
+### event 字段定稿
+
+- procedure/event 完整一问闭合：可重复执行、有固定步骤与角色 → procedure；一次具体发生 → event。
+- 与 work/place/institution 边界：事件不因被记录成文本/实物、发生在某地、或由某机构主办/参与而改归其他类型。
+- `sub_type`：`assembly | ceremony | exhibition | performance | incident | experiment | discovery | other`。
+- 参与者（人物/机构/家族）、发生地点、相关作品/出版物/规程、相关事件、受影响对象只在关系区。
+- 移除 procedure 的 event 待对齐标记；`scripts/audit_repo.py` 新增 event `sub_type` 校验。
+

@@ -15,7 +15,7 @@
 - **是** → `procedure`。
 - **否**（一次具体发生）→ `event`。
 
-**event 侧待第 8 项对齐**：本节只定 procedure，不替 event 定字段，也不单方面把边界定死。
+**event 侧已定稿**：完整一问与边界见 `step-02-event.md`。
 
 ---
 
@@ -154,7 +154,7 @@ R=必填，C=条件，O=可选。
 
 | 文件 | 改动 |
 |---|---|
-| `body-template.md` | 重写 `### procedure`：procedure/event 判定问题（event 侧待第 8 项）、work/term 区分、名称/基本信息/参与角色/步骤/规则与例外/历史变化/实施案例/评价研究条目组、关系区派生、值形式；sub_type 指向字段契约 |
+| `body-template.md` | 重写 `### procedure`：procedure/event 判定问题（event 侧已定稿）、work/term 区分、名称/基本信息/参与角色/步骤/规则与例外/历史变化/实施案例/评价研究条目组、关系区派生、值形式；sub_type 指向字段契约 |
 | `knowledge-unit-field-contract.md` | 5.1 procedure sub_type 受控值；5.2 定义 |
 | `taxonomy.md` | procedure 段改为判定 + work/term 区分 + sub_type + body-template 指针；移除旧 YAML 字段块与 `developed_by`/`predecessor_procedures`/`successor_procedures` 等内容字段 |
 | `scripts/audit_repo.py` | 新增 `VALID_SUB_TYPES["procedure"]` |
@@ -167,5 +167,5 @@ R=必填，C=条件，O=可选。
 ## 九、未完成
 
 - `pytest` 未运行：当前环境没有可用 Python。
-- event 侧边界与字段待第 8 项对齐。
+- event 侧已定稿；完整判定与字段见 `step-02-event.md`。
 - 其余 9 类的 sub_type 与条目组口径仍待逐类定稿。

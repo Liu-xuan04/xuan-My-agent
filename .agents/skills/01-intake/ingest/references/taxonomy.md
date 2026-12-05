@@ -250,7 +250,7 @@ history: []
 
 ## Procedure（规程）
 
-- 判定（procedure vs event）：可重复执行、具有相对固定步骤与角色 → `procedure`；一次具体发生 → `event`。event 侧待第 8 项对齐。
+- 判定（procedure vs event）：可重复执行、具有相对固定步骤与角色 → `procedure`；一次具体发生 → `event`。event 侧已定稿；完整一问与边界见 event 段。
 - 与 work / term 区分：凝固成文本或实物的是 `work`；可重复的操作、步骤、角色是 `procedure`；可下定义的概念/名称是 `term`。
 - `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法。具体技法名称归 `term`，操作步骤归 `procedure`。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 procedure 段。
@@ -261,21 +261,14 @@ history: []
 
 ## Event（事件）
 
-```yaml
-sub_type: historical_occurrence | movement | exhibition | discovery | experiment | other
-name_en: <标准英文名>
-date_range: <时间范围或精确日期>
-location:
-  - <地点描述>
-key_participants:
-  - ../units/persons/<person-id>.md
-cause: >
-  <起因/背景（可多行）>
-process: >
-  <过程要点（可多行）>
-outcome: >
-  <结果/影响（可多行）>
-```
+- 判定（procedure / event 完整一问）：该对象是可重复执行、有固定步骤与角色的操作，还是一次具体发生？可重复 → `procedure`；一次具体发生 → `event`。
+- 与 work：凝固成文本/实物 vs 一次性发生；事件不因被记录成文本/实物而归 `work`。
+- 与 place：位置/空间 vs 在某地发生的事；一次性发生不因发生在某地就落成 `place`。
+- 与 institution：有组织职能的集体 vs 该集体参与的发生；一次性发生不因由某机构主办/参与就落成 `institution`。
+- `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不借用其他类型名。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 event 段。
+- 参与者（人物/机构/家族）、发生地点、相关作品/出版物/规程、相关事件、受影响对象只在关系区。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 

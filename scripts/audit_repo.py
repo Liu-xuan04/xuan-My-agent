@@ -117,6 +117,10 @@ VALID_SUB_TYPES = {
         "publishing_institution", "government_agency", "religious_institution",
         "business_enterprise", "association", "other",
     },
+    "event": {
+        "assembly", "ceremony", "exhibition", "performance",
+        "incident", "experiment", "discovery", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
