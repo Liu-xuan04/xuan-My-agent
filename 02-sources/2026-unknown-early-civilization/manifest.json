@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "doc_id": "2026-unknown-early-civilization",
+  "title": "第2章 早期文明",
+  "citation": "第2章 早期文明（来源未载作者、书名、出版信息；MinerU 转换稿，2026-12-05 接收）",
+  "source_type": "book_chapter",
+  "language": "zh",
+  "status": "registered",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-unknown-early-civilization/source.md",
+      "sha256": "sha256:3edb8c2442bcd622e15fa76db15b0a1903c7ce2095acea0206f833a93d102c02",
+      "bytes": 55634,
+      "role": "main_text"
+    }
+  ],
+  "processing_scope": {
+    "profile": "compact-v4",
+    "assets": [
+      "02-sources/2026-unknown-early-civilization/source.md"
+    ]
+  },
+  "input_fingerprint": "sha256:1989f00826bdfe5811a60c77552b1c4b9004a2306147319c5a0bd6988d9bab61",
+  "received_at": "2026-12-05",
+  "document_metadata": {
+    "author": null,
+    "book_title": null,
+    "publication_year": null,
+    "note": "Provided as MinerU markdown; publication metadata not present in the supplied file."
+  },
+  "original_filename": "MinerU_markdown_6第2章早期文明_2129110728077299712.md"
+}
