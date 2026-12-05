@@ -123,9 +123,9 @@ sources:
 | building | 待定 | Step 2 待定 |
 | polity | 待定 | Step 2 待定 |
 | civilization | 待定 | Step 2 待定 |
-| work | 待定 | Step 2 待定 |
-| publication | 待定 | Step 2 待定 |
-| archive | 待定 | Step 2 待定 |
+| work | painting / print / poster / calendar_poster / map / diagram / book_illustration / design_object / sculpture / photograph / other | 已定 |
+| publication | book / edited_volume / book_chapter / journal_article / report / textbook / manifesto / other | 已定 |
+| archive | manuscript / correspondence / archival_series / collection_record / other | 已定 |
 | term | 待定 | Step 2 待定 |
 | procedure | 待定 | Step 2 待定 |
 | event | 待定 | Step 2 待定 |

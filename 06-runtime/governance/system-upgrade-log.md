@@ -35,3 +35,19 @@
 - 新增值形式：`中文（英文）`、ISO/明确精度日期、`[S1，L338]`、`未核/未载/不适用`。
 - `scripts/audit_repo.py` 新增 person `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
 
+### work 字段定稿
+
+- `sub_type` 受控值：`painting | print | poster | calendar_poster | map | diagram | book_illustration | design_object | sculpture | photograph | other`。
+- 创作者、委托/赞助、收藏/保管机构、所有权与流传、当前/历史存放地点、创作地点、原定安置地、版本关系、相关事件只在关系区。
+- 尺寸按“数值 + 单位 + 测量对象”逐条记录；`year` 只作概要，不替代 `date`。
+- `scripts/audit_repo.py` 新增 work `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
+
+### publication / archive 字段定稿
+
+- 以“是否已正式出版发行”作为唯一判定问题分开两类：已刊 → publication；未刊/档案性 → archive。
+- publication `sub_type`：`book | edited_volume | book_chapter | journal_article | report | textbook | manifesto | other`。
+- archive `sub_type`：`manuscript | correspondence | archival_series | collection_record | other`。
+- 作者、编者、译者、出版者机构、通信对象、保管机构、相关实体等只在关系区。
+- 未刊档案即使被刊录（`published_in`）仍是 archive；读刊录不等于读到原件。
+- `scripts/audit_repo.py` 新增 publication、archive `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
+

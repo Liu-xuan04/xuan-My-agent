@@ -300,85 +300,30 @@ outcome: >
 
 ## 作品（Work）
 
-> 注意：works 的 `## 核心内容` **不使用 yaml code block**，而是用**粗体键值对列表**：
-
-```markdown
-## 核心内容
-
-- **name_en**: <英文名>
-- **creator**: [<创作者链接>]
-- **date**: <年代/时期>
-- **material_medium**: <材料/媒介>
-- **dimensions**: <尺寸（如适用）>
-- **current_location**: <现存位置>
-- **cultural_context**: <文化背景>
-- **academic_significance**:
-  - <学术意义要点1>
-  - <学术意义要点2>
-- **design_analysis**: <设计分析要点>
-```
+- `sub_type` 受控值：`painting | print | poster | calendar_poster | map | diagram | book_illustration | design_object | sculpture | photograph | other`；未列出的值非法。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 work 段。
+- 创作者、委托/赞助、收藏/保管机构、所有权与流传、当前/历史存放地点、创作地点、原定安置地、版本关系、相关事件只在关系区，不写入内容条目组。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 
 ## 著作（Publication）
 
-```yaml
-sub_type: monograph | journal_article | manifesto | report | textbook | edited_volume
-name_en: <标准英文书名/文章名>
-author:
-  - ../units/persons/<author-id>.md
-year: <出版年>
-publisher: <出版机构>
-language: <原始语言>
-doi: <DOI（如有）>
-isbn: <ISBN（书籍）>
-journal: <期刊名（论文）>
-volume_issue: <卷期>
-pages: <页码>
-core_arguments:
-  - <核心论点1>
-  - <核心论点2>
-methodology: <研究方法>
-key_concepts_introduced:
-  - <本著作首次提出/定义的概念>
-impact: >
-  <学界影响（可多行）>
-citation_count: <引用数（来自 Google Scholar）>
-related_ku:
-  - ../units/<type>/<name>.md
-apa_citation: >
-  <完整 APA 7th 格式引用字符串>
-chicago_citation: >
-  <完整 Chicago 17th 格式引用字符串>
-```
+- 判定：对象已正式出版发行（有出版者、出版地、出版年并进入公开书目流通）归 `publication`；未出版/档案性文献归 `archive`。
+- `sub_type` 受控值：`book | edited_volume | book_chapter | journal_article | report | textbook | manifesto | other`；未列出的值非法。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 publication 段。
+- 作者、编者、译者、出版者机构、相关作品/知识元只在关系区，不写入内容条目组。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 
 ## 文献与档案（Archive）
 
-> 字段为 Step 1 占位，Step 2 再定稿；只写来源支持的字段，不留空占位。
-
-```yaml
-sub_type: manuscript | correspondence | archival_series | collection_record | other
-name_en: <English title>
-title_original: <原题名>
-language: <语言>
-carrier: <载体>
-creator: []
-recipients: []
-date_created: <成文时间>
-place_created: <成文地点>
-version: <原件/抄本/版本>
-custodian: <保管机构>
-collection: <档案系列/馆藏>
-call_number: <索书号>
-volume_folio: <卷册/叶码/页码>
-transcription_status: <原件/抄本/刊录/转引>
-published_in: <刊录文献（如适用）>
-related_studies: []
-```
-
-> archive 只收未出版/档案性文献；已出版书刊、论文、报告归 publication。原件、抄本、版本、刊录和转引必须分清；读刊引不等于读手稿。
+- 判定：对象未出版/属档案性文献（手稿、通信、档案系列、馆藏记录）归 `archive`；即使内容后来被刊录，对象本身仍不是 `publication`。
+- `sub_type` 受控值：`manuscript | correspondence | archival_series | collection_record | other`；未列出的值非法。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 archive 段。
+- 责任者、通信对象、保管机构、相关实体、相关研究文献只在关系区，不写入内容条目组。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 

@@ -171,21 +171,157 @@
 
 ### work
 
-- 名称：`title_zh`、`title_en`、`title_original`、`aliases`、题名性质。
-- 基本信息：`work_type`、`medium`、`material`、`technique`、`subject`、`dimensions`、`format`。
-- 条目组：创作者；委托与赞助；创作过程；版本与存世；所有权与流传；保管与存放；视觉特征与图像资产；评价与研究。
+**sub_type 受控值**：`painting | print | poster | calendar_poster | map | diagram | book_illustration | design_object | sculpture | photograph | other`。未列出的值非法。
+
+- `painting`：绘画作品。
+- `print`：版画或印刷图像（不含广告海报/月份牌）。
+- `poster`：海报/广告招贴（不含月份牌）。
+- `calendar_poster`：月份牌广告画。
+- `map`：地图。
+- `diagram`：图表/图解/信息图。
+- `book_illustration`：书籍插图。
+- `design_object`：设计对象/实物（器物、家具、纺织品等）。
+- `sculpture`：雕塑。
+- `photograph`：摄影作品。
+- `other`：无法归入以上类别的有据作品。
+
+**正文条目组（R=必填，C=条件，O=可选）**
+
+- `### 题名`（R）
+  - `title_zh`（R）：中文题名；与 `title` 一致。
+  - `title_en`（R）：英文题名；与 `title` 中的英文名指向同一对象。
+  - `title_original`（C）：原题名及语言。
+  - `aliases`（O）：有据别题，逐条附证据。
+  - `title_nature`（C）：原题/后拟/描述性暂题。
+- `### 基本信息`（R）
+  - `work_type`（C）：作品类型；与 `sub_type` 不重复时使用。
+  - `medium`（C）：媒介。
+  - `material`（C）：材质。
+  - `technique`（C）：技法。
+  - `subject`（C）：主题/题材。
+  - `format`（C）：形制/版式/载体组织。
+  - `date`（C）：逐条；每条写日期或明确精度、事件性质（创作/完成/发表等）、证据。
+  - `year`（O）：年份概要；不得替代 `date` 的具体事件。
+  - `dimensions`（C）：逐条；每条写数值、单位、测量对象（画面/载体/带框等）、证据。
+  - `description`（C）：对象外观与内容的可核查描述。
+- `### 版本与存世`（C）
+  - 逐条：版本/版次/复制性质；完成状态；存世状态及观察日期；证据。
+  - 与其他 work KU 的版本关系只在关系区。
+- `### 视觉特征与图像资产`（C）
+  - `visual_features`（C）：画面构成、图例、符号、布局等可观察特征。
+  - `image_assets`（C）：真实图像文件/可引用链接、图注、版本、来源；没有资产不造路径。
+- `### 评价与研究`（O）
+  - 评价：评价者、时间、所评方面、内容、出处。
+  - 研究文献：题名/作者/年份/相关性/已读状态/证据。
+
+**关系区派生（不手填）**：创作者、委托/赞助、收藏/保管机构、所有权与流传、当前/历史存放地点、创作地点、原定安置地、版本关系、相关事件。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+
+**值形式**：
+- 题名：`中文（英文）`；原题名另列。
+- 日期：ISO `YYYY-MM-DD`，或 `约<年份>`、`<年份>?`、`<年代>`；只有年份不得补成 1 月 1 日。
+- 尺寸：`<数值> <单位>（<测量对象>）`；多个测量对象分条。
+- 证据：`[S1，L338]`。
+- 未知：`未核` / `未载` / `不适用`；不写 `待补` / `None`。
 
 ### publication
 
-- 名称：`title_zh`、`title_en`、`title_original`、`aliases`。
-- 基本信息：`publication_type`、`language`、`publisher`、`publication_place`、`publication_year`、`edition`、`volume_issue`、`pages`、`doi`、`isbn`、`worldcat`、`archive_url`。
-- 条目组：作者/编者/译者；内容结构；核心论点；方法；概念贡献；影响；引用；书目边界。
+**判定**：对象已正式出版发行（有出版者、出版地、出版年并进入公开书目流通）归 `publication`；未出版/档案性文献归 `archive`。判定依据是对象本身是否“已刊行”，不是它是否被引用、刊录或转引。
+
+**sub_type 受控值**：`book | edited_volume | book_chapter | journal_article | report | textbook | manifesto | other`。未列出的值非法。
+
+- `book`：专著/单行本。
+- `edited_volume`：编者卷/论文集。
+- `book_chapter`：书中章节。
+- `journal_article`：期刊论文。
+- `report`：报告/研究报告。
+- `textbook`：教材。
+- `manifesto`：宣言/小册子。
+- `other`：无法归入以上类别的有据出版物。
+
+**正文条目组（R=必填，C=条件，O=可选）**
+
+- `### 题名`（R）
+  - `title_zh`（R）：中文题名；与 `title` 一致。
+  - `title_en`（R）：英文题名；与 `title` 中的英文名指向同一对象。
+  - `title_original`（C）：原题名及语言。
+  - `aliases`（O）：有据别题，逐条附证据。
+- `### 出版信息`（R）
+  - `publication_type`（C）：出版类型；不与 `sub_type` 重复时使用。
+  - `language`（C）：出版物语言，不等于知识元撰写语言。
+  - `publisher`（C）：出版者名称（著录字符串）；出版者作为机构 KU 的关联只在关系区。
+  - `publication_place`（C）：出版地，绑定具体版本。
+  - `publication_year`（C）：出版年份或系列时段；逐条区分版次。
+  - `edition`（C）：版次/系列层与单卷层身份。
+  - `volume_issue`（C）：卷、期、年度著录。
+  - `pages`（C）：页码/图版数及单位；系列不强行给单一页数。
+  - `doi`、`isbn`、`worldcat`、`archive_url`（C）：只填确有标识；无标识不补造。
+- `### 内容与方法`（C）
+  - `contents`（C）：内容结构、章节或所含图版。
+  - `core_arguments`（C）：作者明确论点；图集不必虚构总论点。
+  - `methodology`（C）：研究/编制/图形表达方法；注明作者自述或读者分析。
+  - `key_concepts_introduced`（C）：来源可证明的概念贡献；相关术语不等于首次提出。
+- `### 影响与引用`（O）
+  - `impact`（O）：接收、传播与研究影响，保留具名证言及时间。
+  - `citation_count`（O）：指定平台、日期、口径下的引用数。
+- `### 评价与研究`（O）
+  - 评价：评价者、时间、所评方面、内容、出处。
+  - 研究文献：题名/作者/年份/相关性/已读状态/证据。
+
+**关系区派生（不手填）**：作者、编者、译者、出版者机构、相关作品/知识元（`related_ku`）、引用关系。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+
+**值形式**：
+- 题名：`中文（英文）`；原题名另列。
+- 日期：ISO `YYYY-MM-DD`，或 `约<年份>`、`<年份>?`、`<年代>`；只有年份不得补成 1 月 1 日。
+- 证据：`[S1，L338]`。
+- 未知：`未核` / `未载` / `不适用`；不写 `待补` / `None`。
 
 ### archive
 
-- 名称：`title_zh`、`title_en`、`title_original`、`aliases`、题名性质。
-- 基本信息：`document_type`、`language`、`carrier`、`summary`、`related_entities`。
-- 条目组：责任者（作者/编者/译者/抄写者）；通信对象；成文时间与地点；版本；出版（如适用）；保管；刊录与转引；相关研究。
+**判定**：对象未出版/属档案性文献（手稿、通信、档案系列、馆藏记录）归 `archive`；即使内容后来被刊录，对象本身仍不是 `publication`。读刊录/转引不等于读到原件。
+
+**sub_type 受控值**：`manuscript | correspondence | archival_series | collection_record | other`。未列出的值非法。
+
+- `manuscript`：手稿。
+- `correspondence`：通信/信函。
+- `archival_series`：档案系列/卷宗。
+- `collection_record`：馆藏/编目记录。
+- `other`：无法归入以上类别的有据档案性文献。
+
+**正文条目组（R=必填，C=条件，O=可选）**
+
+- `### 题名`（R）
+  - `title_zh`（R）：中文题名；未刊文献可用描述性题名；与 `title` 一致。
+  - `title_en`（R）：英文题名；书信/未刊文献可用双语描述性题名。
+  - `title_original`（C）：原题名及语言。
+  - `aliases`（O）：有据别题，逐条附证据。
+  - `title_nature`（C）：原题/自拟题。
+- `### 基本信息`（R）
+  - `document_type`（C）：文献类型；不与 `sub_type` 重复时使用。
+  - `language`（C）：语言。
+  - `carrier`（C）：载体。
+  - `summary`（C）：内容摘要与涉及对象；对象实体引用只在关系区。
+- `### 成文`（C）
+  - `date_created`（C）：成文时间；逐条区分成文/签署/寄发。
+  - `place_created`（C）：成文/寄发地点。
+- `### 版本与保管`（C）
+  - `version`（C）：原件/抄本/版本/版次；与其他版本关系只在关系区。
+  - `custodian`（C）：保管机构名称（著录字符串）；机构 KU 关联只在关系区。
+  - `collection`（C）：档案系列/馆藏。
+  - `call_number`（C）：索书号/档号。
+  - `volume_folio`（C）：卷册/叶码/页码。
+- `### 刊录与转引`（C）
+  - `transcription_status`（C）：原件/抄本/刊录/转引。
+  - `published_in`（C）：刊录文献引用；刊录不等于读到原件。
+- `### 评价与研究`（O）
+  - 研究文献：题名/作者/年份/相关性/已读状态/证据。
+
+**关系区派生（不手填）**：责任者（作者/编者/译者/抄写者）、通信对象（发信人/收信人/抄送人）、保管机构、相关实体、相关研究文献。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+
+**值形式**：
+- 题名：`中文（英文）`；原题名另列。
+- 日期：ISO `YYYY-MM-DD`，或 `约<年份>`、`<年份>?`、`<年代>`；只有年份不得补成 1 月 1 日。
+- 证据：`[S1，L338]`。
+- 未知：`未核` / `未载` / `不适用`；不写 `待补` / `None`。
 
 ### term
 

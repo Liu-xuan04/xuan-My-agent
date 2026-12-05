@@ -234,9 +234,9 @@ weak_associations: []
 | 类型 | 状态 | 文档 |
 |---|---|---|
 | person | 已定稿 | [step-02-person.md](step-02-person.md) |
-| work | 待开始 | — |
-| publication | 待开始 | — |
-| archive | 待开始 | — |
+| work | 已定稿 | [step-02-work.md](step-02-work.md) |
+| publication | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
+| archive | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
 | procedure | 待开始 | — |
 | term | 待开始 | — |
 | place | 待开始 | — |

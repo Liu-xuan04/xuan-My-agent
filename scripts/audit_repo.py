@@ -91,6 +91,17 @@ VALID_CONFIDENCE = ["low", "medium", "high"]
 
 VALID_SUB_TYPES = {
     "person": {"designer", "scholar", "artist", "engineer", "architect", "philosopher", "explorer", "other"},
+    "work": {
+        "painting", "print", "poster", "calendar_poster", "map", "diagram",
+        "book_illustration", "design_object", "sculpture", "photograph", "other",
+    },
+    "publication": {
+        "book", "edited_volume", "book_chapter", "journal_article",
+        "report", "textbook", "manifesto", "other",
+    },
+    "archive": {
+        "manuscript", "correspondence", "archival_series", "collection_record", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
