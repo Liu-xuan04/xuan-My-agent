@@ -239,7 +239,7 @@ weak_associations: []
 | 3b | archive | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
 | 4 | procedure | 已定稿 | [step-02-procedure.md](step-02-procedure.md) |
 | 5 | term | 已定稿 | [step-02-term.md](step-02-term.md) |
-| 6 | place | 待开始 | — |
+| 6 | place | 已定稿 | [step-02-place.md](step-02-place.md) |
 | 7 | institution | 待开始 | — |
 | 8 | event | 待开始 | — |
 | 9 | family | 待开始 | — |

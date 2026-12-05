@@ -68,3 +68,11 @@
 - 多词主张/思想整体登记为“待定对象（非类型候选）”，暂不建卡，留到 Step 4。
 - `scripts/audit_repo.py` 新增 term `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
 
+### place 字段定稿
+
+- place 侧判定：作为一处位置/空间被谈论 → place；building/institution/polity 三向分别待第 10/7/11 项对齐。
+- `sub_type`：`geographical_region | city | archaeological_site | natural_feature | other`。
+- 关联人物/机构/政体/事件/作品；上下级、相邻、路线等地-地关系只在关系区。
+- 坐标只写可靠值与参考系/精度；无可靠坐标写 `未核`，不补造。
+- `scripts/audit_repo.py` 新增 place `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
+

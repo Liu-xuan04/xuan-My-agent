@@ -315,18 +315,12 @@ outcome: >
 
 ## 地点（Place）
 
-```yaml
-sub_type: archaeological_site | city | geographical_region | other
-name_en: <标准英文名>
-location_coords: <地理位置（国家/地区）>
-period_active: <活跃/存续时期>
-associated_persons: []
-associated_cases: []
-academic_significance: >
-  <学术意义（可多行）>
-```
-
-> 注意：places 的 yaml block **内仍保留 sources 字段**（因为 places 通常没有独立的引用文献）。
+- 判定（place 侧）：作为一处位置/空间被谈论 → `place`；作为一栋有形的建造物被谈论 → `building`（building 侧待第 10 项对齐）；作为有组织职能的集体被谈论 → `institution`（institution 侧待第 7 项对齐）；作为有管辖范围的政治主体被谈论 → `polity`（polity 侧待第 11 项对齐）。
+- 以上三向只写在 place 侧；不替 building / institution / polity 定字段，也不单方面把边界定死。
+- `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 place 段。
+- 关联人物/机构/政体/事件/作品；上下级、相邻、路线等地-地关系只在关系区。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 

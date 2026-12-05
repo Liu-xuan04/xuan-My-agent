@@ -119,7 +119,7 @@ sources:
 | person | designer / scholar / artist / engineer / architect / philosopher / explorer / other | 已定 |
 | family | 待定 | Step 2 待定 |
 | institution | 待定 | Step 2 待定 |
-| place | 待定 | Step 2 待定 |
+| place | geographical_region / city / archaeological_site / natural_feature / other | 已定 |
 | building | 待定 | Step 2 待定 |
 | polity | 待定 | Step 2 待定 |
 | civilization | 待定 | Step 2 待定 |
@@ -138,6 +138,7 @@ sources:
 - **work**：`painting` 绘画；`print` 版画/印刷图像；`poster` 海报/广告招贴；`calendar_poster` 月份牌广告画；`map` 地图；`diagram` 图表/图解/信息图；`book_illustration` 书籍插图；`design_object` 设计对象/实物；`sculpture` 雕塑；`photograph` 摄影作品；`other` 无法归入以上类别的有据作品。
 - **publication**：`book` 专著/单行本；`edited_volume` 编者卷/论文集；`book_chapter` 书中章节；`journal_article` 期刊论文；`report` 报告；`textbook` 教材；`manifesto` 宣言/小册子；`other` 无法归入以上类别的有据出版物。
 - **archive**：`manuscript` 手稿；`correspondence` 通信/信函；`archival_series` 档案系列/卷宗；`collection_record` 馆藏/编目记录；`other` 无法归入以上类别的有据档案性文献。
+- **place**：`geographical_region` 地理区域/地区；`city` 城市/城镇；`archaeological_site` 考古遗址/遗址区；`natural_feature` 自然地貌（山脉、河流、湖泊等）；`other` 无法归入以上类别的有据位置/空间。
 - **procedure**：`manufacturing` 制造/生产工艺；`design_method` 设计方法；`workflow` 工作流程/程序；`analytical_method` 分析/研究方法；`other` 无法归入以上类别的有据操作知识。具体技法名称归 `term`，操作步骤归 `procedure`；不得把具体技法名写成 procedure 的 sub_type。
 - **term**：`technique_name` 技法/工艺名称（名称本身，不是操作步骤）；`design_principle` 设计原则；`theoretical_framework` 理论框架；`methodology` 方法论/方法体系名称；`classification` 分类/类型名称；`other` 无法归入以上类别的有据术语。一般概念、多词主张、思想整体不归 `term`，按待定对象处理。
 

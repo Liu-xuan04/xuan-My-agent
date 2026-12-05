@@ -109,6 +109,9 @@ VALID_SUB_TYPES = {
         "technique_name", "design_principle", "theoretical_framework",
         "methodology", "classification", "other",
     },
+    "place": {
+        "geographical_region", "city", "archaeological_site", "natural_feature", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
