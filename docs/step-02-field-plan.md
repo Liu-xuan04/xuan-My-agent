@@ -240,7 +240,7 @@ weak_associations: []
 | 4 | procedure | 已定稿 | [step-02-procedure.md](step-02-procedure.md) |
 | 5 | term | 已定稿 | [step-02-term.md](step-02-term.md) |
 | 6 | place | 已定稿 | [step-02-place.md](step-02-place.md) |
-| 7 | institution | 待开始 | — |
+| 7 | institution | 已定稿 | [step-02-institution.md](step-02-institution.md) |
 | 8 | event | 待开始 | — |
 | 9 | family | 待开始 | — |
 | 10 | building | 待开始 | — |

@@ -225,18 +225,13 @@ history: []
 
 ## Institution（机构）
 
-```yaml
-sub_type: museum | library | archive | school | university | publisher | newspaper | research_institute | government_agency | other
-name_en: <标准英文名>
-name_original: <原语言名>
-language_original: <ISO 639-1>
-name_zh: <中文名>
-location: <国家/城市>
-period_active: <存续时期>
-associated_persons: []
-associated_works: []
-associated_publications: []
-```
+- 判定（institution 侧）：作为有组织职能的集体被谈论 → `institution`；作为靠亲缘维系的集体 → `family`（family 侧待第 9 项）；作为有管辖范围的政治主体 → `polity`（polity 侧待第 11 项）；作为长时段的文明整体 → `civilization`（civilization 侧待第 12 项）。
+- 与 place 已定稿的边界：集体本身归 `institution`，位置/空间归 `place`；具体地点只在关系区引用。
+- 以上三向只写在 institution 侧；不替 family / polity / civilization 定字段，也不单方面把边界定死。
+- `sub_type` 受控值见字段契约 §5.1–5.3；未列出的值非法；不得借用其他类型名。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 institution 段。
+- 关联人物/机构、上级/隶属/下属/前身/继承机构、所在地/活动地点、收藏、出版物、相关事件/作品只在关系区。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 

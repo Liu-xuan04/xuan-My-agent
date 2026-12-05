@@ -76,3 +76,11 @@
 - 坐标只写可靠值与参考系/精度；无可靠坐标写 `未核`，不补造。
 - `scripts/audit_repo.py` 新增 place `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
 
+### institution 字段定稿
+
+- institution 侧判定：有组织职能的集体 → institution；family/polity/civilization 三向分别待第 9/11/12 项对齐。
+- 与 place 已定稿的边界：集体本身归 institution，位置/空间归 place。
+- `sub_type`：`cultural_institution | educational_institution | research_institution | publishing_institution | government_agency | religious_institution | business_enterprise | association | other`；不借用其他类型名。
+- 关联人物/机构、上级/隶属/下属/前身/继承机构、所在地/活动地点、收藏、出版物、相关事件/作品只在关系区。
+- `scripts/audit_repo.py` 新增 institution `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
+

@@ -112,6 +112,11 @@ VALID_SUB_TYPES = {
     "place": {
         "geographical_region", "city", "archaeological_site", "natural_feature", "other",
     },
+    "institution": {
+        "cultural_institution", "educational_institution", "research_institution",
+        "publishing_institution", "government_agency", "religious_institution",
+        "business_enterprise", "association", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)
