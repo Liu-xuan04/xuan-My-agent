@@ -98,9 +98,9 @@
 
 以下是各类建议的条目组与字段名。它们规定需要审视的范围，不要求每张卡全部填满；没有来源支持的字段不写，也不要用空占位制造完整。
 
-### person
+> `sub_type` 受控值与定义以 `knowledge-unit-field-contract.md` §5.1–5.2 为准；本文件只描述正文条目组，不重复受控值。
 
-**sub_type 受控值**：`designer | scholar | artist | engineer | architect | philosopher | explorer | other`。未列出的值非法；`other` 只用于无法归入前七类的有据身份。
+### person
 
 **正文条目组（R=必填，C=条件，O=可选）**
 
@@ -171,20 +171,6 @@
 
 ### work
 
-**sub_type 受控值**：`painting | print | poster | calendar_poster | map | diagram | book_illustration | design_object | sculpture | photograph | other`。未列出的值非法。
-
-- `painting`：绘画作品。
-- `print`：版画或印刷图像（不含广告海报/月份牌）。
-- `poster`：海报/广告招贴（不含月份牌）。
-- `calendar_poster`：月份牌广告画。
-- `map`：地图。
-- `diagram`：图表/图解/信息图。
-- `book_illustration`：书籍插图。
-- `design_object`：设计对象/实物（器物、家具、纺织品等）。
-- `sculpture`：雕塑。
-- `photograph`：摄影作品。
-- `other`：无法归入以上类别的有据作品。
-
 **正文条目组（R=必填，C=条件，O=可选）**
 
 - `### 题名`（R）
@@ -227,17 +213,6 @@
 
 **判定**：对象已正式出版发行（有出版者、出版地、出版年并进入公开书目流通）归 `publication`；未出版/档案性文献归 `archive`。判定依据是对象本身是否“已刊行”，不是它是否被引用、刊录或转引。
 
-**sub_type 受控值**：`book | edited_volume | book_chapter | journal_article | report | textbook | manifesto | other`。未列出的值非法。
-
-- `book`：专著/单行本。
-- `edited_volume`：编者卷/论文集。
-- `book_chapter`：书中章节。
-- `journal_article`：期刊论文。
-- `report`：报告/研究报告。
-- `textbook`：教材。
-- `manifesto`：宣言/小册子。
-- `other`：无法归入以上类别的有据出版物。
-
 **正文条目组（R=必填，C=条件，O=可选）**
 
 - `### 题名`（R）
@@ -278,14 +253,6 @@
 ### archive
 
 **判定**：对象未出版/属档案性文献（手稿、通信、档案系列、馆藏记录）归 `archive`；即使内容后来被刊录，对象本身仍不是 `publication`。读刊录/转引不等于读到原件。
-
-**sub_type 受控值**：`manuscript | correspondence | archival_series | collection_record | other`。未列出的值非法。
-
-- `manuscript`：手稿。
-- `correspondence`：通信/信函。
-- `archival_series`：档案系列/卷宗。
-- `collection_record`：馆藏/编目记录。
-- `other`：无法归入以上类别的有据档案性文献。
 
 **正文条目组（R=必填，C=条件，O=可选）**
 
@@ -331,9 +298,59 @@
 
 ### procedure
 
-- 名称：`name_zh`、`name_en`、`name_original`、`aliases`。
-- 基本信息：`purpose`、`conditions`、`scope`、`inputs`、`outputs`、`constraints`。
-- 条目组：参与角色；步骤；规则与例外；历史变化；实施案例；示例作品；评价与研究。
+**判定（procedure vs event）**：该对象是否可重复执行、具有相对固定的步骤与角色？
+
+- 是 → `procedure`。
+- 否（一次具体发生）→ `event`。**event 侧待第 8 项对齐**；本节只定 procedure，不替 event 定字段。
+
+**与 work / term 的区分**：
+
+- 凝固成文本或实物的是 `work`。
+- 可重复的操作、步骤、角色是 `procedure`。
+- 可下定义的概念/名称是 `term`。
+
+同一技术可以同时有 `term`（定义）与 `procedure`（操作），用关系连接，不复制同一内容。
+
+**正文条目组（R=必填，C=条件，O=可选）**
+
+- `### 名称`（R）
+  - `name_zh`（R）：中文名；与 `title` 一致。
+  - `name_en`（R）：英文名；与 `title` 中的英文名指向同一对象。
+  - `name_original`（C）：原语称谓及语言。
+  - `aliases`（O）：有据别名，逐条附证据。
+- `### 基本信息`（R）
+  - `purpose`（C）：目的。
+  - `conditions`（C）：适用条件。
+  - `scope`（C）：适用范围/不适用范围。
+  - `inputs`（C）：所需材料、信息或前提。
+  - `materials_used`（C）：材料与工具。
+  - `outputs`（C）：预期产出。
+  - `operating_mechanism`（C）：输入经操作产生结果的机制。
+  - `constraints`（C）：限制、参数范围与失败条件。
+- `### 参与角色`（C）
+  - 只写一般角色定义：角色名称、职责、参与环节、证据。
+  - 具体人物/机构只在关系区，不在本组手填。
+- `### 步骤`（C）
+  - 逐条：顺序；触发条件；行动；执行角色（一般角色名）；输入；输出/后续环节；证据。
+  - `step_attribution`（C）：区分历史作者规定的程序与基于来源整理的方法分解。
+- `### 规则与例外`（C）
+  - 规则/条件；适用情境；允许的变体/例外；`quality_checks`（方法本身的检查）；证据。
+- `### 历史变化`（C）
+  - 时间；改变的环节/规则；地域或制度语境；证据。
+- `### 实施案例`（C）
+  - 时间；地点；实施过程；实际结果；证据。
+  - 实际参与者、机构、作品只在关系区。
+- `### 评价与研究`（O）
+  - 评价：评价者、时间、所评方面、内容、出处。
+  - 研究文献：题名/作者/年份/相关性/已读状态/证据。
+
+**关系区派生（不手填）**：提出者/发展者、实践者、相关人物/机构、示例作品、前身/后续 procedure、实施案例中的具体参与者/机构/作品。只在 `## 关系与证据` 的关系记录中出现，不在内容条目组重复。
+
+**值形式**：
+- 名称：`中文（英文）`；原语称谓另列。
+- 日期：ISO `YYYY-MM-DD`，或 `约<年份>`、`<年份>?`、`<年代>`；只有年份不得补成 1 月 1 日。
+- 证据：`[S1，L338]`。
+- 未知：`未核` / `未载` / `不适用`；不写 `待补` / `None`。
 
 ### event
 

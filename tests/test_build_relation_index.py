@@ -7,6 +7,9 @@ import unittest
 from pathlib import Path
 
 
+ROOT = Path(__file__).resolve().parents[1]
+
+
 def load_module():
     original_argv = sys.argv[:]
     try:
@@ -125,18 +128,27 @@ class BuildRelationIndexTests(unittest.TestCase):
         self.assertEqual(self.module._materialized_structure_target("B.2"), "")
 
     def test_theme_code_resolves_through_materialized_theme_frontmatter(self):
+        if not (ROOT / "04-knowledge/structure/themes/b2-geometric-quantitative-encoding.md").is_file():
+            self.skipTest("requires source-project theme B.2; My-Agent has no materialized structure nodes yet")
         self.assertEqual(
             self.module._materialized_theme_target("B.2"),
             "themes/b2-geometric-quantitative-encoding.md",
         )
 
     def test_existing_structure_path_is_accepted(self):
+        if not (ROOT / "04-knowledge/structure/topics/visualization-as-reform-tool.md").is_file():
+            self.skipTest("requires source-project topic; My-Agent has no materialized structure nodes yet")
         self.assertEqual(
             self.module._materialized_structure_target("topics/visualization-as-reform-tool.md"),
             "topics/visualization-as-reform-tool.md",
         )
 
     def test_hierarchy_relations_use_structure_root_targets(self):
+        if not any(
+            path.name != "README.md"
+            for path in (ROOT / "04-knowledge/structure/themes").glob("*.md")
+        ):
+            self.skipTest("requires materialized themes/topics; My-Agent has no structure nodes yet")
         hierarchy_relations = [
             relation
             for relation in self.module.relations

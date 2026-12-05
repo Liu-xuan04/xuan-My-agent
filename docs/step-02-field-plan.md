@@ -231,18 +231,24 @@ weak_associations: []
 
 调试顺序：person → work → publication/archive → procedure → term → place → institution → event → family → building → polity → civilization。
 
-| 类型 | 状态 | 文档 |
-|---|---|---|
-| person | 已定稿 | [step-02-person.md](step-02-person.md) |
-| work | 已定稿 | [step-02-work.md](step-02-work.md) |
-| publication | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
-| archive | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
-| procedure | 待开始 | — |
-| term | 待开始 | — |
-| place | 待开始 | — |
-| institution | 待开始 | — |
-| event | 待开始 | — |
-| family | 待开始 | — |
-| building | 待开始 | — |
-| polity | 待开始 | — |
-| civilization | 待开始 | — |
+| # | 类型 | 状态 | 文档 |
+|---|---|---|---|
+| 1 | person | 已定稿 | [step-02-person.md](step-02-person.md) |
+| 2 | work | 已定稿 | [step-02-work.md](step-02-work.md) |
+| 3a | publication | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
+| 3b | archive | 已定稿 | [step-02-publication-archive.md](step-02-publication-archive.md) |
+| 4 | procedure | 已定稿 | [step-02-procedure.md](step-02-procedure.md) |
+| 5 | term | 待开始 | — |
+| 6 | place | 待开始 | — |
+| 7 | institution | 待开始 | — |
+| 8 | event | 待开始 | — |
+| 9 | family | 待开始 | — |
+| 10 | building | 待开始 | — |
+| 11 | polity | 待开始 | — |
+| 12 | civilization | 待开始 | — |
+
+## 九、sub_type 权威
+
+- `sub_type` 受控值与定义只在 `knowledge-unit-field-contract.md` §5.1–5.2 定义。
+- `body-template.md` 与 `taxonomy.md` 只描述正文条目组/类型边界，不重复 sub_type 清单。
+- 具体技法名称归 `term`；`procedure` 的 sub_type 只分类操作种类，不编码具体技法名。

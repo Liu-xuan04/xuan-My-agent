@@ -102,6 +102,9 @@ VALID_SUB_TYPES = {
     "archive": {
         "manuscript", "correspondence", "archival_series", "collection_record", "other",
     },
+    "procedure": {
+        "manufacturing", "design_method", "workflow", "analytical_method", "other",
+    },
 }
 
 FRONTMATTER_RE = re.compile(r"\A(?:\ufeff)?---\r?\n(.*?)\r?\n---\r?\n", re.DOTALL)

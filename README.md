@@ -2,6 +2,8 @@
 
 我的知识蒸馏系统。以 `../Copys/knowledge-distillation-workflow`（v5.3.0）为参考，重新分析、逐层裁剪后保留在这里。
 
+当前版本：v5.3.0
+
 ## 原则
 
 - 不原样照搬：每个机制都要回答“为什么需要 / 为什么不要”。
@@ -14,7 +16,7 @@
 - 阶段：Step 2 进行中（共用字段已定；13 类类型骨架已收尾）
 - 已复制：COPYS 的 Agent 层、18 个 Skill、脚本、测试、适配层
 - 领域：通用个人知识库；客户端：Claude Code + Codex
-- 字段计划：`docs/step-02-field-plan.md`；person、work、publication、archive 已定稿，下一步 procedure
+- 字段计划：`docs/step-02-field-plan.md`；person、work、publication、archive、procedure 已定稿，下一步 term
 
 ## 目录约定
 

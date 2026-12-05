@@ -127,8 +127,18 @@ sources:
 | publication | book / edited_volume / book_chapter / journal_article / report / textbook / manifesto / other | 已定 |
 | archive | manuscript / correspondence / archival_series / collection_record / other | 已定 |
 | term | 待定 | Step 2 待定 |
-| procedure | 待定 | Step 2 待定 |
+| procedure | manufacturing / design_method / workflow / analytical_method / other | 已定 |
 | event | 待定 | Step 2 待定 |
+
+### 5.2 sub_type 定义
+
+未列出的值非法；未定稿类型不得自由填写 `sub_type`。
+
+- **person**：`designer` 设计师；`scholar` 学者；`artist` 艺术家；`engineer` 工程师；`architect` 建筑师；`philosopher` 哲学家；`explorer` 探险家；`other` 无法归入前七类的有据身份。
+- **work**：`painting` 绘画；`print` 版画/印刷图像；`poster` 海报/广告招贴；`calendar_poster` 月份牌广告画；`map` 地图；`diagram` 图表/图解/信息图；`book_illustration` 书籍插图；`design_object` 设计对象/实物；`sculpture` 雕塑；`photograph` 摄影作品；`other` 无法归入以上类别的有据作品。
+- **publication**：`book` 专著/单行本；`edited_volume` 编者卷/论文集；`book_chapter` 书中章节；`journal_article` 期刊论文；`report` 报告；`textbook` 教材；`manifesto` 宣言/小册子；`other` 无法归入以上类别的有据出版物。
+- **archive**：`manuscript` 手稿；`correspondence` 通信/信函；`archival_series` 档案系列/卷宗；`collection_record` 馆藏/编目记录；`other` 无法归入以上类别的有据档案性文献。
+- **procedure**：`manufacturing` 制造/生产工艺；`design_method` 设计方法；`workflow` 工作流程/程序；`analytical_method` 分析/研究方法；`other` 无法归入以上类别的有据操作知识。具体技法名称归 `term`，操作步骤归 `procedure`；不得把具体技法名写成 procedure 的 sub_type。
 
 ## 六、值形式与证据格式
 

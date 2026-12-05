@@ -51,3 +51,11 @@
 - 未刊档案即使被刊录（`published_in`）仍是 archive；读刊录不等于读到原件。
 - `scripts/audit_repo.py` 新增 publication、archive `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
 
+### procedure 字段定稿
+
+- 判定问题：可重复执行、具有相对固定步骤与角色 → procedure；一次具体发生 → event。event 侧待第 8 项对齐。
+- 与 work / term 区分：凝固成文本/实物的是 work；可重复操作是 procedure；可下定义的是 term。
+- `sub_type`：`manufacturing | design_method | workflow | analytical_method | painting_technique | other`。
+- 参与角色只写一般角色定义；提出者/发展者、实践者、示例作品、前身/后续 procedure、实施案例中的具体人物/机构/作品只在关系区。
+- `scripts/audit_repo.py` 新增 procedure `sub_type` 校验；`body-template.md`、`taxonomy.md`、字段契约同步。
+

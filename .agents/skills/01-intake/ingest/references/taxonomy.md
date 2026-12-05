@@ -191,7 +191,7 @@ Cluster 是发现候选，不是 structure node，也不写入 `04-knowledge/str
 
 ## Person（人物）
 
-- `sub_type` 受控值：`designer | scholar | artist | engineer | architect | philosopher | explorer | other`；未列出的值非法。
+- `sub_type` 受控值见字段契约 §5.1–5.2；未列出的值非法。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 person 段。
 - 亲缘、家族归属、教育与师承、任职机构、代表作品、著作、影响/受影响只在关系区，不写入内容条目组。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
@@ -261,20 +261,12 @@ related_terms: [<相关术语>]
 
 ## Procedure（规程）
 
-```yaml
-sub_type: manufacturing | design_method | process | workflow | analytical_method | other
-name_en: <英文名（优先使用 gerund 形式）>
-period_developed: <发展时期>
-developed_by: [<发明者>]
-materials_used: [<所需材料/工具>]
-process_steps:
-  - step: 1
-    description: <步骤描述>
-    tools: [<所需工具>]
-significance: <技术意义>
-predecessor_procedures: [<前身工艺>]
-successor_procedures: [<后续/替代工艺>]
-```
+- 判定（procedure vs event）：可重复执行、具有相对固定步骤与角色 → `procedure`；一次具体发生 → `event`。event 侧待第 8 项对齐。
+- 与 work / term 区分：凝固成文本或实物的是 `work`；可重复的操作、步骤、角色是 `procedure`；可下定义的概念/名称是 `term`。
+- `sub_type` 受控值见字段契约 §5.1–5.2；未列出的值非法。具体技法名称归 `term`，操作步骤归 `procedure`。
+- 正文条目组与必填/条件/可选口径见 `body-template.md` 的 procedure 段。
+- 提出者/发展者、实践者、相关人物/机构、示例作品、前身/后续 procedure、实施案例中的具体参与者/机构/作品只在关系区。
+- 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
 
 ---
 
@@ -300,7 +292,7 @@ outcome: >
 
 ## 作品（Work）
 
-- `sub_type` 受控值：`painting | print | poster | calendar_poster | map | diagram | book_illustration | design_object | sculpture | photograph | other`；未列出的值非法。
+- `sub_type` 受控值见字段契约 §5.1–5.2；未列出的值非法。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 work 段。
 - 创作者、委托/赞助、收藏/保管机构、所有权与流传、当前/历史存放地点、创作地点、原定安置地、版本关系、相关事件只在关系区，不写入内容条目组。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
@@ -310,7 +302,7 @@ outcome: >
 ## 著作（Publication）
 
 - 判定：对象已正式出版发行（有出版者、出版地、出版年并进入公开书目流通）归 `publication`；未出版/档案性文献归 `archive`。
-- `sub_type` 受控值：`book | edited_volume | book_chapter | journal_article | report | textbook | manifesto | other`；未列出的值非法。
+- `sub_type` 受控值见字段契约 §5.1–5.2；未列出的值非法。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 publication 段。
 - 作者、编者、译者、出版者机构、相关作品/知识元只在关系区，不写入内容条目组。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
@@ -320,7 +312,7 @@ outcome: >
 ## 文献与档案（Archive）
 
 - 判定：对象未出版/属档案性文献（手稿、通信、档案系列、馆藏记录）归 `archive`；即使内容后来被刊录，对象本身仍不是 `publication`。
-- `sub_type` 受控值：`manuscript | correspondence | archival_series | collection_record | other`；未列出的值非法。
+- `sub_type` 受控值见字段契约 §5.1–5.2；未列出的值非法。
 - 正文条目组与必填/条件/可选口径见 `body-template.md` 的 archive 段。
 - 责任者、通信对象、保管机构、相关实体、相关研究文献只在关系区，不写入内容条目组。
 - 类型专有信息不进 frontmatter；frontmatter 只使用公共字段与 `sub_type`。
