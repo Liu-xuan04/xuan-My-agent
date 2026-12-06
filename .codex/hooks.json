@@ -9,6 +9,7 @@
             "type": "command",
             "command": "/usr/bin/python3 \"$(git rev-parse --show-toplevel)/scripts/agent_guard.py\"",
             "timeout": 10,
+            "commandWindows": ".\\.venv\\Scripts\\python.exe scripts\\agent_guard.py",
             "statusMessage": "Checking repository safety policy"
           }
         ]

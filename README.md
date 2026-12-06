@@ -1,6 +1,6 @@
-# My-Agent
+# LX-agent
 
-我的知识蒸馏系统。以 `../Copys/knowledge-distillation-workflow`（v5.3.0）为参考，重新分析、逐层裁剪后保留在这里。
+我的知识蒸馏系统。以 `D:/知识蒸馏/Copys/knowledge-distillation-workflow`（v5.3.0）为参考，重新分析、逐层裁剪后保留在这里。
 
 当前版本：v5.3.0
 
@@ -13,19 +13,27 @@
 
 ## 当前状态
 
-- 阶段：Step 2 已完成（12 类字段全部定稿；未开始 Step 3/4）
-- 已复制：COPYS 的 Agent 层、18 个 Skill、脚本、测试、适配层
-- 领域：通用个人知识库；客户端：Claude Code + Codex
-- 字段计划：`docs/step-02-field-plan.md`；person、work、publication、archive、procedure、term、place、institution、event、family、building、polity 已定稿，下一步 civilization
+- **四步建设已全部完成并结案**：①知识元类型 → ②具体内容与字段 → ③工作流 → ④边界审查与发现；四步串行，每步均有收尾报告。
+- 12 类知识元字段规则已定稿。规则唯一真源为 `.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md`；独立判定顺序表见 `docs/step-02-judgment-order.md`，待对齐口归零清单见 `docs/step-02-interface-closeout.md`。
+- 第三步用两篇真实文献（`02-sources/2026-unknown-prehistory`、`02-sources/2026-unknown-early-civilization`）跑通五环节并完成类型化写回；逐环节记录、规则缺口清单与收尾见 `docs/step-03-*.md`。
+- 第四步交出 `docs/step-04-boundary-review.md`、`docs/step-04-discovery-candidates.md` 与 `docs/step-04-closeout.md`。因暂不补文献，发现清单是「候选 + 未攒够说明 + 续跑顺序」，不是新类型清单。
+- 人侧验收口径下仍有未补项（关系 / 证据 / 门禁三层契约、文化与观念两类、结构推理、语义门禁）；按「能独立使用就不补」登记为**已知差距**，不回流第二步、不新增类型。
+- 客户端：Claude Code + Codex。`AGENTS.md` 为权威总纲，`CLAUDE.md` 仅作适配引用，`.agents/skills/` 是唯一 Skill 根。
+- 校验：pytest 通过（5 项跳过按已登记例外处理），机械校验与关系一致性审计无问题。
+
+四步收尾凭据：`docs/step-01-closeout.md`、`docs/step-02-closeout.md`、`docs/step-03-closeout.md`、`docs/step-04-closeout.md`。
 
 ## 目录约定
 
 ```text
-My-Agent/
+LX-agent/
 ├── docs/          分析与决策记录（四步）
-├── AGENTS.md      Agent 宪法（基线已复制，按四步调整）
+├── AGENTS.md      Agent 宪法（权威总纲）
 ├── .agents/       路由、guards、18 个 skills
-├── 01-domain/     领域配置（类型已调整）
+├── .codex/        Codex 客户端门禁（hooks.json）
+├── 01-domain/     领域配置（不预设，等知识元涌现）
+├── 02-sources/    只读来源（只追加）
+├── 03-processing/ 摄入处理包
 ├── scripts/       机械执行器
 ├── tests/         回归测试
 ├── 04-knowledge/  知识本体
@@ -33,4 +41,4 @@ My-Agent/
 └── 06-runtime/    运行状态
 ```
 
-不是所有目录都会出现：用不上的机制直接不建，不留空壳。
+目录按机制按需启用；`01-domain/` 不预设领域结构，输出层与运行态只随真实数据填充，不预先造内容。
